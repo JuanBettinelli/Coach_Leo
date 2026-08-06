@@ -1,0 +1,25 @@
+# Private training, location, and health data
+/1_Strava_Bulk_Download/
+/2_Garmin_Bulk_Download/
+/3_Intervals_Download/
+
+# Secrets and local credentials
+.env
+.env.*
+*.key
+*.pem
+credentials*.json
+secrets*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Editors and operating system
+.DS_Store
+.idea/
+.vscode/
+

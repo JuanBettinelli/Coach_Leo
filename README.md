@@ -1,0 +1,64 @@
+# AI Coach
+
+Local tooling for planning triathlon training in Intervals.icu and maintaining a structured archive of activities, training notes, and recovery data.
+
+## Repository contents
+
+- `intervals_icu_tool/`: command-line tool, tests, examples, and detailed usage documentation
+- `plans/`: planned workouts in the JSON format accepted by the uploader
+
+## Private local data
+
+The following directories intentionally remain local and are excluded from Git:
+
+- `1_Strava_Bulk_Download/`
+- `2_Garmin_Bulk_Download/`
+- `3_Intervals_Download/`
+
+They contain sensitive health information, training notes, raw activity files, and location histories. Back them up separately using encrypted storage. Do not force-add them to Git.
+
+## Intervals.icu credentials
+
+The API key is stored in macOS Keychain by default and is never committed to this repository. Configure it with:
+
+```sh
+python3 intervals_icu_tool/intervals_icu.py setup-key
+```
+
+## Common commands
+
+Validate a training plan locally:
+
+```sh
+python3 intervals_icu_tool/intervals_icu.py validate plans/PLAN.json
+```
+
+Preview and upload a plan:
+
+```sh
+python3 intervals_icu_tool/intervals_icu.py upload plans/PLAN.json
+python3 intervals_icu_tool/intervals_icu.py upload plans/PLAN.json --confirm
+```
+
+Preview and download completed activities:
+
+```sh
+python3 intervals_icu_tool/intervals_icu.py download \
+  --from YYYY-MM-DD --to YYYY-MM-DD
+```
+
+Preview and download daily wellness data:
+
+```sh
+python3 intervals_icu_tool/intervals_icu.py download-wellness \
+  --from YYYY-MM-DD --to YYYY-MM-DD
+```
+
+See [`intervals_icu_tool/README.md`](intervals_icu_tool/README.md) for all commands, archive import workflows, and safety details.
+
+## Testing
+
+```sh
+python3 -m unittest -v intervals_icu_tool/test_intervals_icu.py
+```
+

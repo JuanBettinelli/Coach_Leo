@@ -1,0 +1,20 @@
+{
+  "events": [
+    {
+      "date": "2026-08-05",
+      "start_time": "19:00",
+      "type": "Run",
+      "name": "Hitzelauf aerob - 75 min",
+      "external_id": "codex-sport-2026-08-05-run-heat-z2",
+      "description": "Warmup\n- Einlaufen 10m Z1 HR intensity=warmup\n\nMain\n- Aerober Hitzeblock 60m Z2 HR intensity=active\n\nCooldown\n- Auslaufen 5m Z1 HR intensity=cooldown\n\nNach Herzfrequenz und RPE steuern, nicht nach normaler Pace."
+    },
+    {
+      "date": "2026-08-06",
+      "start_time": "06:30",
+      "type": "Ride",
+      "name": "Rad-Schwellentest indoor",
+      "external_id": "codex-sport-2026-08-06-ride-ftp-test",
+      "description": "Warmup\n- Progressiv einfahren 15m ramp 50-75%\n\nActivation 3x\n- Hohe Kadenz 1m 90% 100-110rpm\n- Locker 1m 50%\n\nPreload\n- Hart 5m 110%\n- Locker 10m 50%\n\nTest\n- 20min-Test 20m freeride\n\nCooldown\n- Ausrollen 15m 50% intensity=cooldown\n\nERG im 20-min-Test ausschalten und maximal gleichmaessig in Aeroposition fahren."
+    }
+  ]
+}

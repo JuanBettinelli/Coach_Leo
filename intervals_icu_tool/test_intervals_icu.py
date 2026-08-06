@@ -1,0 +1,200 @@
+import json
+import tempfile
+import unittest
+from pathlib import Path
+
+import intervals_icu
+
+
+class PlanTests(unittest.TestCase):
+    def test_example_plan_normalizes(self):
+        plan = {
+            "events": [
+                {
+                    "date": "2026-08-05",
+                    "start_time": "19:00",
+                    "type": "Run",
+                    "name": "Heat Run",
+                    "description": "- 75m Z2 HR",
+                }
+            ]
+        }
+        events, warnings = intervals_icu.normalize_plan(plan)
+        self.assertEqual(1, len(events))
+        self.assertEqual([], warnings)
+        self.assertEqual("Run", events[0]["type"])
+        self.assertEqual("2026-08-05T19:00:00", events[0]["start_date_local"])
+
+    def test_generated_external_id_is_stable(self):
+        event = {
+            "date": "2026-08-08",
+            "type": "Run",
+            "name": "Heat Z2",
+            "description": "- 60m Z2 HR",
+        }
+        first = intervals_icu.stable_external_id(event)
+        second = intervals_icu.stable_external_id(dict(event))
+        self.assertEqual(first, second)
+
+    def test_duplicate_external_id_is_rejected(self):
+        event = {
+            "date": "2026-08-08",
+            "type": "Run",
+            "name": "Heat Z2",
+            "description": "- 60m Z2 HR",
+            "external_id": "same",
+        }
+        with self.assertRaises(intervals_icu.ToolError):
+            intervals_icu.normalize_plan({"events": [event, dict(event)]})
+
+    def test_invalid_date_is_rejected(self):
+        event = {
+            "date": "08/08/2026",
+            "type": "Run",
+            "name": "Heat Z2",
+            "description": "- 60m Z2 HR",
+        }
+        with self.assertRaises(intervals_icu.ToolError):
+            intervals_icu.normalize_plan({"events": [event]})
+
+    def test_activity_bundle_preserves_diary(self):
+        activity = {
+            "id": "i123",
+            "start_date_local": "2026-08-05T19:00:00",
+            "type": "Run",
+            "name": "Heat Run",
+            "file_type": "fit",
+            "description": "Easy and controlled",
+        }
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            folder = intervals_icu.write_activity_bundle(
+                activity,
+                [{"content": "First note"}],
+                b"raw-one",
+                root,
+            )
+            diary = folder / "training_diary.md"
+            diary.write_text("my permanent diary", encoding="utf-8")
+            intervals_icu.write_activity_bundle(
+                activity,
+                [{"content": "Updated note"}],
+                b"raw-two",
+                root,
+            )
+            self.assertEqual("my permanent diary", diary.read_text(encoding="utf-8"))
+            self.assertIn("Updated note", (folder / "intervals_notes.md").read_text())
+            self.assertEqual(b"raw-one", (folder / "original.fit.gz").read_bytes())
+
+    def test_invalid_date_range_is_rejected(self):
+        with self.assertRaises(intervals_icu.ToolError):
+            intervals_icu.validate_date_range("2026-08-10", "2026-08-01")
+
+    def test_strava_utc_date_is_converted_to_berlin_time(self):
+        value = intervals_icu.parse_strava_date("Aug 3, 2026, 4:14:32 PM")
+        self.assertEqual("2026-08-03T18:14:32+02:00", value.isoformat())
+
+    def test_intervals_bundle_reuses_matching_strava_folder(self):
+        activity = {
+            "id": "i123",
+            "strava_id": 456,
+            "start_date_local": "2026-08-05T19:00:00",
+            "type": "Run",
+            "name": "Intervals name",
+        }
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            strava = root / "2026" / "2026-08-05_strava-456_strava-name"
+            strava.mkdir(parents=True)
+            folder = intervals_icu.write_activity_bundle(activity, [], b"", root)
+            self.assertEqual(strava, folder)
+            self.assertTrue((strava / "summary.json").exists())
+
+    def test_raw_import_uses_hardlink_and_preserves_existing_file(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            source = root / "source.fit.gz"
+            target = root / "target.fit.gz"
+            source.write_bytes(b"original")
+            self.assertEqual("hardlink", intervals_icu.import_raw_file(source, target))
+            self.assertEqual(source.stat().st_ino, target.stat().st_ino)
+            source.write_bytes(b"changed")
+            self.assertEqual("existing", intervals_icu.import_raw_file(source, target))
+
+    def test_wellness_day_writes_json_and_readable_summary(self):
+        day = {
+            "id": "2026-08-06",
+            "sleepSecs": 22852,
+            "sleepScore": 76.0,
+            "sleepQuality": 3,
+            "restingHR": 43,
+            "hrv": 92.0,
+            "steps": 2275,
+        }
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            folder = intervals_icu.write_wellness_day(day, root)
+            self.assertEqual(root / "Wellness" / "2026" / "2026-08-06", folder)
+            self.assertEqual(day, json.loads((folder / "wellness.json").read_text()))
+            summary = (folder / "wellness.md").read_text()
+            self.assertIn("Sleep duration: 6:20 h", summary)
+            self.assertIn("Sleep quality: average", summary)
+            self.assertIn("HRV rMSSD: 92.0 ms", summary)
+
+    def test_format_duration(self):
+        self.assertEqual("7:25 h", intervals_icu.format_duration(26700))
+        self.assertEqual("", intervals_icu.format_duration(None))
+
+    def test_garmin_archive_records_are_grouped_and_latest_readiness_is_selected(self):
+        with tempfile.TemporaryDirectory() as temp:
+            archive = Path(temp) / "archive"
+            connect = archive / "export" / "DI_CONNECT"
+            wellness = connect / "DI-Connect-Wellness"
+            metrics = connect / "DI-Connect-Metrics"
+            aggregator = connect / "DI-Connect-Aggregator"
+            for folder in (wellness, metrics, aggregator):
+                folder.mkdir(parents=True)
+            (wellness / "sample_sleepData.json").write_text(
+                json.dumps([{"calendarDate": "2026-08-04", "deepSleepSeconds": 3600}])
+            )
+            (aggregator / "UDSFile_sample.json").write_text(
+                json.dumps([{"calendarDate": "2026-08-04", "currentDayRestingHeartRate": 41}])
+            )
+            (metrics / "TrainingReadinessDTO_sample.json").write_text(
+                json.dumps(
+                    [
+                        {"calendarDate": "2026-08-04", "timestampLocal": "2026-08-04T08:00:00", "score": 60},
+                        {"calendarDate": "2026-08-04", "timestampLocal": "2026-08-04T12:00:00", "score": 75},
+                    ]
+                )
+            )
+            days = intervals_icu.garmin_wellness_days(archive)
+            self.assertEqual(["2026-08-04"], sorted(days))
+            self.assertEqual(41, days["2026-08-04"]["daily_summary"]["currentDayRestingHeartRate"])
+            self.assertEqual(75, days["2026-08-04"]["training_readiness_latest"]["score"])
+
+    def test_garmin_wellness_and_intervals_summary_are_combined(self):
+        garmin_day = {
+            "date": "2026-08-04",
+            "sleep": {
+                "deepSleepSeconds": 3600,
+                "lightSleepSeconds": 14400,
+                "remSleepSeconds": 5400,
+                "awakeSleepSeconds": 600,
+                "sleepScores": {"overallScore": 89},
+            },
+            "daily_summary": {"currentDayRestingHeartRate": 41},
+        }
+        intervals_day = {"id": "2026-08-04", "sleepSecs": 23400, "restingHR": 41}
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            intervals_icu.write_garmin_wellness_day(garmin_day, root)
+            folder = intervals_icu.write_wellness_day(intervals_day, root)
+            combined = (folder / "wellness_combined.md").read_text()
+            self.assertIn("## Garmin archive", combined)
+            self.assertIn("Sleep score: 89", combined)
+            self.assertIn("## Intervals.icu", combined)
+
+
+if __name__ == "__main__":
+    unittest.main()
