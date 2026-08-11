@@ -1,0 +1,60 @@
+{
+  "events": [
+    {
+      "date": "2026-08-11",
+      "start_time": "18:00",
+      "type": "Ride",
+      "name": "Locker zum See – aktive Erholung",
+      "external_id": "coach-leo-2026-08-11-ride-social-recovery",
+      "description": "Recovery ride\n- Locker zum See 1h30m Z1 HR intensity=recovery\n\nSehr locker mit der Freundin fahren. Kein Trainingsziel, keine Intervalle und keine Antritte. Dauer flexibel; bei Müdigkeit früher beenden."
+    },
+    {
+      "date": "2026-08-12",
+      "start_time": "08:00",
+      "type": "Run",
+      "name": "Lauf-Schwellentest – 30 Minuten",
+      "external_id": "coach-leo-2026-08-12-run-threshold-test",
+      "description": "Warmup\n- Locker einlaufen 20m Z1 HR intensity=warmup\n\nActivation 4x\n- Steigerung 20s Z5 Pace\n- Locker traben 1m10s Z1 HR\n\nReset\n- Sehr locker 3m Z1 HR\n\nTest\n- 30-Minuten-Schwellentest 30m freeride\n\nCooldown\n- Locker auslaufen 10m Z1 HR intensity=cooldown\n\nFlacher Asphalt-Rundkurs, Brustgurt und Wasser mitnehmen. Die 30 Minuten maximal gleichmaessig laufen, nicht sprinten. Schwellenpace = Durchschnittspace der 30 Minuten; Lauf-LTHR = durchschnittliche Herzfrequenz der letzten 20 Minuten. Nur starten, wenn Hals und Kopf symptomfrei sind und das Einlaufen sich normal anfuehlt. Sonst in 45–60 Minuten lockeres Z2-Laufen umwandeln."
+    },
+    {
+      "date": "2026-08-12",
+      "start_time": "19:00",
+      "type": "WeightTraining",
+      "name": "Vereins-Stabi/Kraft – reduziert",
+      "external_id": "coach-leo-2026-08-12-strength-reduced",
+      "description": "Vereinstraining\n- Mobility und Aktivierung 10m freeride\n- Kraft und Stabi reduziert 35m freeride\n- Lockeres Yoga und Dehnen 15m freeride\n\nRPE 4–5/10. Keine schweren Bulgarian Split Squats, kein schweres Kreuzheben und keine Saetze bis zum Muskelversagen nach dem morgendlichen Test. Schwerpunkt Core, Ruecken, Schulterblattkontrolle und Mobility."
+    },
+    {
+      "date": "2026-08-13",
+      "start_time": "19:45",
+      "type": "Swim",
+      "name": "TUS Schwimmtraining – kontrolliert",
+      "external_id": "coach-leo-2026-08-13-swim-tus",
+      "description": "Vereinstraining\n- TUS Schwimmtraining 1h15m freeride\n\nLocker bis moderat. Schnelle Abschnitte technisch sauber, aber nicht maximal. Vorher Fuesse, Waden und Sprunggelenke mobilisieren; bei Kraempfen Intensitaet reduzieren."
+    },
+    {
+      "date": "2026-08-14",
+      "start_time": "16:30",
+      "type": "Ride",
+      "name": "RSC Gruppe 1 – kontrolliert",
+      "external_id": "coach-leo-2026-08-14-ride-rsc-controlled",
+      "description": "Group ride\n- RSC Gruppe 1 2h30m freeride\n\nKontrolliert mitfahren, RPE maximal 6–7/10. Keine langen Fuehrungen, Anstiege nicht all-out und bei schweren Beinen frueh in die leichtere Gruppe wechseln oder abkuerzen. Ziel ist Radreiz ohne Restermuedung fuer das 7-km-Freiwasser."
+    },
+    {
+      "date": "2026-08-15",
+      "start_time": "08:00",
+      "type": "Swim",
+      "name": "Wörthsee – 7 km Freiwasser",
+      "external_id": "coach-leo-2026-08-15-swim-woerthsee-7k",
+      "description": "Open water\n- Locker einschwimmen 10m freeride\n- 7 km Freiwasser gleichmaessig 2h freeride\n- Locker ausschwimmen 5m freeride\n\nAusdauer- und Technikreiz, kein Rennen. Ruhig beginnen, regelmaessig orientieren und in der Gruppe beziehungsweise mit geeigneter Sicherheitsbegleitung schwimmen. Verpflegung und Getraenk organisieren; bei etwa zwei Stunden Dauer 30–60 g Kohlenhydrate pro Stunde anpeilen, sofern praktisch moeglich. Kein anschliessender Lauf."
+    },
+    {
+      "date": "2026-08-16",
+      "start_time": "08:00",
+      "type": "Swim",
+      "name": "TUS Schwimmen – Regeneration",
+      "external_id": "coach-leo-2026-08-16-swim-recovery",
+      "description": "Recovery swim\n- Sehr locker schwimmen 1h freeride intensity=recovery\n\nNur regenerative Intensitaet nach dem 7-km-Freiwasser. Bei Schulter-, Nacken- oder Gesamtmuedigkeit auslassen oder nach 20–30 Minuten beenden. Kein Pflichttraining am Nachmittag."
+    }
+  ]
+}
