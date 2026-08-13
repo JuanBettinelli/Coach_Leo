@@ -1,5 +1,104 @@
 {
   "schema_version": 1,
-  "generated_at": null,
-  "disciplines": {}
+  "generated_at": "2026-08-13T09:23:15.991642+00:00",
+  "disciplines": {
+    "run": {
+      "metrics": {
+        "lthr": {
+          "value": 174,
+          "unit": "bpm",
+          "method": "mean heart rate over final 20 minutes of 30-minute test",
+          "confidence": "high",
+          "measured_at": "2026-08-12T18:41:02+02:00",
+          "source": "30-minute field threshold test",
+          "source_activity_id": "i175224186"
+        },
+        "threshold_pace": {
+          "value": 270,
+          "unit": "s/km",
+          "method": "provisional flat-asphalt estimate from hilly gravel field test",
+          "confidence": "low",
+          "measured_at": "2026-08-12T18:41:02+02:00",
+          "source": "30-minute field threshold test",
+          "source_activity_id": "i175224186"
+        },
+        "measured_30min_pace": {
+          "value": 280.32,
+          "unit": "s/km",
+          "method": "30-minute test time divided by 6421.31 m",
+          "confidence": "high for this route; low transferability to flat asphalt",
+          "measured_at": "2026-08-12T18:41:02+02:00",
+          "source": "30-minute field threshold test",
+          "source_activity_id": "i175224186"
+        },
+        "threshold_running_power": {
+          "value": 439,
+          "unit": "W",
+          "method": "mean Garmin wrist-based running power over 30-minute test",
+          "confidence": "medium for same-device comparisons",
+          "measured_at": "2026-08-12T18:41:02+02:00",
+          "source": "30-minute field threshold test",
+          "source_activity_id": "i175224186"
+        },
+        "max_hr": {
+          "value": 191,
+          "unit": "bpm",
+          "method": "current athlete profile setting; not newly measured in this test",
+          "confidence": "medium",
+          "measured_at": "2026-08-12T18:41:02+02:00",
+          "source": "30-minute field threshold test",
+          "source_activity_id": "i175224186"
+        }
+      },
+      "zone_systems": {
+        "heart_rate_7_zone": {
+          "measured_at": "2026-08-12T18:41:02+02:00",
+          "zones": [
+            {
+              "name": "Z1",
+              "low": 0,
+              "high": 145,
+              "unit": "bpm"
+            },
+            {
+              "name": "Z2",
+              "low": 146,
+              "high": 153,
+              "unit": "bpm"
+            },
+            {
+              "name": "Z3",
+              "low": 154,
+              "high": 162,
+              "unit": "bpm"
+            },
+            {
+              "name": "Z4",
+              "low": 163,
+              "high": 171,
+              "unit": "bpm"
+            },
+            {
+              "name": "Z5a",
+              "low": 172,
+              "high": 176,
+              "unit": "bpm"
+            },
+            {
+              "name": "Z5b",
+              "low": 177,
+              "high": 181,
+              "unit": "bpm"
+            },
+            {
+              "name": "Z5c",
+              "low": 182,
+              "high": 191,
+              "unit": "bpm"
+            }
+          ]
+        }
+      }
+    }
+  }
 }

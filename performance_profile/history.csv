@@ -1,0 +1,6 @@
+measured_at,discipline,metric,value,unit,method,confidence,source,source_activity_id
+2026-08-12T18:41:02+02:00,run,lthr,174,bpm,mean heart rate over final 20 minutes of 30-minute test,high,30-minute field threshold test,i175224186
+2026-08-12T18:41:02+02:00,run,threshold_pace,270,s/km,provisional flat-asphalt estimate from hilly gravel field test,low,30-minute field threshold test,i175224186
+2026-08-12T18:41:02+02:00,run,measured_30min_pace,280.32,s/km,30-minute test time divided by 6421.31 m,high for this route; low transferability to flat asphalt,30-minute field threshold test,i175224186
+2026-08-12T18:41:02+02:00,run,threshold_running_power,439,W,mean Garmin wrist-based running power over 30-minute test,medium for same-device comparisons,30-minute field threshold test,i175224186
+2026-08-12T18:41:02+02:00,run,max_hr,191,bpm,current athlete profile setting; not newly measured in this test,medium,30-minute field threshold test,i175224186
