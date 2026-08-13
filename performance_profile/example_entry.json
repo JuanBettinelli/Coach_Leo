@@ -1,0 +1,21 @@
+{
+  "measured_at": "2026-08-13T08:00:00+02:00",
+  "discipline": "bike",
+  "source": "20-minute field test",
+  "source_activity_id": "",
+  "conditions": {
+    "position": "aero",
+    "environment": "indoor",
+    "temperature_c": 22
+  },
+  "metrics": {
+    "ftp": {"value": 280, "unit": "W", "method": "95% of 20-minute power", "confidence": "medium"},
+    "lthr": {"value": 172, "unit": "bpm", "method": "final 15-minute mean", "confidence": "medium"},
+    "max_5s_power": {"value": 920, "unit": "W", "method": "activity best effort", "confidence": "high"}
+  },
+  "zones": [
+    {"system": "power_7_zone", "name": "Z1", "low": 0, "high": 154, "unit": "W"},
+    {"system": "power_7_zone", "name": "Z2", "low": 155, "high": 210, "unit": "W"}
+  ],
+  "notes": "Example only; copy this file and replace all values with measured data."
+}

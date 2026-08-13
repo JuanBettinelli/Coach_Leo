@@ -6,6 +6,7 @@ Local tooling for planning triathlon training in Intervals.icu and maintaining a
 
 - `intervals_icu_tool/`: command-line tool, tests, examples, and detailed usage documentation
 - `plans/`: planned workouts in the JSON format accepted by the uploader
+- `performance_profile/`: append-only history of thresholds, zones and performance parameters, plus generated current and CSV views
 
 ## Private local data
 
@@ -59,6 +60,6 @@ See [`intervals_icu_tool/README.md`](intervals_icu_tool/README.md) for all comma
 ## Testing
 
 ```sh
-python3 -m unittest -v intervals_icu_tool/test_intervals_icu.py
+python3 intervals_icu_tool/test_intervals_icu.py -v
+python3 performance_profile/test_performance_profile.py -v
 ```
-
