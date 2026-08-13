@@ -145,6 +145,30 @@ class PlanTests(unittest.TestCase):
         self.assertEqual("7:25 h", intervals_icu.format_duration(26700))
         self.assertEqual("", intervals_icu.format_duration(None))
 
+    def test_sync_start_uses_oldest_marker_with_overlap(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "last_download.json").write_text(json.dumps({"newest": "2026-08-12"}))
+            (root / "last_wellness_download.json").write_text(json.dumps({"newest": "2026-08-10"}))
+            start = intervals_icu.sync_start_date(root, None, intervals_icu.dt.date(2026, 8, 13), 14)
+            self.assertEqual(intervals_icu.dt.date(2026, 7, 27), start)
+
+    def test_activity_and_wellness_completeness_detection(self):
+        activity = {"id": "i1", "start_date_local": "2026-08-12T10:00:00", "name": "Run"}
+        day = {"id": "2026-08-12", "sleepSecs": 25000}
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            self.assertFalse(intervals_icu.activity_bundle_complete(activity, root))
+            folder = intervals_icu.activity_folder(root, activity)
+            folder.mkdir(parents=True)
+            for name in ("summary.json", "messages.json", "intervals_notes.md", "original.fit.gz"):
+                (folder / name).write_text("x")
+            self.assertTrue(intervals_icu.activity_bundle_complete(activity, root))
+            self.assertTrue(intervals_icu.wellness_record_incomplete(day, root, intervals_icu.dt.date(2026, 8, 13)))
+            intervals_icu.write_wellness_day(day, root)
+            self.assertFalse(intervals_icu.wellness_record_incomplete(day, root, intervals_icu.dt.date(2026, 8, 13)))
+            self.assertTrue(intervals_icu.wellness_record_incomplete(day, root, intervals_icu.dt.date(2026, 8, 12)))
+
     def test_garmin_archive_records_are_grouped_and_latest_readiness_is_selected(self):
         with tempfile.TemporaryDirectory() as temp:
             archive = Path(temp) / "archive"

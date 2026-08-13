@@ -55,6 +55,13 @@ python3 intervals_icu_tool/intervals_icu.py download-wellness \
   --from YYYY-MM-DD --to YYYY-MM-DD
 ```
 
+Find and download missing recent activities, incomplete wellness days and new Garmin performance-profile values without entering dates:
+
+```sh
+python3 intervals_icu_tool/intervals_icu.py sync
+python3 intervals_icu_tool/intervals_icu.py sync --confirm
+```
+
 See [`intervals_icu_tool/README.md`](intervals_icu_tool/README.md) for all commands, archive import workflows, and safety details.
 
 ## Testing

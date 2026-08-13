@@ -34,6 +34,7 @@ DEFAULT_STRAVA_ARCHIVE = Path(
 DEFAULT_GARMIN_ARCHIVE = Path(
     "/Users/juanbettinelli/Documents/AI_Coach/2_Garmin_Bulk_Download"
 )
+DEFAULT_SYNC_LOOKBACK_DAYS = 14
 LOCAL_TIMEZONE = ZoneInfo("Europe/Berlin")
 ALLOWED_TYPES = {
     "Ride",
@@ -703,6 +704,120 @@ def download_wellness(
     print(f"\nDownloaded {len(records)} wellness day(s).")
 
 
+def _manifest_newest(path: Path) -> dt.date | None:
+    if not path.exists():
+        return None
+    try:
+        value = json.loads(path.read_text(encoding="utf-8")).get("newest")
+        return dt.date.fromisoformat(str(value)) if value else None
+    except (OSError, json.JSONDecodeError, ValueError):
+        return None
+
+
+def sync_start_date(output_dir: Path, explicit_since: str | None, today: dt.date, lookback_days: int) -> dt.date:
+    if explicit_since:
+        try:
+            return dt.date.fromisoformat(explicit_since)
+        except ValueError as exc:
+            raise ToolError("--since must use YYYY-MM-DD") from exc
+    newest_dates = [
+        value for value in (
+            _manifest_newest(output_dir / "last_download.json"),
+            _manifest_newest(output_dir / "last_wellness_download.json"),
+        ) if value is not None
+    ]
+    anchor = min(newest_dates) if newest_dates else today
+    return anchor - dt.timedelta(days=lookback_days)
+
+
+def activity_bundle_complete(activity: dict[str, Any], output_dir: Path) -> bool:
+    folder = activity_folder(output_dir, activity)
+    required = (folder / "summary.json", folder / "messages.json", folder / "intervals_notes.md")
+    has_original = any(folder.glob("original.*")) or any(folder.glob("strava_original*"))
+    return all(path.exists() for path in required) and has_original
+
+
+def wellness_record_incomplete(day: dict[str, Any], output_dir: Path, today: dt.date) -> bool:
+    date_value = str(day.get("id") or "")
+    path = output_dir / "Wellness" / date_value[:4] / date_value / "wellness.json"
+    if not path.exists() or date_value == today.isoformat():
+        return True
+    try:
+        local = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return True
+    # Recovery fields should be populated after the overnight Garmin sync. A day
+    # with none of them is retained as incomplete and retried on every sync window.
+    recovery = ("sleepSecs", "sleepScore", "restingHR", "hrv")
+    return not any(local.get(key) is not None for key in recovery)
+
+
+def sync_missing(
+    output_dir: Path,
+    confirmed: bool,
+    since: str | None = None,
+    lookback_days: int = DEFAULT_SYNC_LOOKBACK_DAYS,
+    today: dt.date | None = None,
+) -> None:
+    today = today or dt.datetime.now(LOCAL_TIMEZONE).date()
+    if lookback_days < 1:
+        raise ToolError("--lookback-days must be positive")
+    oldest = sync_start_date(output_dir, since, today, lookback_days)
+    newest = today
+    activities = get_activities(oldest.isoformat(), newest.isoformat())
+    missing_activities = [item for item in activities if not activity_bundle_complete(item, output_dir)]
+    wellness_days = get_wellness(oldest.isoformat(), newest.isoformat())
+    missing_wellness = [item for item in wellness_days if wellness_record_incomplete(item, output_dir, today)]
+
+    print(f"Incremental sync window: {oldest} to {newest}")
+    print(f"Remote activities checked: {len(activities)}")
+    print(f"Missing/incomplete activity bundles: {len(missing_activities)}")
+    for activity in missing_activities:
+        print(f"  {str(activity.get('start_date_local') or '')[:10]}  {activity.get('type', ''):<12} {activity.get('name', '')} [{activity.get('id', '')}]")
+    print(f"Remote wellness days checked: {len(wellness_days)}")
+    print(f"Missing/incomplete wellness days: {len(missing_wellness)}")
+    for day in missing_wellness:
+        suffix = " (today: refreshed even if partially populated)" if day.get("id") == today.isoformat() else ""
+        print(f"  {day.get('id', '')}{suffix}")
+    profile_script = Path(__file__).resolve().parents[1] / "performance_profile" / "performance_profile.py"
+    print("\nPerformance profile preview:")
+    if profile_script.exists():
+        preview = subprocess.run([sys.executable, str(profile_script), "import-garmin", str(DEFAULT_GARMIN_ARCHIVE)], check=False)
+        if preview.returncode != 0:
+            raise ToolError("Could not preview Garmin performance-profile changes")
+    else:
+        print("  Performance-profile tool not found; skipped.")
+    if not confirmed:
+        print("\nPreview only. Re-run with --confirm to download missing data and import new Garmin profile values.")
+        return
+
+    for activity in missing_activities:
+        activity_id = str(activity.get("id") or "")
+        messages = api_request("GET", f"/activity/{activity_id}/messages") or []
+        original_file, _headers = api_request_raw("GET", f"/activity/{activity_id}/file")
+        folder = write_activity_bundle(activity, messages if isinstance(messages, list) else [], original_file, output_dir)
+        print(f"Downloaded activity: {folder}")
+    for day in missing_wellness:
+        folder = write_wellness_day(day, output_dir)
+        print(f"Downloaded wellness: {folder}")
+
+    manifest = {
+        "synced_at": dt.datetime.now(dt.timezone.utc).isoformat(),
+        "oldest": oldest.isoformat(), "newest": newest.isoformat(),
+        "activities_checked": len(activities),
+        "activities_downloaded": [item.get("id") for item in missing_activities],
+        "wellness_checked": len(wellness_days),
+        "wellness_downloaded": [item.get("id") for item in missing_wellness],
+    }
+    atomic_write(output_dir / "last_incremental_sync.json", json_bytes(manifest))
+
+    if profile_script.exists():
+        result = subprocess.run([sys.executable, str(profile_script), "import-garmin", str(DEFAULT_GARMIN_ARCHIVE), "--confirm"], check=False)
+        if result.returncode != 0:
+            raise ToolError("Activity and wellness sync completed, but Garmin performance-profile import failed")
+    print("\nIncremental sync complete.")
+
+
 def find_garmin_connect_root(archive_dir: Path) -> Path:
     matches = sorted(archive_dir.glob("*/DI_CONNECT"))
     if not matches:
@@ -1040,6 +1155,12 @@ def build_parser() -> argparse.ArgumentParser:
     garmin_wellness.add_argument("--archive", type=Path, default=DEFAULT_GARMIN_ARCHIVE)
     garmin_wellness.add_argument("--output", type=Path, default=DEFAULT_DOWNLOAD_DIR)
     garmin_wellness.add_argument("--confirm", action="store_true", help="Write imported files")
+
+    sync = sub.add_parser("sync", help="Find and download missing or incomplete recent data")
+    sync.add_argument("--since", help="Override automatic start date (YYYY-MM-DD)")
+    sync.add_argument("--lookback-days", type=int, default=DEFAULT_SYNC_LOOKBACK_DAYS)
+    sync.add_argument("--output", type=Path, default=DEFAULT_DOWNLOAD_DIR)
+    sync.add_argument("--confirm", action="store_true", help="Download and import detected data")
     return parser
 
 
@@ -1065,6 +1186,8 @@ def main() -> int:
             import_strava_archive(args.archive, args.output, args.confirm)
         elif args.command == "import-garmin-wellness":
             import_garmin_wellness(args.archive, args.output, args.confirm)
+        elif args.command == "sync":
+            sync_missing(args.output, args.confirm, args.since, args.lookback_days)
         return 0
     except (ToolError, subprocess.CalledProcessError) as exc:
         print(f"Error: {exc}", file=sys.stderr)

@@ -70,6 +70,24 @@ python3 intervals_icu_tool/intervals_icu.py delete codex-sport-2026-08-05-run-he
 - Bulk uploads use `upsert=true` and stable `external_id` values to avoid duplicates.
 - Athlete ID `0` scopes requests to the account belonging to the API key.
 
+## Incremental synchronization without entering dates
+
+Preview missing or incomplete data:
+
+```sh
+python3 intervals_icu_tool/intervals_icu.py sync
+```
+
+Download after reviewing the preview:
+
+```sh
+python3 intervals_icu_tool/intervals_icu.py sync --confirm
+```
+
+The sync window starts 14 days before the oldest recent activity/wellness download marker. This overlap detects interrupted downloads and late-arriving Garmin data. It compares remote activity IDs with complete local bundles, retries wellness records with no recovery fields, and always refreshes today because steps, hydration and other daily totals are necessarily incomplete before midnight. It also imports previously unseen performance changes from the local Garmin archive. Existing training diaries and historical profile entries are preserved.
+
+Use `--since YYYY-MM-DD` for a one-time audit farther back, or `--lookback-days N` to change the overlap.
+
 ## Manually downloading completed activities
 
 Downloads only run when this command is explicitly invoked. A call without
