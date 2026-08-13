@@ -39,3 +39,19 @@ Regenerate derived files after resolving a Git merge or manually adding a valid 
 ```sh
 python3 performance_profile/performance_profile.py rebuild
 ```
+
+## Import historical Garmin estimates
+
+Preview historical FTP, sport-specific LTHR, running threshold pace and VO2max changes found in the local Garmin account archive:
+
+```sh
+python3 performance_profile/performance_profile.py import-garmin
+```
+
+After reviewing the preview, append only previously unseen records:
+
+```sh
+python3 performance_profile/performance_profile.py import-garmin --confirm
+```
+
+The importer distinguishes running and cycling thresholds from the activity sport, converts Garmin threshold speed to consistent `s/km`, records Garmin/Firstbeat estimates with `medium` confidence, and is idempotent. It reconstructs FTP and LTHR zones with an explicitly named percentage model and `low` confidence because the archive does not retain the historical zone formula for every threshold date. Activity-level maximum power and 20-minute power are deliberately not treated as athlete thresholds: easy-session maxima would create a misleading fitness history. These can later feed a separate rolling power-duration model.

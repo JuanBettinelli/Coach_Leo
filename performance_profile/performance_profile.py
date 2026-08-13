@@ -9,6 +9,7 @@ import datetime as dt
 import json
 import re
 import sys
+import glob
 from pathlib import Path
 from typing import Any
 
@@ -18,6 +19,7 @@ ENTRIES = ROOT / "entries"
 CURRENT = ROOT / "current.json"
 HISTORY = ROOT / "history.csv"
 DISCIPLINES = {"bike", "run", "swim", "general"}
+DEFAULT_GARMIN_ARCHIVE = Path("/Users/juanbettinelli/Documents/AI_Coach/2_Garmin_Bulk_Download")
 
 
 class ProfileError(RuntimeError):
@@ -78,6 +80,8 @@ def validate_entry(entry: dict[str, Any]) -> dict[str, Any]:
         normalized_zones.append({
             "system": str(zone["system"]), "name": str(zone["name"]),
             "low": low, "high": high, "unit": str(zone["unit"]),
+            **({"method": str(zone["method"])} if zone.get("method") else {}),
+            **({"confidence": str(zone["confidence"])} if zone.get("confidence") else {}),
         })
     return {
         "schema_version": 1,
@@ -143,6 +147,142 @@ def add_entry(source: Path, root: Path = ROOT) -> Path:
     return destination
 
 
+def _walk_objects(value: Any):
+    if isinstance(value, dict):
+        yield value
+        for child in value.values():
+            yield from _walk_objects(child)
+    elif isinstance(value, list):
+        for child in value:
+            yield from _walk_objects(child)
+
+
+def _garmin_files(archive: Path, pattern: str) -> list[Path]:
+    return sorted(Path(path) for path in glob.glob(str(archive / "**" / pattern), recursive=True))
+
+
+def _garmin_records(archive: Path, pattern: str) -> list[dict[str, Any]]:
+    records: list[dict[str, Any]] = []
+    for path in _garmin_files(archive, pattern):
+        try:
+            records.extend(_walk_objects(json.loads(path.read_text(encoding="utf-8"))))
+        except (OSError, json.JSONDecodeError) as exc:
+            raise ProfileError(f"Could not parse Garmin file {path}: {exc}") from exc
+    return records
+
+
+def _activity_date(record: dict[str, Any]) -> str | None:
+    for key in ("calendarDate", "startTimeLocal", "startTimeGmt"):
+        value = record.get(key)
+        if isinstance(value, str) and len(value) >= 10:
+            return value[:10]
+    timestamp = record.get("beginTimestamp")
+    if isinstance(timestamp, (int, float)):
+        return dt.datetime.fromtimestamp(timestamp / 1000, dt.timezone.utc).date().isoformat()
+    return None
+
+
+def _zones_from_ftp(ftp: float) -> list[dict[str, Any]]:
+    floors = [0, round(ftp * 0.55), round(ftp * 0.75), round(ftp * 0.90), round(ftp * 1.05), round(ftp * 1.20), round(ftp * 1.50)]
+    return [{"system": "derived_ftp_7_zone", "name": f"Z{index + 1}", "low": low, "high": floors[index + 1] - 1 if index < 6 else None, "unit": "W", "method": "Garmin/Coggan-style FTP percentages: 55/75/90/105/120/150%", "confidence": "low"} for index, low in enumerate(floors)]
+
+
+def _zones_from_lthr(lthr: float) -> list[dict[str, Any]]:
+    floors = [round(lthr * fraction) for fraction in (0.65, 0.80, 0.89, 0.95, 1.00)]
+    return [{"system": "derived_lthr_5_zone", "name": f"Z{index + 1}", "low": low, "high": floors[index + 1] - 1 if index < 4 else None, "unit": "bpm", "method": "Garmin-style LTHR percentages: 65/80/89/95/100%", "confidence": "low"} for index, low in enumerate(floors)]
+
+
+def _candidate(date: str, discipline: str, activity_id: Any, metrics: dict[str, dict[str, Any]], notes: str = "") -> dict[str, Any]:
+    zones: list[dict[str, Any]] = []
+    if "ftp" in metrics:
+        zones.extend(_zones_from_ftp(float(metrics["ftp"]["value"])))
+    if "lthr" in metrics:
+        zones.extend(_zones_from_lthr(float(metrics["lthr"]["value"])))
+    return validate_entry({
+        "measured_at": date,
+        "discipline": discipline,
+        "source": "garmin_archive",
+        "source_activity_id": str(activity_id or ""),
+        "conditions": {},
+        "metrics": metrics,
+        "zones": zones,
+        "notes": notes,
+    })
+
+
+def garmin_profile_candidates(archive: Path) -> list[dict[str, Any]]:
+    summaries = _garmin_records(archive, "*summarizedActivities.json")
+    candidates: list[dict[str, Any]] = []
+    previous: dict[tuple[str, str], float] = {}
+    for record in sorted(summaries, key=lambda item: _activity_date(item) or ""):
+        date = _activity_date(record)
+        sport = str(record.get("sportType") or "").upper()
+        discipline = "run" if sport == "RUNNING" else "bike" if sport == "CYCLING" else None
+        if not date or not discipline:
+            continue
+        metrics: dict[str, dict[str, Any]] = {}
+        mappings = (("maxFtp", "ftp", "W"), ("lactateThresholdBpm", "lthr", "bpm"))
+        for garmin_key, profile_key, unit in mappings:
+            value = record.get(garmin_key)
+            if not isinstance(value, (int, float)) or value <= 0 or previous.get((discipline, profile_key)) == value:
+                continue
+            previous[(discipline, profile_key)] = value
+            metrics[profile_key] = {"value": value, "unit": unit, "method": "Garmin stored estimate", "confidence": "medium"}
+        speed = record.get("lactateThresholdSpeed")
+        if discipline == "run" and isinstance(speed, (int, float)) and speed > 0:
+            pace = round(100 / speed, 1)  # Garmin archive uses 0.1 m/s units.
+            if previous.get((discipline, "threshold_pace")) != pace:
+                previous[(discipline, "threshold_pace")] = pace
+                metrics["threshold_pace"] = {"value": pace, "unit": "s/km", "method": "Converted from Garmin lactateThresholdSpeed", "confidence": "medium"}
+        if metrics:
+            candidates.append(_candidate(date, discipline, record.get("activityId"), metrics))
+
+    # Running VO2max history and cycling VO2max use different Garmin exports.
+    vo2_sources = (
+        ("MetricsMaxMetData_*.json", "run", lambda row: str(row.get("sport") or "").upper() == "RUNNING"),
+        ("ActivityVo2Max_*.json", "bike", lambda row: str(row.get("sport") or "").upper() == "CYCLING"),
+    )
+    for pattern, discipline, accepts in vo2_sources:
+        last_value = None
+        records = sorted(_garmin_records(archive, pattern), key=lambda item: _activity_date(item) or "")
+        for record in records:
+            value, date = record.get("vo2MaxValue"), _activity_date(record)
+            if not date or not accepts(record) or not isinstance(value, (int, float)) or value <= 0 or value == last_value:
+                continue
+            last_value = value
+            candidates.append(_candidate(date, discipline, record.get("activityId"), {
+                "vo2max": {"value": value, "unit": "ml/kg/min", "method": "Garmin Firstbeat estimate", "confidence": "medium"}
+            }))
+    return sorted(candidates, key=lambda item: (item["measured_at"], item["discipline"], item["source_activity_id"]))
+
+
+def _entry_identity(entry: dict[str, Any]) -> tuple[str, str, str, tuple[tuple[str, float, str], ...]]:
+    metrics = tuple(sorted((key, float(value["value"]), value["unit"]) for key, value in entry["metrics"].items()))
+    return entry["measured_at"][:10], entry["discipline"], entry["source_activity_id"], metrics
+
+
+def import_garmin(archive: Path, confirmed: bool, root: Path = ROOT) -> None:
+    candidates = garmin_profile_candidates(archive)
+    existing = {_entry_identity(entry) for entry in load_entries(root)}
+    new = [entry for entry in candidates if _entry_identity(entry) not in existing]
+    print(f"Garmin performance changes found: {len(candidates)}")
+    print(f"New archive entries: {len(new)}\n")
+    for entry in new:
+        values = ", ".join(f"{key}={metric['value']} {metric['unit']}" for key, metric in entry["metrics"].items())
+        print(f"{entry['measured_at'][:10]}  {entry['discipline']:<4}  {values}  [confidence: medium]")
+    if not confirmed:
+        print("\nPreview only. Re-run with --confirm to add these entries.")
+        return
+    for entry in new:
+        temporary = root / ".garmin-profile-entry.json"
+        temporary.write_text(json.dumps(entry), encoding="utf-8")
+        try:
+            add_entry(temporary, root)
+        finally:
+            temporary.unlink(missing_ok=True)
+    print(f"\nImported {len(new)} Garmin profile entries.")
+
+
 def show_current(root: Path = ROOT) -> None:
     current = build_current(load_entries(root))
     disciplines = current["disciplines"]
@@ -165,6 +305,9 @@ def main() -> int:
     add.add_argument("file", type=Path)
     sub.add_parser("rebuild", help="Regenerate current.json and history.csv")
     sub.add_parser("show", help="Show the latest known values")
+    garmin = sub.add_parser("import-garmin", help="Preview or import historical Garmin performance estimates")
+    garmin.add_argument("archive", nargs="?", type=Path, default=DEFAULT_GARMIN_ARCHIVE)
+    garmin.add_argument("--confirm", action="store_true", help="Write new append-only entries")
     args = parser.parse_args()
     try:
         if args.command == "add":
@@ -172,8 +315,10 @@ def main() -> int:
         elif args.command == "rebuild":
             current, history = write_outputs()
             print(f"Generated: {current}\nGenerated: {history}")
-        else:
+        elif args.command == "show":
             show_current()
+        elif args.command == "import-garmin":
+            import_garmin(args.archive, args.confirm)
         return 0
     except ProfileError as exc:
         print(f"Error: {exc}", file=sys.stderr)
