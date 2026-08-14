@@ -7,6 +7,7 @@ Local tooling for planning triathlon training in Intervals.icu and maintaining a
 - `intervals_icu_tool/`: command-line tool, tests, examples, and detailed usage documentation
 - `plans/`: planned workouts in the JSON format accepted by the uploader
 - `performance_profile/`: append-only history of thresholds, zones and performance parameters, plus generated current and CSV views
+- `workout_catalog/`: searchable, reusable workout templates that can be scheduled in Intervals.icu
 
 ## Private local data
 
@@ -60,6 +61,13 @@ Find and download missing recent activities, incomplete wellness days and new Ga
 ```sh
 python3 intervals_icu_tool/intervals_icu.py sync
 python3 intervals_icu_tool/intervals_icu.py sync --confirm
+```
+
+Search and schedule reusable workouts:
+
+```sh
+python3 intervals_icu_tool/intervals_icu.py catalog search threshold
+python3 intervals_icu_tool/intervals_icu.py catalog schedule bike-ftp-test-20min-aero --date YYYY-MM-DD --start-time HH:MM
 ```
 
 See [`intervals_icu_tool/README.md`](intervals_icu_tool/README.md) for all commands, archive import workflows, and safety details.

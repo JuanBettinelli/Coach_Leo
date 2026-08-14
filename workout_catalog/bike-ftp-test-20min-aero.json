@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "bike-ftp-test-20min-aero",
+  "type": "Ride",
+  "name": "Rad-Schwellentest indoor – 20 min",
+  "tags": ["aero", "ftp", "indoor", "test", "threshold"],
+  "goals": ["FTP bestimmen", "Aeroposition testen"],
+  "duration_minutes": 71,
+  "description": "Warmup\n- Progressiv einfahren 15m ramp 50-75%\n\nActivation 3x\n- Hohe Kadenz 1m 90% 100-110rpm\n- Locker 1m 50%\n\nPreload\n- Hart 5m 110%\n- Locker 10m 50%\n\nTest\n- 20min-Test 20m freeride\n\nCooldown\n- Ausrollen 15m 50% intensity=cooldown\n\nERG im 20-min-Test ausschalten und maximal gleichmaessig in Aeroposition fahren.",
+  "notes": "Powermeter und Indoor-Trainer vor dem Test kalibrieren; Ventilation, Ernährung und Aeroposition dokumentieren."
+}

@@ -2,6 +2,7 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 import intervals_icu
 
@@ -35,6 +36,43 @@ class PlanTests(unittest.TestCase):
         first = intervals_icu.stable_external_id(event)
         second = intervals_icu.stable_external_id(dict(event))
         self.assertEqual(first, second)
+
+    def test_catalog_add_search_and_schedule(self):
+        workout = {
+            "id": "run-threshold-3x10",
+            "type": "Run",
+            "name": "Threshold 3 x 10 min",
+            "tags": ["Threshold", "Intervals"],
+            "goals": ["Lactate threshold"],
+            "duration_minutes": 55,
+            "description": "Main 3x\n- Threshold 10m Z4 HR\n- Recovery 3m Z1 HR",
+        }
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            source = root / "source.json"
+            catalog = root / "catalog"
+            source.write_text(json.dumps(workout))
+            intervals_icu.add_catalog_workout(source, catalog, False)
+            loaded = intervals_icu.load_catalog(catalog)
+            self.assertEqual(["intervals", "threshold"], loaded[workout["id"]]["tags"])
+            self.assertTrue(intervals_icu.catalog_matches(loaded[workout["id"]], "lactate 3x", "Run", "threshold"))
+            self.assertFalse(intervals_icu.catalog_matches(loaded[workout["id"]], "recovery", "Ride", None))
+            with patch.object(intervals_icu, "api_request", return_value=[{"id": "e1"}]) as request:
+                intervals_icu.schedule_catalog_workout(workout["id"], "2026-08-20", "18:30", catalog, True)
+            body = request.call_args.args[2][0]
+            self.assertEqual("2026-08-20T18:30:00", body["start_date_local"])
+            self.assertEqual("coach-leo-catalog-run-threshold-3x10-2026-08-20-1830", body["external_id"])
+
+    def test_catalog_rejects_duplicate_without_replace(self):
+        workout = {"id": "run-easy", "type": "Run", "name": "Easy", "description": "Main\n- Easy 30m Z2 HR"}
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            source = root / "source.json"
+            catalog = root / "catalog"
+            source.write_text(json.dumps(workout))
+            intervals_icu.add_catalog_workout(source, catalog, False)
+            with self.assertRaises(intervals_icu.ToolError):
+                intervals_icu.add_catalog_workout(source, catalog, False)
 
     def test_duplicate_external_id_is_rejected(self):
         event = {

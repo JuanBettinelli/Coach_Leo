@@ -35,6 +35,7 @@ DEFAULT_GARMIN_ARCHIVE = Path(
     "/Users/juanbettinelli/Documents/AI_Coach/2_Garmin_Bulk_Download"
 )
 DEFAULT_SYNC_LOOKBACK_DAYS = 14
+DEFAULT_CATALOG_DIR = Path(__file__).resolve().parents[1] / "workout_catalog"
 LOCAL_TIMEZONE = ZoneInfo("Europe/Berlin")
 ALLOWED_TYPES = {
     "Ride",
@@ -1102,6 +1103,119 @@ def delete_event(external_id: str, confirmed: bool) -> None:
     print(f"Delete request completed for: {external_id}")
 
 
+def normalize_catalog_workout(value: dict[str, Any], source: Path | None = None) -> dict[str, Any]:
+    missing = [key for key in ("id", "type", "name", "description") if not value.get(key)]
+    if missing:
+        raise ToolError(f"Catalog workout missing required fields: {', '.join(missing)}")
+    workout_id = str(value["id"]).strip().lower()
+    if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", workout_id):
+        raise ToolError("Catalog id must contain lowercase letters, numbers and single hyphens")
+    workout_type = str(value["type"])
+    if workout_type not in ALLOWED_TYPES:
+        raise ToolError(f"Unsupported catalog workout type {workout_type!r}")
+    tags = value.get("tags") or []
+    if not isinstance(tags, list) or any(not isinstance(tag, str) or not tag.strip() for tag in tags):
+        raise ToolError("Catalog tags must be an array of non-empty strings")
+    duration = value.get("duration_minutes")
+    if duration is not None and (not isinstance(duration, (int, float)) or duration <= 0):
+        raise ToolError("duration_minutes must be positive")
+    description = str(value["description"]).strip()
+    return {
+        "schema_version": 1,
+        "id": workout_id,
+        "type": workout_type,
+        "name": str(value["name"]).strip(),
+        "tags": sorted({tag.strip().lower() for tag in tags}),
+        "goals": [str(goal).strip() for goal in (value.get("goals") or []) if str(goal).strip()],
+        "duration_minutes": duration,
+        "description": description,
+        "notes": str(value.get("notes") or "").strip(),
+        "source_file": str(source) if source else "",
+        "warnings": validate_description(description),
+    }
+
+
+def load_catalog(catalog_dir: Path = DEFAULT_CATALOG_DIR) -> dict[str, dict[str, Any]]:
+    catalog: dict[str, dict[str, Any]] = {}
+    for path in sorted(catalog_dir.glob("*.json")):
+        workout = normalize_catalog_workout(load_json(path), path)
+        if workout["id"] in catalog:
+            raise ToolError(f"Duplicate catalog id {workout['id']!r}: {path}")
+        catalog[workout["id"]] = workout
+    return catalog
+
+
+def catalog_matches(workout: dict[str, Any], query: str = "", workout_type: str | None = None, tag: str | None = None) -> bool:
+    if workout_type and workout["type"].lower() != workout_type.lower():
+        return False
+    if tag and tag.lower() not in workout["tags"]:
+        return False
+    terms = [term for term in query.lower().split() if term]
+    haystack = " ".join([workout["id"], workout["type"], workout["name"], *workout["tags"], *workout["goals"], workout["description"], workout["notes"]]).lower()
+    return all(term in haystack for term in terms)
+
+
+def print_catalog(workouts: list[dict[str, Any]]) -> None:
+    print(f"Catalog workouts: {len(workouts)}\n")
+    for workout in sorted(workouts, key=lambda item: (item["type"], item["name"].lower())):
+        duration = f"{workout['duration_minutes']:g} min" if workout["duration_minutes"] else "duration from steps"
+        print(f"{workout['id']:<34} {workout['type']:<15} {duration:<20} {workout['name']}")
+        if workout["tags"]:
+            print(f"  tags: {', '.join(workout['tags'])}")
+
+
+def add_catalog_workout(source: Path, catalog_dir: Path, replace: bool) -> None:
+    workout = normalize_catalog_workout(load_json(source), source)
+    destination = catalog_dir / f"{workout['id']}.json"
+    if destination.exists() and not replace:
+        raise ToolError(f"Catalog workout already exists: {destination}. Use --replace to update it.")
+    stored = {key: value for key, value in workout.items() if key not in {"source_file", "warnings"}}
+    atomic_write(destination, json_bytes(stored))
+    action = "Updated" if replace else "Added"
+    print(f"{action}: {destination}")
+    for warning in workout["warnings"]:
+        print(f"Warning: {warning}")
+
+
+def show_catalog_workout(workout_id: str, catalog_dir: Path) -> None:
+    workout = load_catalog(catalog_dir).get(workout_id)
+    if not workout:
+        raise ToolError(f"Catalog workout not found: {workout_id}")
+    print(f"{workout['name']} [{workout['id']}]")
+    print(f"Type: {workout['type']}")
+    print(f"Duration: {workout['duration_minutes'] or 'from structured steps'}")
+    print(f"Tags: {', '.join(workout['tags']) or '-'}")
+    print(f"Goals: {', '.join(workout['goals']) or '-'}\n")
+    print(workout["description"])
+    if workout["notes"]:
+        print(f"\nNotes:\n{workout['notes']}")
+
+
+def schedule_catalog_workout(workout_id: str, date_value: str, start_time: str, catalog_dir: Path, confirmed: bool) -> None:
+    workout = load_catalog(catalog_dir).get(workout_id)
+    if not workout:
+        raise ToolError(f"Catalog workout not found: {workout_id}")
+    time_slug = start_time.replace(":", "")
+    raw_event = {
+        "date": date_value,
+        "start_time": start_time,
+        "type": workout["type"],
+        "name": workout["name"],
+        "description": workout["description"],
+        "external_id": f"coach-leo-catalog-{workout_id}-{date_value}-{time_slug}",
+    }
+    event, warnings = normalize_event(raw_event, 1)
+    print_preview([event], warnings)
+    print(f"Catalog source: {workout_id}")
+    if not confirmed:
+        print("\nPreview only. Re-run with --confirm to schedule this workout.")
+        return
+    response = api_request("POST", "/athlete/0/events/bulk?upsert=true", [event])
+    uploaded = response[0] if isinstance(response, list) and response else response
+    event_id = uploaded.get("id") if isinstance(uploaded, dict) else None
+    print(f"\nScheduled in Intervals.icu{f' as {event_id}' if event_id else ''}.")
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
@@ -1161,6 +1275,25 @@ def build_parser() -> argparse.ArgumentParser:
     sync.add_argument("--lookback-days", type=int, default=DEFAULT_SYNC_LOOKBACK_DAYS)
     sync.add_argument("--output", type=Path, default=DEFAULT_DOWNLOAD_DIR)
     sync.add_argument("--confirm", action="store_true", help="Download and import detected data")
+
+    catalog = sub.add_parser("catalog", help="Manage and schedule reusable workout templates")
+    catalog.add_argument("--catalog-dir", type=Path, default=DEFAULT_CATALOG_DIR)
+    catalog_sub = catalog.add_subparsers(dest="catalog_command", required=True)
+    catalog_sub.add_parser("list", help="List all catalog workouts")
+    search = catalog_sub.add_parser("search", help="Search catalog text, tags and goals")
+    search.add_argument("query", nargs="?", default="")
+    search.add_argument("--type", dest="workout_type")
+    search.add_argument("--tag")
+    show = catalog_sub.add_parser("show", help="Show a complete workout template")
+    show.add_argument("id")
+    add_workout = catalog_sub.add_parser("add", help="Validate and save a workout JSON file")
+    add_workout.add_argument("file", type=Path)
+    add_workout.add_argument("--replace", action="store_true")
+    schedule = catalog_sub.add_parser("schedule", help="Preview or schedule a catalog workout")
+    schedule.add_argument("id")
+    schedule.add_argument("--date", required=True)
+    schedule.add_argument("--start-time", default="18:00")
+    schedule.add_argument("--confirm", action="store_true")
     return parser
 
 
@@ -1188,6 +1321,18 @@ def main() -> int:
             import_garmin_wellness(args.archive, args.output, args.confirm)
         elif args.command == "sync":
             sync_missing(args.output, args.confirm, args.since, args.lookback_days)
+        elif args.command == "catalog":
+            if args.catalog_command == "list":
+                print_catalog(list(load_catalog(args.catalog_dir).values()))
+            elif args.catalog_command == "search":
+                matches = [workout for workout in load_catalog(args.catalog_dir).values() if catalog_matches(workout, args.query, args.workout_type, args.tag)]
+                print_catalog(matches)
+            elif args.catalog_command == "show":
+                show_catalog_workout(args.id, args.catalog_dir)
+            elif args.catalog_command == "add":
+                add_catalog_workout(args.file, args.catalog_dir, args.replace)
+            elif args.catalog_command == "schedule":
+                schedule_catalog_workout(args.id, args.date, args.start_time, args.catalog_dir, args.confirm)
         return 0
     except (ToolError, subprocess.CalledProcessError) as exc:
         print(f"Error: {exc}", file=sys.stderr)

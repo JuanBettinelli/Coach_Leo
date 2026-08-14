@@ -1,0 +1,10 @@
+{
+  "id": "run-example-session",
+  "type": "Run",
+  "name": "Example session",
+  "tags": ["aerobic", "zone-2"],
+  "goals": ["Example goal"],
+  "duration_minutes": 60,
+  "description": "Main\n- Easy running 60m Z2 HR",
+  "notes": "Copy to a .json file and replace the example values."
+}

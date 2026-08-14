@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "run-aerobic-heat-75min",
+  "type": "Run",
+  "name": "Hitzelauf aerob – 75 min",
+  "tags": ["aerobic", "heat-adaptation", "zone-2", "triathlon"],
+  "goals": ["Aerobe Ausdauer", "Hitzeadaptation"],
+  "duration_minutes": 75,
+  "description": "Warmup\n- Einlaufen 10m Z1 HR intensity=warmup\n\nMain\n- Aerober Hitzeblock 60m Z2 HR intensity=active\n\nCooldown\n- Auslaufen 5m Z1 HR intensity=cooldown\n\nNach Herzfrequenz und RPE steuern, nicht nach normaler Pace.",
+  "notes": "Nur bei guter Erholung und ausreichender Hydrierung als gezielte Hitzeeinheit verwenden."
+}
