@@ -1,0 +1,18 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2017/07/17/trainingsplan-02-schnelligkeitsausdauer-3-000m/",
+  "distance_m": 2800,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-002",
+  "name": "#02: Schnelligkeitsausdauer (SA), Umfang: 2.800 Meter",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2017/07/17/trainingsplan-02-schnelligkeitsausdauer-3-000m/",
+  "tags": [
+    "docswim",
+    "endurance",
+    "swim"
+  ],
+  "type": "Swim"
+}

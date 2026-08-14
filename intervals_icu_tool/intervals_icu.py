@@ -19,6 +19,7 @@ import sys
 import urllib.error
 import urllib.parse
 import urllib.request
+from html.parser import HTMLParser
 from pathlib import Path
 from typing import Any
 from zoneinfo import ZoneInfo
@@ -36,6 +37,7 @@ DEFAULT_GARMIN_ARCHIVE = Path(
 )
 DEFAULT_SYNC_LOOKBACK_DAYS = 14
 DEFAULT_CATALOG_DIR = Path(__file__).resolve().parents[1] / "workout_catalog"
+DOCSWIM_CATALOG_URL = "https://docswim.de/trainingsplaene/"
 LOCAL_TIMEZONE = ZoneInfo("Europe/Berlin")
 ALLOWED_TYPES = {
     "Ride",
@@ -1130,6 +1132,9 @@ def normalize_catalog_workout(value: dict[str, Any], source: Path | None = None)
         "duration_minutes": duration,
         "description": description,
         "notes": str(value.get("notes") or "").strip(),
+        "distance_m": int(value["distance_m"]) if isinstance(value.get("distance_m"), (int, float)) else None,
+        "source_url": str(value.get("source_url") or "").strip(),
+        "content_status": str(value.get("content_status") or "structured").strip(),
         "source_file": str(source) if source else "",
         "warnings": validate_description(description),
     }
@@ -1175,6 +1180,111 @@ def add_catalog_workout(source: Path, catalog_dir: Path, replace: bool) -> None:
     print(f"{action}: {destination}")
     for warning in workout["warnings"]:
         print(f"Warning: {warning}")
+
+
+class DocSwimCatalogParser(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.in_paragraph = False
+        self.text: list[str] = []
+        self.links: list[str] = []
+        self.rows: list[tuple[int, str, str]] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        if tag == "p":
+            self.in_paragraph = True
+            self.text, self.links = [], []
+        elif self.in_paragraph and tag == "a":
+            href = dict(attrs).get("href")
+            if href:
+                self.links.append(href)
+
+    def handle_data(self, data: str) -> None:
+        if self.in_paragraph:
+            self.text.append(data)
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag != "p" or not self.in_paragraph:
+            return
+        text = " ".join("".join(self.text).split())
+        match = re.search(r"TRAININGSPLAN\s*#(\d+)\s*:\s*(.*?)(?:\s*>+\s*KLICK)?$", text, re.I)
+        if match:
+            self.rows.append((int(match.group(1)), match.group(2).strip(), self.links[-1] if self.links else ""))
+        self.in_paragraph = False
+
+
+def docswim_tags(title: str) -> list[str]:
+    lowered = title.lower()
+    tag_text = lowered.replace("grundlagen", "")
+    mapping = {
+        "ga1": "ga1", "ga2": "ga2", "technik": "technique", "tempo": "speed",
+        "speed": "speed", "sprint": "sprint", "ausdauer": "endurance", "regeneration": "recovery",
+        "rekom": "recovery", "lagen": "individual-medley", "atem": "breathing", "hypox": "breathing",
+        "kraft": "strength", "test": "test", "wettkampf": "race-preparation", "race": "race-preparation",
+        "kraul": "freestyle", "paddles": "equipment", "flossen": "equipment",
+    }
+    return sorted({tag for needle, tag in mapping.items() if needle in tag_text} | ({"ga1"} if "ga1" in lowered else set()) | {"docswim", "swim"})
+
+
+def parse_docswim_catalog(html: str) -> list[dict[str, Any]]:
+    parser = DocSwimCatalogParser()
+    parser.feed(html)
+    latest: dict[int, tuple[str, str]] = {}
+    for number, title, url in parser.rows:
+        latest[number] = (title, url)
+    workouts = []
+    for number, (raw_title, url) in sorted(latest.items()):
+        upcoming = "demnächst" in raw_title.lower() or not url
+        title = re.sub(r"\s*>+\s*demnächst\s*$", "", raw_title, flags=re.I).strip()
+        distance_match = re.search(r"(?<!\d)(\d{1,2})[. ]?(\d{3})\s*(?:m|meter)\b", title, re.I)
+        if not distance_match:
+            distance_match = re.search(r"(?<!\d)(\d{1,2})[. ](\d{3})\s*$", title)
+        distance = int(distance_match.group(1) + distance_match.group(2)) if distance_match else None
+        name = f"#{number:02d}: {title}"
+        description = (
+            f"External DocSwim workout reference. Original plan: {url}"
+            if url else "External DocSwim workout reference. The source page marks this plan as upcoming."
+        )
+        workouts.append(normalize_catalog_workout({
+            "id": f"docswim-{number:03d}", "type": "Swim", "name": name,
+            "tags": docswim_tags(title), "goals": [], "distance_m": distance,
+            "description": description, "notes": "Metadata only. Full workout steps remain with the original publisher.",
+            "source_url": url, "content_status": "upcoming" if upcoming else "external_reference",
+        }))
+    return workouts
+
+
+def download_public_text(url: str) -> str:
+    request = urllib.request.Request(url, headers={"User-Agent": "Coach-Leo-workout-catalog/1.0"})
+    verify_paths = ssl.get_default_verify_paths()
+    system_ca = Path("/etc/ssl/cert.pem")
+    context = ssl.create_default_context(cafile=str(system_ca)) if verify_paths.cafile is None and system_ca.exists() else ssl.create_default_context()
+    try:
+        with urllib.request.urlopen(request, timeout=30, context=context) as response:
+            return response.read().decode("utf-8", errors="replace")
+    except (urllib.error.HTTPError, urllib.error.URLError) as exc:
+        raise ToolError(f"Could not download DocSwim catalog: {exc}") from exc
+
+
+def import_docswim_catalog(catalog_dir: Path, url: str, confirmed: bool) -> None:
+    workouts = parse_docswim_catalog(download_public_text(url))
+    if not workouts:
+        raise ToolError("No DocSwim workouts found; the source-page structure may have changed")
+    available = sum(item["content_status"] == "external_reference" for item in workouts)
+    upcoming = len(workouts) - available
+    existing = sum((catalog_dir / f"{item['id']}.json").exists() for item in workouts)
+    print(f"DocSwim catalog entries found: {len(workouts)}")
+    print(f"Available source links: {available}")
+    print(f"Marked upcoming: {upcoming}")
+    print(f"Existing entries to update: {existing}")
+    print(f"Destination: {catalog_dir}")
+    if not confirmed:
+        print("\nPreview only. Re-run with --confirm to write metadata entries.")
+        return
+    for workout in workouts:
+        stored = {key: value for key, value in workout.items() if key not in {"source_file", "warnings"}}
+        atomic_write(catalog_dir / f"{workout['id']}.json", json_bytes(stored))
+    print(f"\nImported or updated {len(workouts)} DocSwim metadata entries.")
 
 
 def show_catalog_workout(workout_id: str, catalog_dir: Path) -> None:
@@ -1289,6 +1399,9 @@ def build_parser() -> argparse.ArgumentParser:
     add_workout = catalog_sub.add_parser("add", help="Validate and save a workout JSON file")
     add_workout.add_argument("file", type=Path)
     add_workout.add_argument("--replace", action="store_true")
+    docswim = catalog_sub.add_parser("import-docswim", help="Import DocSwim names, distances and source links")
+    docswim.add_argument("--url", default=DOCSWIM_CATALOG_URL)
+    docswim.add_argument("--confirm", action="store_true")
     schedule = catalog_sub.add_parser("schedule", help="Preview or schedule a catalog workout")
     schedule.add_argument("id")
     schedule.add_argument("--date", required=True)
@@ -1331,6 +1444,8 @@ def main() -> int:
                 show_catalog_workout(args.id, args.catalog_dir)
             elif args.catalog_command == "add":
                 add_catalog_workout(args.file, args.catalog_dir, args.replace)
+            elif args.catalog_command == "import-docswim":
+                import_docswim_catalog(args.catalog_dir, args.url, args.confirm)
             elif args.catalog_command == "schedule":
                 schedule_catalog_workout(args.id, args.date, args.start_time, args.catalog_dir, args.confirm)
         return 0

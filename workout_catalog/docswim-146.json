@@ -1,0 +1,18 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2023/03/06/trainingsplan-146-der-6x50-meter-stress-test-3-200m/",
+  "distance_m": 3200,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-146",
+  "name": "#146: Der 6×50-Meter-STRESSTEST, 3.200m",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2023/03/06/trainingsplan-146-der-6x50-meter-stress-test-3-200m/",
+  "tags": [
+    "docswim",
+    "swim",
+    "test"
+  ],
+  "type": "Swim"
+}

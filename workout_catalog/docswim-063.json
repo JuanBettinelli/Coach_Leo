@@ -1,0 +1,17 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2018/10/15/trainingsplan-63-variable-intervall-pyramide-fuer-intensive-ausdauer-3-200-meter/",
+  "distance_m": 3200,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-063",
+  "name": "#63: Stapel-Intervalle und Pyramiden-Training, 3.200m",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2018/10/15/trainingsplan-63-variable-intervall-pyramide-fuer-intensive-ausdauer-3-200-meter/",
+  "tags": [
+    "docswim",
+    "swim"
+  ],
+  "type": "Swim"
+}

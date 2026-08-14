@@ -1,0 +1,18 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2019/08/26/trainingsplan-99-kraulschwimmen-lernen-der-kraul-kurs-teil-2b-2-1-700m/",
+  "distance_m": 1900,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-099",
+  "name": "#99: KRAUL-KURS – die FORTSETZUNG Teil 2/3, 1.900m",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2019/08/26/trainingsplan-99-kraulschwimmen-lernen-der-kraul-kurs-teil-2b-2-1-700m/",
+  "tags": [
+    "docswim",
+    "freestyle",
+    "swim"
+  ],
+  "type": "Swim"
+}

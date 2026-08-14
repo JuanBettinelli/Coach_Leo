@@ -1,0 +1,17 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2018/03/26/trainingsplan-38-training-nach-dem-kiss-prinzip-3-700-meter/",
+  "distance_m": 3700,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-038",
+  "name": "#38: K-I-S-S mit 1500-800-400-200-100+50, 3.700m",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2018/03/26/trainingsplan-38-training-nach-dem-kiss-prinzip-3-700-meter/",
+  "tags": [
+    "docswim",
+    "swim"
+  ],
+  "type": "Swim"
+}

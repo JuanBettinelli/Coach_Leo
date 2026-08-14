@@ -1,0 +1,17 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2022/08/08/trainingsplan-138-formerhaltung-in-der-uebergangsphase-3-200-meter/",
+  "distance_m": 3200,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-138",
+  "name": "#138: FORM-ERHALTUNG, auf hohem Niveau die Form halten, 3.200m",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2022/08/08/trainingsplan-138-formerhaltung-in-der-uebergangsphase-3-200-meter/",
+  "tags": [
+    "docswim",
+    "swim"
+  ],
+  "type": "Swim"
+}

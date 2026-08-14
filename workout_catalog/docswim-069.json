@@ -1,0 +1,17 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2018/11/26/trainingsplan-69-die-virtuelle-1-500-meter-bestzeit-3-000-meter/",
+  "distance_m": 3000,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-069",
+  "name": "#69: Deine virtuelle 1.500-Meter-Bestzeit, 3.000m",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2018/11/26/trainingsplan-69-die-virtuelle-1-500-meter-bestzeit-3-000-meter/",
+  "tags": [
+    "docswim",
+    "swim"
+  ],
+  "type": "Swim"
+}

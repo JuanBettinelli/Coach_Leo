@@ -1,0 +1,17 @@
+{
+  "content_status": "upcoming",
+  "description": "External DocSwim workout reference. The source page marks this plan as upcoming.",
+  "distance_m": 2000,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-186",
+  "name": "#186: Der ALL-IN-2000er – hier ist alles drin!, 2.000m",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "",
+  "tags": [
+    "docswim",
+    "swim"
+  ],
+  "type": "Swim"
+}

@@ -1,0 +1,17 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/2026/07/02/trainingsplan-184-von-aerob-zu-anaerob-transition-3-100m/",
+  "distance_m": 3100,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-184",
+  "name": "#184: Von AEROB zu ANAEROB – Übergangsbereiche trainieren, 3.100m",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/2026/07/02/trainingsplan-184-von-aerob-zu-anaerob-transition-3-100m/",
+  "tags": [
+    "docswim",
+    "swim"
+  ],
+  "type": "Swim"
+}

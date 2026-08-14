@@ -1,0 +1,17 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2019/05/06/trainingsplan-89-der-plan-fuer-deine-neue-renn-dimension-3-100-meter/",
+  "distance_m": 3100,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-089",
+  "name": "#89: Neue Renn-Dimensionen erschließen mit diesem Plan, 3.100m,",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2019/05/06/trainingsplan-89-der-plan-fuer-deine-neue-renn-dimension-3-100-meter/",
+  "tags": [
+    "docswim",
+    "swim"
+  ],
+  "type": "Swim"
+}

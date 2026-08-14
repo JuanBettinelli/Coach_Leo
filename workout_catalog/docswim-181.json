@@ -1,0 +1,18 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/2026/04/29/trainingsplan-181/",
+  "distance_m": 3200,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-181",
+  "name": "#181: GA1-Training mit Zusatzeffekt , 3.200m",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/2026/04/29/trainingsplan-181/",
+  "tags": [
+    "docswim",
+    "ga1",
+    "swim"
+  ],
+  "type": "Swim"
+}

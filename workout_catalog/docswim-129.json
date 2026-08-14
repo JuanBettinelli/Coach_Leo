@@ -1,0 +1,18 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2021/08/23/trainingsplan-129-intensive-tempovariationen-3-300-meter/",
+  "distance_m": 3300,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-129",
+  "name": "#129: Intensive TEMPO-VARIATIONEN, 3.300m",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2021/08/23/trainingsplan-129-intensive-tempovariationen-3-300-meter/",
+  "tags": [
+    "docswim",
+    "speed",
+    "swim"
+  ],
+  "type": "Swim"
+}

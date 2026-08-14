@@ -1,0 +1,17 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2020/01/06/trainingsplan-112-wichtiges-rhythmus-training-3-100-meter/",
+  "distance_m": null,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-112",
+  "name": "#112: RHYTHMUS-TRAINING für schnellere Zeiten,",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2020/01/06/trainingsplan-112-wichtiges-rhythmus-training-3-100-meter/",
+  "tags": [
+    "docswim",
+    "swim"
+  ],
+  "type": "Swim"
+}

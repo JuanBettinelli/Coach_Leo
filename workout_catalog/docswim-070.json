@@ -1,0 +1,18 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2018/12/03/trainingsplan-70-atemlos-das-hypoxie-training-3-000-meter/",
+  "distance_m": 3000,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-070",
+  "name": "#70: Nie mehr atemlos – das Hypoxie-Training, 3.000m",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2018/12/03/trainingsplan-70-atemlos-das-hypoxie-training-3-000-meter/",
+  "tags": [
+    "breathing",
+    "docswim",
+    "swim"
+  ],
+  "type": "Swim"
+}

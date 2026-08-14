@@ -1,0 +1,18 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/2026/02/09/trainingsplan-178-tempo-einheit-von-olympiasiegerin-summer-mcintosh-3-200m/",
+  "distance_m": 3200,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-178",
+  "name": "#178: Das Tempo-Training von Summer McIntosh, 3.200m",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/2026/02/09/trainingsplan-178-tempo-einheit-von-olympiasiegerin-summer-mcintosh-3-200m/",
+  "tags": [
+    "docswim",
+    "speed",
+    "swim"
+  ],
+  "type": "Swim"
+}

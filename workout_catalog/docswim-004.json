@@ -1,0 +1,18 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2017/07/31/trainingsplan-04-regeneration-wassergefuehl-3-300m/",
+  "distance_m": 3400,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-004",
+  "name": "#04: Gezielte Regeneration & Wassergefühl (ReKom), Umfang: 3.400 Meter",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2017/07/31/trainingsplan-04-regeneration-wassergefuehl-3-300m/",
+  "tags": [
+    "docswim",
+    "recovery",
+    "swim"
+  ],
+  "type": "Swim"
+}

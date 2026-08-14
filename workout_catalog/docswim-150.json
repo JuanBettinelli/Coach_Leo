@@ -1,0 +1,19 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2023/08/07/trainingsplan-150-sprint-training-und-technik-transfer-3-500m/",
+  "distance_m": 3500,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-150",
+  "name": "#150: TECHNIK & KOORDINATION im TEMPO-BEREICH, 3.500m",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2023/08/07/trainingsplan-150-sprint-training-und-technik-transfer-3-500m/",
+  "tags": [
+    "docswim",
+    "speed",
+    "swim",
+    "technique"
+  ],
+  "type": "Swim"
+}

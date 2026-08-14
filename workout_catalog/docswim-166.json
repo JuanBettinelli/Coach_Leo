@@ -1,0 +1,20 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2025/01/20/trainingsplan-166-grundlagen-training-mit-technik-fokus-3-200m/",
+  "distance_m": 3200,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-166",
+  "name": "#166: Grundlagenausdauer (GA1) + Technik-Fokus, 3.200m",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2025/01/20/trainingsplan-166-grundlagen-training-mit-technik-fokus-3-200m/",
+  "tags": [
+    "docswim",
+    "endurance",
+    "ga1",
+    "swim",
+    "technique"
+  ],
+  "type": "Swim"
+}

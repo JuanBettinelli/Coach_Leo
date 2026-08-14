@@ -1,0 +1,17 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2019/11/25/trainingsplan-109-zentrale-und-periphere-ermuedung-steuern-3-200-meter/",
+  "distance_m": 3100,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-109",
+  "name": "#109: Zentrale und periphere Ermüdung steuern, 3.100m",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2019/11/25/trainingsplan-109-zentrale-und-periphere-ermuedung-steuern-3-200-meter/",
+  "tags": [
+    "docswim",
+    "swim"
+  ],
+  "type": "Swim"
+}

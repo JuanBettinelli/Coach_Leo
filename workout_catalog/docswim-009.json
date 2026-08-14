@@ -1,0 +1,19 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2017/09/04/trainingsplan-09-tempowechsel-training-3-500m/",
+  "distance_m": 3500,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-009",
+  "name": "#09: Tempowechsel & Fahrtspiele (S, GA2), Umfang: 3.500 Meter",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2017/09/04/trainingsplan-09-tempowechsel-training-3-500m/",
+  "tags": [
+    "docswim",
+    "ga2",
+    "speed",
+    "swim"
+  ],
+  "type": "Swim"
+}

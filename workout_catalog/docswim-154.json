@@ -1,0 +1,18 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2024/01/15/trainingsplan-154-hyper-speed-training-grundschnelligkeit-2-000m/",
+  "distance_m": 2000,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-154",
+  "name": "#154: Der Speed-Plan für höhere Geschwindigkeiten, 2.000m",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2024/01/15/trainingsplan-154-hyper-speed-training-grundschnelligkeit-2-000m/",
+  "tags": [
+    "docswim",
+    "speed",
+    "swim"
+  ],
+  "type": "Swim"
+}

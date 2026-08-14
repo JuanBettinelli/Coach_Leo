@@ -1,0 +1,17 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2018/11/19/trainingsplan-68-s-m-a-r-t-gegen-die-ermuedung-ankaempfen-3-400-meter/",
+  "distance_m": 3400,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-068",
+  "name": "#68: S-M-A-R-T-Strategie gegen die Ermüdung, 3.400m",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2018/11/19/trainingsplan-68-s-m-a-r-t-gegen-die-ermuedung-ankaempfen-3-400-meter/",
+  "tags": [
+    "docswim",
+    "swim"
+  ],
+  "type": "Swim"
+}

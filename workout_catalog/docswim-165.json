@@ -1,0 +1,18 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2024/12/23/trainingsplan-165-spezifisches-technik-training-mit-widerstaenden/",
+  "distance_m": null,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-165",
+  "name": "#165: 3 Trainingspläne für das Technik-Training „Overload“",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2024/12/23/trainingsplan-165-spezifisches-technik-training-mit-widerstaenden/",
+  "tags": [
+    "docswim",
+    "swim",
+    "technique"
+  ],
+  "type": "Swim"
+}

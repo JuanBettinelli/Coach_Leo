@@ -1,0 +1,17 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://www.youtube.com/watch?v=CyQHXtjc2EA",
+  "distance_m": 3200,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-021",
+  "name": "#21: Kreatives Pyramiden-Training, 3.200 Meter",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://www.youtube.com/watch?v=CyQHXtjc2EA",
+  "tags": [
+    "docswim",
+    "swim"
+  ],
+  "type": "Swim"
+}

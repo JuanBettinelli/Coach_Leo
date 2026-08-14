@@ -1,0 +1,17 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2019/06/03/trainingsplan-93-der-tapering-plan-fuer-die-letzte-trainingswoche/",
+  "distance_m": null,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-093",
+  "name": "#93: Der TAPERING-Plan für die letzte Trainingswoche",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2019/06/03/trainingsplan-93-der-tapering-plan-fuer-die-letzte-trainingswoche/",
+  "tags": [
+    "docswim",
+    "swim"
+  ],
+  "type": "Swim"
+}

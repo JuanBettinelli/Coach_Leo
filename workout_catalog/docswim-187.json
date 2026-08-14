@@ -1,0 +1,18 @@
+{
+  "content_status": "upcoming",
+  "description": "External DocSwim workout reference. The source page marks this plan as upcoming.",
+  "distance_m": 3000,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-187",
+  "name": "#187: KEEPING THE PACE – Tempotraining und -härte, 3.000m",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "",
+  "tags": [
+    "docswim",
+    "speed",
+    "swim"
+  ],
+  "type": "Swim"
+}

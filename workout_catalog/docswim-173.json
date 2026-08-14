@@ -1,0 +1,17 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2025/07/24/trainingsplan-173-intensives-aerobic-set-by-bob-bowman-3-000m/",
+  "distance_m": 3000,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-173",
+  "name": "#173: Grundlagen! Das Aerobic-Set von Meistertrainer Bob Bowman, 3.000m",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2025/07/24/trainingsplan-173-intensives-aerobic-set-by-bob-bowman-3-000m/",
+  "tags": [
+    "docswim",
+    "swim"
+  ],
+  "type": "Swim"
+}

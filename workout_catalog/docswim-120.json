@@ -1,0 +1,17 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2020/06/22/trainingsplan-120-der-effektive-freiwasser-trainingsplan-3-000-meter/",
+  "distance_m": 3000,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-120",
+  "name": "#120: Der perfekte FREIWASSER-Trainingsplan, 3.000m",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2020/06/22/trainingsplan-120-der-effektive-freiwasser-trainingsplan-3-000-meter/",
+  "tags": [
+    "docswim",
+    "swim"
+  ],
+  "type": "Swim"
+}

@@ -1,0 +1,18 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2025/03/27/trainingsplan-169-technik-training-2-0-next-level-mit-overload/",
+  "distance_m": null,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-169",
+  "name": "#169: Technik-Training 2.0 auf der Kurzbahn „Overload“",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2025/03/27/trainingsplan-169-technik-training-2-0-next-level-mit-overload/",
+  "tags": [
+    "docswim",
+    "swim",
+    "technique"
+  ],
+  "type": "Swim"
+}

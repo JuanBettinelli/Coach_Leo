@@ -1,0 +1,18 @@
+{
+  "content_status": "upcoming",
+  "description": "External DocSwim workout reference. The source page marks this plan as upcoming.",
+  "distance_m": 3500,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-188",
+  "name": "#188: LANGSTRECKEN-FOKUS, Technische Stabilität & Ausdauer, 3.500m",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "",
+  "tags": [
+    "docswim",
+    "endurance",
+    "swim"
+  ],
+  "type": "Swim"
+}

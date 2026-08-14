@@ -1,0 +1,18 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2025/03/10/trainingsplan-168-100-meter-training-des-olympiasiegers/",
+  "distance_m": 3200,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-168",
+  "name": "#168: TEMPO-Training des Olympiasiegers: Speed & Stehvermögen, 3.200 m",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2025/03/10/trainingsplan-168-100-meter-training-des-olympiasiegers/",
+  "tags": [
+    "docswim",
+    "speed",
+    "swim"
+  ],
+  "type": "Swim"
+}

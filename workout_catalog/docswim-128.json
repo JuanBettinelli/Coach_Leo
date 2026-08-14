@@ -1,0 +1,17 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2021/07/08/trainingsplan-128-die-4-wochen-trainings-challenge/",
+  "distance_m": null,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-128",
+  "name": "#128: 4-WOCHEN-TRAININGS-CHALLENGE mit 12 PLÄNEN",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2021/07/08/trainingsplan-128-die-4-wochen-trainings-challenge/",
+  "tags": [
+    "docswim",
+    "swim"
+  ],
+  "type": "Swim"
+}

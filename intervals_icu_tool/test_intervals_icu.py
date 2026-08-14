@@ -74,6 +74,17 @@ class PlanTests(unittest.TestCase):
             with self.assertRaises(intervals_icu.ToolError):
                 intervals_icu.add_catalog_workout(source, catalog, False)
 
+    def test_docswim_catalog_parser_preserves_number_title_distance_and_link(self):
+        html = '''<p><strong>TRAININGSPLAN #01:</strong> Grundlagen-Fundament (GA1), Umfang: 3.700 Meter <a href="https://docswim.example/1">&gt;&gt;&gt; KLICK</a></p>
+        <p><strong>TRAININGSPLAN #190:</strong> KURZSTRECKEN-FOKUS, Tempo und Technik, 3.100m &gt;&gt;&gt; demnächst</p>'''
+        workouts = intervals_icu.parse_docswim_catalog(html)
+        self.assertEqual(["docswim-001", "docswim-190"], [item["id"] for item in workouts])
+        self.assertEqual("#01: Grundlagen-Fundament (GA1), Umfang: 3.700 Meter", workouts[0]["name"])
+        self.assertEqual(3700, workouts[0]["distance_m"])
+        self.assertEqual("https://docswim.example/1", workouts[0]["source_url"])
+        self.assertEqual("external_reference", workouts[0]["content_status"])
+        self.assertEqual("upcoming", workouts[1]["content_status"])
+
     def test_duplicate_external_id_is_rejected(self):
         event = {
             "date": "2026-08-08",

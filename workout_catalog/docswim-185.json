@@ -1,0 +1,17 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/2026/07/23/trainingsplan-185-das-pausen-biest-1-500-meter/",
+  "distance_m": 1500,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-185",
+  "name": "#185: Das 1.500-METER-PAUSEN-BIEST – kurz & hart, 1.500m",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/2026/07/23/trainingsplan-185-das-pausen-biest-1-500-meter/",
+  "tags": [
+    "docswim",
+    "swim"
+  ],
+  "type": "Swim"
+}

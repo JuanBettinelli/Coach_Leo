@@ -1,0 +1,17 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2022/10/13/trainingsplan-140-meine-top-3-intervall-serien-formbooster/",
+  "distance_m": null,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-140",
+  "name": "#140: FORM-BOOSTER – 3 TOP-Intervall-Serien",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2022/10/13/trainingsplan-140-meine-top-3-intervall-serien-formbooster/",
+  "tags": [
+    "docswim",
+    "swim"
+  ],
+  "type": "Swim"
+}

@@ -1,0 +1,17 @@
+{
+  "content_status": "external_reference",
+  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2019/10/07/trainingsplan-105-schwunggymnastik-430-minuten-warm-up/",
+  "distance_m": null,
+  "duration_minutes": null,
+  "goals": [],
+  "id": "docswim-105",
+  "name": "#105: SCHWUNGGYMNASTIK & Warm-Up, Mobilisation",
+  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2019/10/07/trainingsplan-105-schwunggymnastik-430-minuten-warm-up/",
+  "tags": [
+    "docswim",
+    "swim"
+  ],
+  "type": "Swim"
+}
