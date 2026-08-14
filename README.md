@@ -2,6 +2,8 @@
 
 Local tooling for planning triathlon training in Intervals.icu and maintaining a structured archive of activities, training notes, and recovery data.
 
+LLMs and automated coding assistants should read `AL_Handshake.json` first. It contains the machine-oriented setup procedure, capabilities, data contracts, safety rules, and verification commands for this repository.
+
 ## Repository contents
 
 - `intervals_icu_tool/`: command-line tool, tests, examples, and detailed usage documentation

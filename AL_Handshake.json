@@ -1,0 +1,250 @@
+{
+  "spec": {
+    "id": "coach-leo-llm-handshake",
+    "version": "1.0.0",
+    "format": "json",
+    "purpose": "Machine-oriented bootstrap and operating contract for an LLM installing, configuring, or using Coach Leo.",
+    "canonical_file": "AL_Handshake.json",
+    "semantic_alias": "AI_Handshake"
+  },
+  "project": {
+    "name": "Coach Leo",
+    "repository": "https://github.com/JuanBettinelli/Coach_Leo",
+    "default_branch": "main",
+    "scope": [
+      "triathlon training planning",
+      "Intervals.icu calendar management",
+      "manual activity and wellness synchronization",
+      "Garmin and Strava archive ingestion",
+      "append-only performance-profile history",
+      "searchable reusable workout catalog"
+    ],
+    "non_goals": [
+      "medical diagnosis",
+      "unattended continuous synchronization",
+      "storage of API secrets in repository files",
+      "committing private activity, health, or location data"
+    ]
+  },
+  "runtime": {
+    "platform_primary": "macOS",
+    "python": ">=3.9",
+    "package_install_required": false,
+    "working_directory": "repository_root",
+    "secret_backends": [
+      "macOS Keychain via setup-key",
+      "INTERVALS_ICU_API_KEY environment variable"
+    ],
+    "external_services": {
+      "intervals_icu": {
+        "required_for_remote_operations": true,
+        "api_scope": "athlete associated with API key via athlete id 0"
+      },
+      "garmin_connect": {
+        "direct_api": false,
+        "integration": "Garmin -> Intervals.icu plus optional local Garmin account archive"
+      },
+      "strava": {
+        "direct_api": false,
+        "integration": "optional local Strava bulk archive"
+      }
+    }
+  },
+  "paths": {
+    "cli": "intervals_icu_tool/intervals_icu.py",
+    "cli_docs": "intervals_icu_tool/README.md",
+    "plan_example": "intervals_icu_tool/example_week.json",
+    "plans": "plans/",
+    "catalog": "workout_catalog/",
+    "catalog_docs": "workout_catalog/README.md",
+    "catalog_example": "workout_catalog/example_workout.json.example",
+    "docswim_source": "4_DocSwim/docswim_trainingsplaene.tex",
+    "docswim_importer": "intervals_icu_tool/import_docswim_latex.py",
+    "performance_cli": "performance_profile/performance_profile.py",
+    "performance_docs": "performance_profile/README.md",
+    "performance_current": "performance_profile/current.json",
+    "performance_history": "performance_profile/history.csv",
+    "performance_entries": "performance_profile/entries/",
+    "strava_archive_private": "1_Strava_Bulk_Download/",
+    "garmin_archive_private": "2_Garmin_Bulk_Download/",
+    "local_downloads_private": "3_Intervals_Download/"
+  },
+  "bootstrap": {
+    "ordered_steps": [
+      {
+        "id": "clone",
+        "command": "git clone https://github.com/JuanBettinelli/Coach_Leo.git && cd Coach_Leo",
+        "requires": ["Git", "repository access"]
+      },
+      {
+        "id": "verify_python",
+        "command": "python3 --version",
+        "accept": "Python >=3.9"
+      },
+      {
+        "id": "test",
+        "command": "PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s intervals_icu_tool -p 'test_*.py' -q && PYTHONDONTWRITEBYTECODE=1 python3 performance_profile/test_performance_profile.py -q",
+        "accept": "exit_code=0"
+      },
+      {
+        "id": "intervals_key",
+        "command": "python3 intervals_icu_tool/intervals_icu.py setup-key",
+        "requires": ["Intervals.icu API key from Settings -> Developer Settings"],
+        "secret_handling": "enter interactively; never echo, log, commit, or request key in chat"
+      },
+      {
+        "id": "create_private_directories",
+        "command": "mkdir -p 1_Strava_Bulk_Download 2_Garmin_Bulk_Download 3_Intervals_Download",
+        "note": "directories are gitignored"
+      },
+      {
+        "id": "optional_archives",
+        "action": "Place extracted Strava and Garmin account archives into their private directories; do not alter original archive content."
+      },
+      {
+        "id": "first_remote_check",
+        "command": "python3 intervals_icu_tool/intervals_icu.py sync",
+        "mutation": false,
+        "next_on_approval": "python3 intervals_icu_tool/intervals_icu.py sync --confirm"
+      }
+    ]
+  },
+  "operating_contract": {
+    "llm_read_order": [
+      "AL_Handshake.json",
+      "README.md",
+      "relevant subsystem README",
+      "performance_profile/current.json when athlete-specific prescription is needed"
+    ],
+    "rules": [
+      "Treat commands without --confirm as preview/read-only unless command documentation states otherwise.",
+      "Obtain user intent before commands with --confirm, deletion, upload, or external mutation.",
+      "Never expose, store, or commit credentials.",
+      "Never commit directories marked private.",
+      "Preserve training_diary.md during all refreshes and imports.",
+      "Preserve performance_profile/entries as append-only history; corrections are new entries.",
+      "Use stable external_id values so changed workouts update instead of duplicate.",
+      "Validate plans locally, preview remote changes, then confirm.",
+      "Do not schedule catalog workouts tagged needs-review without explicitly warning the user that source distance arithmetic is unresolved.",
+      "Do not infer athlete thresholds when current.json lacks sufficient evidence; record estimates with source, method, conditions, and confidence."
+    ]
+  },
+  "capabilities": {
+    "calendar": {
+      "validate_plan": "python3 intervals_icu_tool/intervals_icu.py validate PLAN.json",
+      "preview_upload": "python3 intervals_icu_tool/intervals_icu.py upload PLAN.json",
+      "confirm_upload": "python3 intervals_icu_tool/intervals_icu.py upload PLAN.json --confirm",
+      "list": "python3 intervals_icu_tool/intervals_icu.py list --from YYYY-MM-DD --to YYYY-MM-DD",
+      "delete_preview": "python3 intervals_icu_tool/intervals_icu.py delete EXTERNAL_ID",
+      "delete_confirm": "python3 intervals_icu_tool/intervals_icu.py delete EXTERNAL_ID --confirm"
+    },
+    "data_sync": {
+      "incremental_preview": "python3 intervals_icu_tool/intervals_icu.py sync",
+      "incremental_confirm": "python3 intervals_icu_tool/intervals_icu.py sync --confirm",
+      "activity_range": "python3 intervals_icu_tool/intervals_icu.py download --from YYYY-MM-DD --to YYYY-MM-DD [--confirm]",
+      "wellness_range": "python3 intervals_icu_tool/intervals_icu.py download-wellness --from YYYY-MM-DD --to YYYY-MM-DD [--confirm]",
+      "strava_archive": "python3 intervals_icu_tool/intervals_icu.py import-strava [--confirm]",
+      "garmin_wellness_archive": "python3 intervals_icu_tool/intervals_icu.py import-garmin-wellness [--confirm]"
+    },
+    "catalog": {
+      "list": "python3 intervals_icu_tool/intervals_icu.py catalog list",
+      "search": "python3 intervals_icu_tool/intervals_icu.py catalog search QUERY [--type TYPE] [--tag TAG]",
+      "show": "python3 intervals_icu_tool/intervals_icu.py catalog show ID",
+      "add": "python3 intervals_icu_tool/intervals_icu.py catalog add WORKOUT.json [--replace]",
+      "schedule": "python3 intervals_icu_tool/intervals_icu.py catalog schedule ID --date YYYY-MM-DD --start-time HH:MM [--confirm]",
+      "docswim": {
+        "source_plans": 180,
+        "pool_variants": [25, 50],
+        "generated_workouts": 360,
+        "regenerate_preview": "python3 intervals_icu_tool/import_docswim_latex.py",
+        "regenerate_confirm": "python3 intervals_icu_tool/import_docswim_latex.py --confirm",
+        "statuses": {
+          "structured_owner_authorized": "visible row arithmetic matches declared distance",
+          "structured_owner_authorized_needs_review": "implicit repeats, alternatives, or inconsistent source totals; inspect before scheduling",
+          "structured_user_provided": "manually curated; importer preserves it"
+        }
+      }
+    },
+    "performance_profile": {
+      "show": "python3 performance_profile/performance_profile.py show",
+      "add": "python3 performance_profile/performance_profile.py add ENTRY.json",
+      "rebuild": "python3 performance_profile/performance_profile.py rebuild",
+      "garmin_history_preview": "python3 performance_profile/performance_profile.py import-garmin",
+      "garmin_history_confirm": "python3 performance_profile/performance_profile.py import-garmin --confirm"
+    }
+  },
+  "data_contracts": {
+    "plan": {
+      "container": {"events": "array[event]"},
+      "event_required": {
+        "date": "YYYY-MM-DD",
+        "type": "Run|Ride|Swim|WeightTraining|Yoga|Walk|Hike|Other",
+        "name": "string",
+        "description": "Intervals.icu native workout text"
+      },
+      "event_optional": {
+        "start_time": "HH:MM",
+        "external_id": "stable unique string",
+        "color": "string"
+      }
+    },
+    "catalog_workout": {
+      "required": {
+        "id": "stable slug",
+        "type": "supported event type",
+        "name": "string",
+        "description": "Intervals.icu native workout text"
+      },
+      "optional": ["tags", "goals", "duration_minutes", "distance_m", "notes", "source_url", "content_status"]
+    },
+    "performance_entry": {
+      "required": ["measured_at", "discipline", "source", "metrics"],
+      "disciplines": ["bike", "run", "swim", "general"],
+      "metric_shape": {"value": "number", "unit": "string", "method": "string", "confidence": "low|medium|high"},
+      "comparability_conditions": ["indoor/outdoor", "aero/upright", "pool_length", "surface", "altitude", "temperature", "equipment", "protocol"]
+    }
+  },
+  "private_data": {
+    "never_commit": [
+      "1_Strava_Bulk_Download/",
+      "2_Garmin_Bulk_Download/",
+      "3_Intervals_Download/",
+      ".env*",
+      "*.key",
+      "*.pem",
+      "credentials*.json",
+      "secrets*.json"
+    ],
+    "activity_bundle": ["summary.json", "messages.json", "intervals_notes.md", "original activity file", "training_diary.md"],
+    "wellness_bundle": ["wellness.json", "wellness.md", "garmin_wellness.json", "garmin_wellness.md", "wellness_combined.md"]
+  },
+  "verification": {
+    "all_tests": "PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s intervals_icu_tool -p 'test_*.py' -q && PYTHONDONTWRITEBYTECODE=1 python3 performance_profile/test_performance_profile.py -q",
+    "repository_clean": "git status --short",
+    "plan_validation": "python3 intervals_icu_tool/intervals_icu.py validate PLAN.json",
+    "success_conditions": [
+      "tests exit 0",
+      "preview contains intended dates, names, steps, targets, and external ids",
+      "private data remains untracked",
+      "confirmed Intervals.icu response returns an event id",
+      "Garmin push_errors is null when checked through Intervals.icu"
+    ]
+  },
+  "llm_bootstrap_result": {
+    "report": [
+      "runtime and tests status",
+      "Intervals.icu credential configured yes/no without revealing value",
+      "available local archives",
+      "latest performance-profile date and confidence",
+      "catalog counts and needs-review count",
+      "next safe preview command"
+    ],
+    "stop_conditions": [
+      "missing user authorization for external mutation",
+      "ambiguous destructive target",
+      "missing API credential",
+      "invalid schema or failed tests",
+      "private data would be committed"
+    ]
+  }
+}

@@ -44,7 +44,7 @@ This imports plan number, original title, stated distance, search tags, availabi
 
 ## Authorized DocSwim LaTeX catalog
 
-The owner-authorized source export in `docswim_trainingsplaene.tex` can be converted into separate 25m- and 50m-pool workouts:
+The owner-authorized source export in `4_DocSwim/docswim_trainingsplaene.tex` can be converted into separate 25m- and 50m-pool workouts:
 
 ```sh
 python3 intervals_icu_tool/import_docswim_latex.py

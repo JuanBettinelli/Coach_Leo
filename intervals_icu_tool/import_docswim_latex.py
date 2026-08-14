@@ -12,7 +12,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_SOURCE = ROOT / "docswim_trainingsplaene.tex"
+DEFAULT_SOURCE = ROOT / "4_DocSwim" / "docswim_trainingsplaene.tex"
 DEFAULT_CATALOG = ROOT / "workout_catalog"
 
 
