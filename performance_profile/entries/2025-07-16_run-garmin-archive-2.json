@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "measured_at": "2025-07-16T00:00:00",
+  "discipline": "run",
+  "source": "garmin_archive",
+  "source_activity_id": "19754239392",
+  "conditions": {},
+  "metrics": {
+    "threshold_pace": {
+      "value": 279.1,
+      "unit": "s/km",
+      "method": "Converted from Garmin lactateThresholdSpeed",
+      "confidence": "medium"
+    }
+  },
+  "zones": [],
+  "notes": ""
+}

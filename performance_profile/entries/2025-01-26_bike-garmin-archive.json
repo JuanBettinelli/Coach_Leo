@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "measured_at": "2025-01-26T00:00:00",
+  "discipline": "bike",
+  "source": "garmin_archive",
+  "source_activity_id": "18109657906",
+  "conditions": {},
+  "metrics": {
+    "vo2max": {
+      "value": 56.0,
+      "unit": "ml/kg/min",
+      "method": "Garmin Firstbeat estimate",
+      "confidence": "medium"
+    }
+  },
+  "zones": [],
+  "notes": ""
+}

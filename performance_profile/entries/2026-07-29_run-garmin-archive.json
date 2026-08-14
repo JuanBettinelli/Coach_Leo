@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "measured_at": "2026-07-29T00:00:00",
+  "discipline": "run",
+  "source": "garmin_archive",
+  "source_activity_id": "",
+  "conditions": {},
+  "metrics": {
+    "vo2max": {
+      "value": 53.0,
+      "unit": "ml/kg/min",
+      "method": "Garmin Firstbeat estimate",
+      "confidence": "medium"
+    }
+  },
+  "zones": [],
+  "notes": ""
+}

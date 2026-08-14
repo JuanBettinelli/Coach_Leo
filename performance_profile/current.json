@@ -1,9 +1,175 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-08-13T09:23:15.991642+00:00",
+  "generated_at": "2026-08-14T20:31:09.597295+00:00",
   "disciplines": {
+    "bike": {
+      "metrics": {
+        "ftp": {
+          "value": 251,
+          "unit": "W",
+          "method": "Intervals.icu eFTP model; supported by 1020 seconds at 266 W",
+          "confidence": "medium",
+          "measured_at": "2026-08-14T17:06:29+02:00",
+          "source": "Intervals.icu power-model estimate",
+          "source_activity_id": "i175844204"
+        },
+        "vo2max": {
+          "value": 55.0,
+          "unit": "ml/kg/min",
+          "method": "Garmin Firstbeat estimate",
+          "confidence": "medium",
+          "measured_at": "2025-07-20T00:00:00",
+          "source": "garmin_archive",
+          "source_activity_id": "19789052127"
+        },
+        "lthr": {
+          "value": 171.0,
+          "unit": "bpm",
+          "method": "Garmin stored estimate",
+          "confidence": "medium",
+          "measured_at": "2025-07-26T00:00:00",
+          "source": "garmin_archive",
+          "source_activity_id": "19855191956"
+        },
+        "pmax_model": {
+          "value": 834,
+          "unit": "W",
+          "method": "Intervals.icu power-duration model",
+          "confidence": "medium",
+          "measured_at": "2026-08-14T17:06:29+02:00",
+          "source": "Intervals.icu power-model estimate",
+          "source_activity_id": "i175844204"
+        },
+        "w_prime": {
+          "value": 20879,
+          "unit": "J",
+          "method": "Intervals.icu power-duration model",
+          "confidence": "medium",
+          "measured_at": "2026-08-14T17:06:29+02:00",
+          "source": "Intervals.icu power-model estimate",
+          "source_activity_id": "i175844204"
+        }
+      },
+      "zone_systems": {
+        "derived_ftp_7_zone": {
+          "measured_at": "2026-06-06T00:00:00",
+          "zones": [
+            {
+              "name": "Z1",
+              "low": 0,
+              "high": 132,
+              "unit": "W",
+              "method": "Garmin/Coggan-style FTP percentages: 55/75/90/105/120/150%",
+              "confidence": "low"
+            },
+            {
+              "name": "Z2",
+              "low": 133,
+              "high": 181,
+              "unit": "W",
+              "method": "Garmin/Coggan-style FTP percentages: 55/75/90/105/120/150%",
+              "confidence": "low"
+            },
+            {
+              "name": "Z3",
+              "low": 182,
+              "high": 217,
+              "unit": "W",
+              "method": "Garmin/Coggan-style FTP percentages: 55/75/90/105/120/150%",
+              "confidence": "low"
+            },
+            {
+              "name": "Z4",
+              "low": 218,
+              "high": 253,
+              "unit": "W",
+              "method": "Garmin/Coggan-style FTP percentages: 55/75/90/105/120/150%",
+              "confidence": "low"
+            },
+            {
+              "name": "Z5",
+              "low": 254,
+              "high": 289,
+              "unit": "W",
+              "method": "Garmin/Coggan-style FTP percentages: 55/75/90/105/120/150%",
+              "confidence": "low"
+            },
+            {
+              "name": "Z6",
+              "low": 290,
+              "high": 362,
+              "unit": "W",
+              "method": "Garmin/Coggan-style FTP percentages: 55/75/90/105/120/150%",
+              "confidence": "low"
+            },
+            {
+              "name": "Z7",
+              "low": 363,
+              "high": null,
+              "unit": "W",
+              "method": "Garmin/Coggan-style FTP percentages: 55/75/90/105/120/150%",
+              "confidence": "low"
+            }
+          ]
+        },
+        "derived_lthr_5_zone": {
+          "measured_at": "2025-07-26T00:00:00",
+          "zones": [
+            {
+              "name": "Z1",
+              "low": 111,
+              "high": 136,
+              "unit": "bpm",
+              "method": "Garmin-style LTHR percentages: 65/80/89/95/100%",
+              "confidence": "low"
+            },
+            {
+              "name": "Z2",
+              "low": 137,
+              "high": 151,
+              "unit": "bpm",
+              "method": "Garmin-style LTHR percentages: 65/80/89/95/100%",
+              "confidence": "low"
+            },
+            {
+              "name": "Z3",
+              "low": 152,
+              "high": 161,
+              "unit": "bpm",
+              "method": "Garmin-style LTHR percentages: 65/80/89/95/100%",
+              "confidence": "low"
+            },
+            {
+              "name": "Z4",
+              "low": 162,
+              "high": 170,
+              "unit": "bpm",
+              "method": "Garmin-style LTHR percentages: 65/80/89/95/100%",
+              "confidence": "low"
+            },
+            {
+              "name": "Z5",
+              "low": 171,
+              "high": null,
+              "unit": "bpm",
+              "method": "Garmin-style LTHR percentages: 65/80/89/95/100%",
+              "confidence": "low"
+            }
+          ]
+        }
+      }
+    },
     "run": {
       "metrics": {
+        "vo2max": {
+          "value": 53.0,
+          "unit": "ml/kg/min",
+          "method": "Garmin Firstbeat estimate",
+          "confidence": "medium",
+          "measured_at": "2026-07-29T00:00:00",
+          "source": "garmin_archive",
+          "source_activity_id": ""
+        },
         "lthr": {
           "value": 174,
           "unit": "bpm",
@@ -51,6 +217,51 @@
         }
       },
       "zone_systems": {
+        "derived_lthr_5_zone": {
+          "measured_at": "2026-05-11T00:00:00",
+          "zones": [
+            {
+              "name": "Z1",
+              "low": 114,
+              "high": 139,
+              "unit": "bpm",
+              "method": "Garmin-style LTHR percentages: 65/80/89/95/100%",
+              "confidence": "low"
+            },
+            {
+              "name": "Z2",
+              "low": 140,
+              "high": 155,
+              "unit": "bpm",
+              "method": "Garmin-style LTHR percentages: 65/80/89/95/100%",
+              "confidence": "low"
+            },
+            {
+              "name": "Z3",
+              "low": 156,
+              "high": 165,
+              "unit": "bpm",
+              "method": "Garmin-style LTHR percentages: 65/80/89/95/100%",
+              "confidence": "low"
+            },
+            {
+              "name": "Z4",
+              "low": 166,
+              "high": 174,
+              "unit": "bpm",
+              "method": "Garmin-style LTHR percentages: 65/80/89/95/100%",
+              "confidence": "low"
+            },
+            {
+              "name": "Z5",
+              "low": 175,
+              "high": null,
+              "unit": "bpm",
+              "method": "Garmin-style LTHR percentages: 65/80/89/95/100%",
+              "confidence": "low"
+            }
+          ]
+        },
         "heart_rate_7_zone": {
           "measured_at": "2026-08-12T18:41:02+02:00",
           "zones": [

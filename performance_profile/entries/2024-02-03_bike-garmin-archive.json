@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "measured_at": "2024-02-03T00:00:00",
+  "discipline": "bike",
+  "source": "garmin_archive",
+  "source_activity_id": "13800107936",
+  "conditions": {},
+  "metrics": {
+    "ftp": {
+      "value": 205.0,
+      "unit": "W",
+      "method": "Garmin stored estimate",
+      "confidence": "medium"
+    }
+  },
+  "zones": [
+    {
+      "system": "derived_ftp_7_zone",
+      "name": "Z1",
+      "low": 0,
+      "high": 112,
+      "unit": "W",
+      "method": "Garmin/Coggan-style FTP percentages: 55/75/90/105/120/150%",
+      "confidence": "low"
+    },
+    {
+      "system": "derived_ftp_7_zone",
+      "name": "Z2",
+      "low": 113,
+      "high": 153,
+      "unit": "W",
+      "method": "Garmin/Coggan-style FTP percentages: 55/75/90/105/120/150%",
+      "confidence": "low"
+    },
+    {
+      "system": "derived_ftp_7_zone",
+      "name": "Z3",
+      "low": 154,
+      "high": 183,
+      "unit": "W",
+      "method": "Garmin/Coggan-style FTP percentages: 55/75/90/105/120/150%",
+      "confidence": "low"
+    },
+    {
+      "system": "derived_ftp_7_zone",
+      "name": "Z4",
+      "low": 184,
+      "high": 214,
+      "unit": "W",
+      "method": "Garmin/Coggan-style FTP percentages: 55/75/90/105/120/150%",
+      "confidence": "low"
+    },
+    {
+      "system": "derived_ftp_7_zone",
+      "name": "Z5",
+      "low": 215,
+      "high": 245,
+      "unit": "W",
+      "method": "Garmin/Coggan-style FTP percentages: 55/75/90/105/120/150%",
+      "confidence": "low"
+    },
+    {
+      "system": "derived_ftp_7_zone",
+      "name": "Z6",
+      "low": 246,
+      "high": 307,
+      "unit": "W",
+      "method": "Garmin/Coggan-style FTP percentages: 55/75/90/105/120/150%",
+      "confidence": "low"
+    },
+    {
+      "system": "derived_ftp_7_zone",
+      "name": "Z7",
+      "low": 308,
+      "high": null,
+      "unit": "W",
+      "method": "Garmin/Coggan-style FTP percentages: 55/75/90/105/120/150%",
+      "confidence": "low"
+    }
+  ],
+  "notes": ""
+}

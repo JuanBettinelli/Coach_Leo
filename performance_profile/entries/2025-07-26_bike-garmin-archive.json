@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "measured_at": "2025-07-26T00:00:00",
+  "discipline": "bike",
+  "source": "garmin_archive",
+  "source_activity_id": "19855191956",
+  "conditions": {},
+  "metrics": {
+    "ftp": {
+      "value": 258.0,
+      "unit": "W",
+      "method": "Garmin stored estimate",
+      "confidence": "medium"
+    },
+    "lthr": {
+      "value": 171.0,
+      "unit": "bpm",
+      "method": "Garmin stored estimate",
+      "confidence": "medium"
+    }
+  },
+  "zones": [
+    {
+      "system": "derived_ftp_7_zone",
+      "name": "Z1",
+      "low": 0,
+      "high": 141,
+      "unit": "W",
+      "method": "Garmin/Coggan-style FTP percentages: 55/75/90/105/120/150%",
+      "confidence": "low"
+    },
+    {
+      "system": "derived_ftp_7_zone",
+      "name": "Z2",
+      "low": 142,
+      "high": 193,
+      "unit": "W",
+      "method": "Garmin/Coggan-style FTP percentages: 55/75/90/105/120/150%",
+      "confidence": "low"
+    },
+    {
+      "system": "derived_ftp_7_zone",
+      "name": "Z3",
+      "low": 194,
+      "high": 231,
+      "unit": "W",
+      "method": "Garmin/Coggan-style FTP percentages: 55/75/90/105/120/150%",
+      "confidence": "low"
+    },
+    {
+      "system": "derived_ftp_7_zone",
+      "name": "Z4",
+      "low": 232,
+      "high": 270,
+      "unit": "W",
+      "method": "Garmin/Coggan-style FTP percentages: 55/75/90/105/120/150%",
+      "confidence": "low"
+    },
+    {
+      "system": "derived_ftp_7_zone",
+      "name": "Z5",
+      "low": 271,
+      "high": 309,
+      "unit": "W",
+      "method": "Garmin/Coggan-style FTP percentages: 55/75/90/105/120/150%",
+      "confidence": "low"
+    },
+    {
+      "system": "derived_ftp_7_zone",
+      "name": "Z6",
+      "low": 310,
+      "high": 386,
+      "unit": "W",
+      "method": "Garmin/Coggan-style FTP percentages: 55/75/90/105/120/150%",
+      "confidence": "low"
+    },
+    {
+      "system": "derived_ftp_7_zone",
+      "name": "Z7",
+      "low": 387,
+      "high": null,
+      "unit": "W",
+      "method": "Garmin/Coggan-style FTP percentages: 55/75/90/105/120/150%",
+      "confidence": "low"
+    },
+    {
+      "system": "derived_lthr_5_zone",
+      "name": "Z1",
+      "low": 111,
+      "high": 136,
+      "unit": "bpm",
+      "method": "Garmin-style LTHR percentages: 65/80/89/95/100%",
+      "confidence": "low"
+    },
+    {
+      "system": "derived_lthr_5_zone",
+      "name": "Z2",
+      "low": 137,
+      "high": 151,
+      "unit": "bpm",
+      "method": "Garmin-style LTHR percentages: 65/80/89/95/100%",
+      "confidence": "low"
+    },
+    {
+      "system": "derived_lthr_5_zone",
+      "name": "Z3",
+      "low": 152,
+      "high": 161,
+      "unit": "bpm",
+      "method": "Garmin-style LTHR percentages: 65/80/89/95/100%",
+      "confidence": "low"
+    },
+    {
+      "system": "derived_lthr_5_zone",
+      "name": "Z4",
+      "low": 162,
+      "high": 170,
+      "unit": "bpm",
+      "method": "Garmin-style LTHR percentages: 65/80/89/95/100%",
+      "confidence": "low"
+    },
+    {
+      "system": "derived_lthr_5_zone",
+      "name": "Z5",
+      "low": 171,
+      "high": null,
+      "unit": "bpm",
+      "method": "Garmin-style LTHR percentages: 65/80/89/95/100%",
+      "confidence": "low"
+    }
+  ],
+  "notes": ""
+}

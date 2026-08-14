@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "measured_at": "2025-01-15T00:00:00",
+  "discipline": "run",
+  "source": "garmin_archive",
+  "source_activity_id": "18012081433",
+  "conditions": {},
+  "metrics": {
+    "lthr": {
+      "value": 174.0,
+      "unit": "bpm",
+      "method": "Garmin stored estimate",
+      "confidence": "medium"
+    },
+    "threshold_pace": {
+      "value": 300.0,
+      "unit": "s/km",
+      "method": "Converted from Garmin lactateThresholdSpeed",
+      "confidence": "medium"
+    }
+  },
+  "zones": [
+    {
+      "system": "derived_lthr_5_zone",
+      "name": "Z1",
+      "low": 113,
+      "high": 138,
+      "unit": "bpm",
+      "method": "Garmin-style LTHR percentages: 65/80/89/95/100%",
+      "confidence": "low"
+    },
+    {
+      "system": "derived_lthr_5_zone",
+      "name": "Z2",
+      "low": 139,
+      "high": 154,
+      "unit": "bpm",
+      "method": "Garmin-style LTHR percentages: 65/80/89/95/100%",
+      "confidence": "low"
+    },
+    {
+      "system": "derived_lthr_5_zone",
+      "name": "Z3",
+      "low": 155,
+      "high": 164,
+      "unit": "bpm",
+      "method": "Garmin-style LTHR percentages: 65/80/89/95/100%",
+      "confidence": "low"
+    },
+    {
+      "system": "derived_lthr_5_zone",
+      "name": "Z4",
+      "low": 165,
+      "high": 173,
+      "unit": "bpm",
+      "method": "Garmin-style LTHR percentages: 65/80/89/95/100%",
+      "confidence": "low"
+    },
+    {
+      "system": "derived_lthr_5_zone",
+      "name": "Z5",
+      "low": 174,
+      "high": null,
+      "unit": "bpm",
+      "method": "Garmin-style LTHR percentages: 65/80/89/95/100%",
+      "confidence": "low"
+    }
+  ],
+  "notes": ""
+}

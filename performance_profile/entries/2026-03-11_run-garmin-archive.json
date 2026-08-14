@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "measured_at": "2026-03-11T00:00:00",
+  "discipline": "run",
+  "source": "garmin_archive",
+  "source_activity_id": "22140787775",
+  "conditions": {},
+  "metrics": {
+    "lthr": {
+      "value": 182.0,
+      "unit": "bpm",
+      "method": "Garmin stored estimate",
+      "confidence": "medium"
+    }
+  },
+  "zones": [
+    {
+      "system": "derived_lthr_5_zone",
+      "name": "Z1",
+      "low": 118,
+      "high": 145,
+      "unit": "bpm",
+      "method": "Garmin-style LTHR percentages: 65/80/89/95/100%",
+      "confidence": "low"
+    },
+    {
+      "system": "derived_lthr_5_zone",
+      "name": "Z2",
+      "low": 146,
+      "high": 161,
+      "unit": "bpm",
+      "method": "Garmin-style LTHR percentages: 65/80/89/95/100%",
+      "confidence": "low"
+    },
+    {
+      "system": "derived_lthr_5_zone",
+      "name": "Z3",
+      "low": 162,
+      "high": 172,
+      "unit": "bpm",
+      "method": "Garmin-style LTHR percentages: 65/80/89/95/100%",
+      "confidence": "low"
+    },
+    {
+      "system": "derived_lthr_5_zone",
+      "name": "Z4",
+      "low": 173,
+      "high": 181,
+      "unit": "bpm",
+      "method": "Garmin-style LTHR percentages: 65/80/89/95/100%",
+      "confidence": "low"
+    },
+    {
+      "system": "derived_lthr_5_zone",
+      "name": "Z5",
+      "low": 182,
+      "high": null,
+      "unit": "bpm",
+      "method": "Garmin-style LTHR percentages: 65/80/89/95/100%",
+      "confidence": "low"
+    }
+  ],
+  "notes": ""
+}
