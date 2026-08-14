@@ -50,7 +50,7 @@ ALLOWED_TYPES = {
     "Other",
 }
 ZONE_STEP_RE = re.compile(
-    r"^\s*-\s+.+?(?:\d+(?:\.\d+)?(?:h|m|s|km|mi|mtr)|\d+['\"])", re.I
+    r"^\s*-\s+.*?(?:\d+(?:\.\d+)?(?:\s*(?:meters?|mtr)|km|mi|h|m|s)\b|\d+['\"])", re.I
 )
 
 

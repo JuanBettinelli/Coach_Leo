@@ -26,6 +26,11 @@ class PlanTests(unittest.TestCase):
         self.assertEqual("Run", events[0]["type"])
         self.assertEqual("2026-08-05T19:00:00", events[0]["start_date_local"])
 
+    def test_swim_meter_steps_are_valid_but_bare_m_remains_minutes(self):
+        self.assertEqual([], intervals_icu.validate_description("- 300 meters Z1 Pace"))
+        self.assertEqual([], intervals_icu.validate_description("- 150mtr Z2 Pace"))
+        self.assertEqual([], intervals_icu.validate_description("- 20s intensity=rest"))
+
     def test_generated_external_id_is_stable(self):
         event = {
             "date": "2026-08-08",
@@ -102,6 +107,16 @@ class PlanTests(unittest.TestCase):
             self.assertEqual("Main\n- Supplied step 3000m", refreshed["description"])
             self.assertEqual("structured_user_provided", refreshed["content_status"])
             self.assertIn("custom", refreshed["tags"])
+
+    def test_structured_docswim_workout_uses_unambiguous_swim_distance_and_rest_syntax(self):
+        workout = intervals_icu.load_catalog(intervals_icu.DEFAULT_CATALOG_DIR)["docswim-001"]
+        description = workout["description"]
+        self.assertIn("pool length: 50m", description)
+        self.assertIn("- 300 meters Einschwimmen", description)
+        self.assertIn("- 25s intensity=rest", description)
+        self.assertNotIn(" Pace", description)
+        self.assertNotRegex(description, r"^- .*\b\d+m\b", msg="Bare m is parsed as minutes by Intervals.icu")
+        self.assertNotIn("rest=", description)
 
     def test_duplicate_external_id_is_rejected(self):
         event = {

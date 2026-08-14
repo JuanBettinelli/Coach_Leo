@@ -1,6 +1,6 @@
 {
   "content_status": "structured_user_provided",
-  "description": "Warmup\n- Einschwimmen 300m intensity=warmup\n\nTechnique 2x\n- 50m TÜ + 50m Beine + 50m ganze Lage 150m rest=20-30s\n\nMini-Lagen 6x\n- Je 12,5m jeder Lage 50m rest=20s\n\nGA1-2 Block 2x\n- Je 50m GA1-2 + 150m GA1 innerhalb 600m 600m rest=60s\n\nGA1 Progression 2x\n- 200m GA1 + 200m GA1-2 leicht gesteigert 400m rest=45s\n\nGA1-GA2 Wechsel 2x\n- 100m GA1 + 50m GA1-2 + 50m GA2 200m rest=45s\n\nFinish 2x\n- 75m GA1 + 25m GA2 100m rest=30s\n\nCooldown\n- Ausschwimmen 200m intensity=cooldown",
+  "description": "pool length: 50m\n\nWarmup\n- 300 meters Einschwimmen intensity=warmup\n\nTechnique 2x\n- 150 meters drill // 50m TÜ + 50m Beine + 50m ganze Lage, auf Technik\n- 25s intensity=rest\n\nMini-Lagen 6x\n- 50 meters drill // Je 12,5m jeder Lage\n- 20s intensity=rest\n\nGA1-2 Block Runde 1\n- 50 meters GA1-2\n- 150 meters GA1\n- 50 meters GA1-2\n- 150 meters GA1\n- 50 meters GA1-2\n- 150 meters GA1\n- 60s intensity=rest\n\nGA1-2 Block Runde 2\n- 50 meters GA1-2\n- 150 meters GA1\n- 50 meters GA1-2\n- 150 meters GA1\n- 50 meters GA1-2\n- 150 meters GA1\n- 60s intensity=rest\n\nGA1 Progression 2x\n- 200 meters GA1\n- 200 meters GA1-2 leicht gesteigert\n- 45s intensity=rest\n\nGA1-GA2 Wechsel 2x\n- 100 meters GA1\n- 50 meters GA1-2\n- 50 meters GA2\n- 45s intensity=rest\n\nFinish 2x\n- 75 meters GA1\n- 25 meters GA2\n- 30s intensity=rest\n\nCooldown\n- 200 meters Ausschwimmen intensity=cooldown",
   "distance_m": 3700,
   "duration_minutes": null,
   "goals": [
@@ -10,7 +10,7 @@
   ],
   "id": "docswim-001",
   "name": "#01: Grundlagen-Fundament (GA1), Umfang: 3.700 Meter",
-  "notes": "Workout table supplied directly by the user and converted to Intervals.icu structured steps. Original author and source: DOC SWIM.",
+  "notes": "Workout table supplied directly by the user and converted to Intervals.icu structured swim syntax. Rest range 20–30s is represented as 25s. Pool length is 50m based on the athlete's latest recorded pool session. Pace targets are intentionally open because no valid swim-specific threshold pace was detected; GA1/GA2 remains in the step text. Original author and source: DOC SWIM.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2017/07/10/trainingsplan-01-grundlagen-fundament-3-700m/",
   "tags": [
