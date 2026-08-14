@@ -1,18 +1,23 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2017/07/10/trainingsplan-01-grundlagen-fundament-3-700m/",
+  "content_status": "structured_user_provided",
+  "description": "Warmup\n- Einschwimmen 300m intensity=warmup\n\nTechnique 2x\n- 50m TÜ + 50m Beine + 50m ganze Lage 150m rest=20-30s\n\nMini-Lagen 6x\n- Je 12,5m jeder Lage 50m rest=20s\n\nGA1-2 Block 2x\n- Je 50m GA1-2 + 150m GA1 innerhalb 600m 600m rest=60s\n\nGA1 Progression 2x\n- 200m GA1 + 200m GA1-2 leicht gesteigert 400m rest=45s\n\nGA1-GA2 Wechsel 2x\n- 100m GA1 + 50m GA1-2 + 50m GA2 200m rest=45s\n\nFinish 2x\n- 75m GA1 + 25m GA2 100m rest=30s\n\nCooldown\n- Ausschwimmen 200m intensity=cooldown",
   "distance_m": 3700,
   "duration_minutes": null,
-  "goals": [],
+  "goals": [
+    "Grundlagenausdauer GA1",
+    "Technik und Wassergefühl",
+    "Moderate Tempowechsel"
+  ],
   "id": "docswim-001",
   "name": "#01: Grundlagen-Fundament (GA1), Umfang: 3.700 Meter",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "notes": "Workout table supplied directly by the user and converted to Intervals.icu structured steps. Original author and source: DOC SWIM.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2017/07/10/trainingsplan-01-grundlagen-fundament-3-700m/",
   "tags": [
     "docswim",
     "ga1",
-    "swim"
+    "swim",
+    "technique"
   ],
   "type": "Swim"
 }

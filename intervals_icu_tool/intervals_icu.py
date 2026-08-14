@@ -1282,8 +1282,18 @@ def import_docswim_catalog(catalog_dir: Path, url: str, confirmed: bool) -> None
         print("\nPreview only. Re-run with --confirm to write metadata entries.")
         return
     for workout in workouts:
+        destination = catalog_dir / f"{workout['id']}.json"
+        if destination.exists():
+            existing_workout = normalize_catalog_workout(load_json(destination), destination)
+            if existing_workout["content_status"].startswith("structured"):
+                # Refresh public metadata without replacing legitimately supplied steps.
+                workout["description"] = existing_workout["description"]
+                workout["content_status"] = existing_workout["content_status"]
+                workout["notes"] = existing_workout["notes"]
+                workout["goals"] = existing_workout["goals"]
+                workout["tags"] = sorted(set(workout["tags"]) | set(existing_workout["tags"]))
         stored = {key: value for key, value in workout.items() if key not in {"source_file", "warnings"}}
-        atomic_write(catalog_dir / f"{workout['id']}.json", json_bytes(stored))
+        atomic_write(destination, json_bytes(stored))
     print(f"\nImported or updated {len(workouts)} DocSwim metadata entries.")
 
 

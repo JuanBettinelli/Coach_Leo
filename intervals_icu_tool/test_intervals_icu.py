@@ -85,6 +85,24 @@ class PlanTests(unittest.TestCase):
         self.assertEqual("external_reference", workouts[0]["content_status"])
         self.assertEqual("upcoming", workouts[1]["content_status"])
 
+    def test_docswim_refresh_preserves_structured_user_steps(self):
+        html = '<p><strong>TRAININGSPLAN #01:</strong> Plan, 3.000m <a href="https://example/1">&gt;&gt;&gt; KLICK</a></p>'
+        with tempfile.TemporaryDirectory() as temp:
+            catalog = Path(temp)
+            existing = {
+                "id": "docswim-001", "type": "Swim", "name": "#01: Plan, 3.000m",
+                "description": "Main\n- Supplied step 3000m", "tags": ["custom"],
+                "goals": ["User goal"], "content_status": "structured_user_provided",
+                "notes": "Provided by user",
+            }
+            (catalog / "docswim-001.json").write_text(json.dumps(existing))
+            with patch.object(intervals_icu, "download_public_text", return_value=html):
+                intervals_icu.import_docswim_catalog(catalog, "https://example", True)
+            refreshed = json.loads((catalog / "docswim-001.json").read_text())
+            self.assertEqual("Main\n- Supplied step 3000m", refreshed["description"])
+            self.assertEqual("structured_user_provided", refreshed["content_status"])
+            self.assertIn("custom", refreshed["tags"])
+
     def test_duplicate_external_id_is_rejected(self):
         event = {
             "date": "2026-08-08",
