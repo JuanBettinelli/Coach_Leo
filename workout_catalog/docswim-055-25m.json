@@ -1,0 +1,21 @@
+{
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 300 meters intensity=warmup\n\nSerie 2 4x\n- 40‑m locker anschwimmen mit Tempo- / erhöhung auf den letzten 10 Metern! | RPE 1-2/10 50 meters\n\nSerie 3 2x\n- 15‑m schnell mit Startsprung + 35‑m locker / HAUPTSERIE 1 | Intensität S | RPE 9-10/10 50 meters\n\nSerie 4 4x\n- Hauptlage mit maximaler Ausbelastung / dazwischen jeweils 100‑m sehr, sehr / lockeres Schwimmen als aktive Pause / Start alle 6 Minuten | Intensität WSA | RPE 9-10/10 | Pause Feste 100 meters\n\n- lockeres Schwimmen als aktive Pause / HAUPTSERIE 2 | Intensität ReKom | RPE 1-2/10 200 meters\n\nSerie 6 6x\n- Hauptlage mit maximaler Ausbelastung / dazwischen jeweils 25-50‑m sehr, sehr / lockeres Schwimmen als aktive Pause / Start alle 4 Minuten | Intensität WSA | RPE 9-10/10 | Pause Feste 50 meters\n\n- Strecke schwimmen mit beiebigen / Lagen-, Arm-, Beinarbeit-Wechseln | Intensität ReKom | RPE 1-2/10 400 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3000,
+  "duration_minutes": null,
+  "generated_distance_m": 2100,
+  "goals": [],
+  "id": "docswim-055-25m",
+  "name": "#55: Laktat und VO2Max für die Höchstleistung, Umfang: 3.000 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 2100m, while the source declares 3000m; complex alternatives or implicit repeats may require manual normalization.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2018/08/06/trainingsplan-55-laktat-und-vo2max-fuer-die-hoechstleistung-3-000-meter/",
+  "tags": [
+    "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

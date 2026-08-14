@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 3x\n- Jeweils 3 Durchgänge à: / 50‑m – Wassergefühl-Übungen / 100‑m – Kraul 25‑m GA1 + 25‑m 4er/5er-Z. / 50‑m – alles ausser Kraul | Intensität GA1 | RPE 3-4/10 200 meters\n\nSerie 3 2x\n- 25‑m Spurt auf Zeit + 75‑m locker / HAUPTSERIE | Intensität S | RPE 9-10/10 100 meters\n\nSerie 4 7x\n- Mit Tempovorgaben: / 400‑m – GA1 / 400‑m – 200‑m GA1 + 200‑m GA 1-2 / 400‑m – 300‑m GA1 + 100‑m GA2 / 400‑m – GA1 / 400‑m – 300‑m GA1 + 100‑m GA2 / 400‑m – 200‑m GA1 + 200‑m GA 1-2 / 400‑m – bestmöglich = / schnellste Zeit des Tages | RPE nach Vorgabe 400 meters\n- Serienpause 60s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 4000,
+  "duration_minutes": null,
+  "generated_distance_m": 4000,
+  "goals": [],
+  "id": "docswim-059-25m",
+  "name": "#59: Grundlagenausdauer mit 400ern, Umfang: 4.000 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2018/09/03/trainingsplan-59-grundlagenausdauer-mit-400ern-4-000-meter/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

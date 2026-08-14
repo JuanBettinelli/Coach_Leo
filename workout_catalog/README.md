@@ -41,3 +41,16 @@ python3 intervals_icu_tool/intervals_icu.py catalog import-docswim --confirm
 ```
 
 This imports plan number, original title, stated distance, search tags, availability and source URL. It does not copy the copyrighted workout steps or PDF contents. Entries have `content_status: external_reference` until a complete plan is added from material the athlete is permitted to reproduce.
+
+## Authorized DocSwim LaTeX catalog
+
+The owner-authorized source export in `docswim_trainingsplaene.tex` can be converted into separate 25m- and 50m-pool workouts:
+
+```sh
+python3 intervals_icu_tool/import_docswim_latex.py
+python3 intervals_icu_tool/import_docswim_latex.py --confirm
+```
+
+The first command is a preview. The confirmed import creates both pool variants, retains source intensity labels, adds RPE guidance, converts rest ranges to their midpoint, and preserves manually curated entries such as plan #01.
+
+Every generated workout is tagged `pool-25m` or `pool-50m`. Plans whose visible table rows add up to the declared total are marked `structured_owner_authorized`. Tables with implicit repeats, alternatives, or inconsistent totals are marked `structured_owner_authorized_needs_review` and tagged `needs-review` until their structure has been manually normalized.

@@ -1,18 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2017/09/11/trainingsplan-10-50x50m-challenge-3-300m/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 300 meters intensity=warmup\n\nSerie 2 6x\n- Brust und Rücken – beliebige Aufteilung | RPE nach Vorgabe 50 meters\n\nSerie 3 50x\n- 1.-10. = Kraul Mini-Max / 11.-20. = Alles außer Kraul / 21.-30. = Mini-Lagen / 31.-40. = 50‑m Beine / Arme im Wechsel / 41.-50. = beliebig | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 25s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3300,
   "duration_minutes": null,
+  "generated_distance_m": 3300,
   "goals": [],
   "id": "docswim-010",
-  "name": "#10: 50x50m-Challenge (GA1/GA2), Umfang: 3.300 Meter",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#10: 50x50m-Challenge, Umfang: 3.300 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2017/09/11/trainingsplan-10-50x50m-challenge-3-300m/",
   "tags": [
     "docswim",
-    "ga1",
-    "ga2",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 300 meters intensity=warmup\n\nSerie 2 6x\n- Im Wechsel jeweils / 25-35‑m Faust + Rest normal / 25-35‑m Finger gespreizt + Rest normal / HAUPTSERIE 1 | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Kraul GA1 mit Schnorchel | Intensität GA1 | RPE 3-4/10 400 meters\n- Pause 30s intensity=rest\n\n- Kraul GA1 betont gleichmäßig | RPE nach Vorgabe 300 meters\n- Pause 30s intensity=rest\n\n- Kraul GA1 mit Schnorchel | RPE nach Vorgabe 200 meters\n- Pause 30s intensity=rest\n\n- Kraul GA1 betont gleichmäßig | RPE nach Vorgabe 100 meters\n\n- Locker schwimmen als aktive Pause / HAUPTSERIE 2 | Intensität ReKom | RPE 1-2/10 100 meters\n\n- Kraul GA1 mit Kurzflossen | Intensität GA1 | RPE 3-4/10 100 meters\n- Pause 30s intensity=rest\n\n- Kraul Kurzflossen, zweite Hälfte schneller | RPE nach Vorgabe 200 meters\n- Pause 30s intensity=rest\n\n- Kraul GA1 mit Kurzflossen | RPE nach Vorgabe 300 meters\n- Pause 30s intensity=rest\n\n- Kraul Kurzflossen, zweite Hälfte schneller | RPE nach Vorgabe 400 meters\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 13 8x\n- 15‑m Beine + 35‑m Hauptlage gleichmäßig / ggf. mit leichter Endbeschleunigung | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3400,
+  "duration_minutes": null,
+  "generated_distance_m": 3400,
+  "goals": [],
+  "id": "docswim-056-25m",
+  "name": "#56: Grundlagenausdauer und Rhythmusgefühl, Umfang: 3.400 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2018/08/13/trainingsplan-56-grundlagenausdauer-und-rhythmusgefuehl-3-400-meter/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

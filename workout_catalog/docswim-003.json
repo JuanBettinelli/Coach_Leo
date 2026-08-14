@@ -1,19 +1,20 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2017/07/24/trainingsplan-03-tempogefuehl-3-400m/",
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 300 meters intensity=warmup\n\n- Technische Übungen, max. 2 Übungen | RPE 2-3/10 200 meters drill\n\n- Beinarbeit | RPE nach Vorgabe 100 meters\n\nSerie 4 8x\n- Kraul „Mini-Max“ – / Minimale Zugzahl bei maximaler Geschwindigkeit | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 6 8x\n- HSA jeweils 1-4/5-8 gesteigert / D.h. der 1. und der 5. 100‑m-Intervall sind die / langsamsten Teilstrecken! | Intensität GA1>GA2 | RPE 4-8/10 100 meters\n- Serienpause 40s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 8 4x\n- HSA jeweils 100‑m GA1 + 5‑s Pause / + 50‑m schnell gesteigert von 1-4 | RPE nach Vorgabe 150 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 10 8x\n- HSA von 1-8 gesteigert, Ziel: pro 50‑m um / 1-1.5‑s schneller werden | Intensität GA1>GA2 | RPE 4-8/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3400,
   "duration_minutes": null,
+  "generated_distance_m": 3300,
   "goals": [],
   "id": "docswim-003",
-  "name": "#03: Tempogefühl (GA1/GA2), Umfang: 3.400 Meter",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#03: Tempogefühl, Umfang: 3.400 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 3300m, while the source declares 3400m; complex alternatives or implicit repeats may require manual normalization.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2017/07/24/trainingsplan-03-tempogefuehl-3-400m/",
   "tags": [
     "docswim",
-    "ga1",
-    "ga2",
-    "speed",
+    "needs-review",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

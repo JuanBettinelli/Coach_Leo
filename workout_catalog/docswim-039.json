@@ -1,18 +1,20 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2018/04/02/trainingsplan-39-8x200m-stufentest-3-100-meter/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 4x\n- Kraul MNI-MAX | RPE nach Vorgabe 50 meters\n\nSerie 3 4x\n- 50‑m Beine + 50‑m TÜ + 15‑m ganze Lage / auf Technik mit leichter Endbeschleunig. / + 35‑m locker austrudeln | RPE 2-3/10 150 meters drill\n\n- locker schwimmen als aktive Pause / STUFENTEST 8×200‑m | RPE 1-2/10 100 meters\n\nSerie 5 3x\n- STUFE 1 – Vorgabe: GA1 / PAUSE: 3 Minuten | RPE nach Vorgabe 200 meters\n- Serienpause 60s intensity=rest\n\nSerie 6 2x\n- STUFE 2 – Vorgabe: GA1-2 / PAUSE: 5 Minuten | RPE nach Vorgabe 200 meters\n- Serienpause 60s intensity=rest\n\n- STUFE 3 – Vorgabe: GA2 / PAUSE: 5 Minuten | RPE nach Vorgabe 200 meters\n\n- STUFE 4 – Vorgabe: GA2 / PAUSE: 10 Minuten | RPE nach Vorgabe 200 meters\n\n- STUFE 5 – Vorgabe: VOLL! | RPE 9-10/10 200 meters\n\n- Ausschwimmen / inkl. aktiver Pausen ca. | RPE 1-2/10 400 meters intensity=cooldown",
   "distance_m": 3100,
   "duration_minutes": null,
+  "generated_distance_m": 3100,
   "goals": [],
   "id": "docswim-039",
-  "name": "#39: Standort-Bestimmung: STUFENTEST 8×200 Meter, 3.100m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#39: 8x200m-STUFENTEST, Umfang: 3.100 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2018/04/02/trainingsplan-39-8x200m-stufentest-3-100-meter/",
   "tags": [
     "docswim",
-    "swim",
-    "test"
+    "owner-authorized",
+    "pool-50m",
+    "swim"
   ],
   "type": "Swim"
 }

@@ -1,16 +1,20 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2025/10/09/trainingsplan-175-kurz-intervalle-von-team-iceland-3-000m/",
-  "distance_m": 3200,
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 300 meters intensity=warmup\n\nSerie 2 2x\n- Arme-/Beine-Wechsel mit Brett | Intensität GA1 | RPE 3-4/10 100 meters\n- Serienpause 20s intensity=rest\n\nSerie 3 6x\n- 15‑m Beine „schnell“ + 35‑m Kraul / HAUPTSERIE „TECHNIK-SET“ | Intensität S | RPE 9-10/10 50 meters drill\n- Serienpause 25s intensity=rest\n\n- 4 Durchgänge à 3×50‑m / 25‑m Wassergefühl-Übung + 25‑m Transfer | Intensität T | RPE 2-3/10 50 meters\n- Pause 30s intensity=rest\n\n- 25‑m Hauptlage Technik + 25‑m locker | Intensität T | RPE 2-3/10 50 meters drill\n- Pause 20s intensity=rest\n\n- Hauptlage Technik-Fokus leicht progress. / HAUPTSERIE „ARME / BEINE“ | Intensität GA1-2 | RPE 5-7/10 50 meters drill\n- Pause 20s intensity=rest\n\nSerie 7 2x\n- 2 Durchgänge à 500‑m / Beinarbeit 25‑m Spurt + 25‑m locker | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 25s intensity=rest\n\nSerie 8 4x\n- Armarbeit mit Pullbuoy/ggf. Paddles | Intensität GA2 | RPE 7-8/10 50 meters\n- Serienpause 25s intensity=rest\n\nSerie 9 3x\n- 25‑m Del-Beine + 75‑m Kraul/Rücken / HAUPTSERIE „OVERLOAD“ | Intensität ReKom | RPE 1-2/10 100 meters\n- Serienpause 20s intensity=rest\n\nSerie 10 2x\n- 3 Durchgänge à 200‑m / 25‑m Spurt Overload + 25‑m locker | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 25s intensity=rest\n\n- Ganze Lage – Technik-Transfer+Tempo | Intensität GA2 | RPE 7-8/10 50 meters drill\n- Pause 25s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 50 meters\n- Pause 30s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3000,
   "duration_minutes": null,
+  "generated_distance_m": 1950,
   "goals": [],
   "id": "docswim-175",
-  "name": "#175: Kurz-Intervalle mit & von TEAM ICELAND, 3.200m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#175: Kurz-Intervalle von TEAM ICELAND, Umfang: 3.000 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 1950m, while the source declares 3000m; complex alternatives or implicit repeats may require manual normalization.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2025/10/09/trainingsplan-175-kurz-intervalle-von-team-iceland-3-000m/",
   "tags": [
     "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

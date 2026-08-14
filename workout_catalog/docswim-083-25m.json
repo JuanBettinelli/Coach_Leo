@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 300 meters intensity=warmup\n\nSerie 2 6x\n- Abstossen > Gleiten bis Stillstand > / bis Tempo-Aufbau + 25‑m locker / HAUPTSERIE 1/6 | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 3 4x\n- Pro 50‑m: 15‑m Brust-Arme schnell + 35‑m / Arme locker / HAUPTSERIE 2/6 | Intensität S | RPE 9-10/10 100 meters\n- Serienpause 30s intensity=rest\n\nSerie 4 6x\n- 15‑m Spurt mit Faust + 10‑m locker + / 25‑m Tempo-Aufbau / HAUPTSERIE 3/6 | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 5 4x\n- 50‑m: 25‑m Bodenkratzen + 25‑m Technik / 50‑m: Kleinschwimmen + 25‑m Technik / HAUPTSERIE 4/6 | Intensität GA1 | RPE 3-4/10 100 meters intensity=warmup\n- Serienpause 30s intensity=rest\n\nSerie 6 6x\n- 25‑m Schneiden + 25‑m Ganze Lage / dabei die letzten 10‑m Anschlag-Spurt / HAUPTSERIE 5/6 | Intensität GA1 | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 7 4x\n- 25‑m Kraul-Abschlag-Spurt + 25‑m belieb. / 10‑s Pause + 15‑m Spurt + 10‑m / locker / HAUPTSERIE 6/6 | Intensität S | RPE 9-10/10 100 meters\n- Serienpause 30s intensity=rest\n\nSerie 8 6x\n- 25‑m Kraul-Faust + 15‑m Spurt + 10‑m lock | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 300 meters intensity=cooldown",
+  "distance_m": 3000,
+  "duration_minutes": null,
+  "generated_distance_m": 3000,
+  "goals": [],
+  "id": "docswim-083-25m",
+  "name": "#83: WASSERGEFÜHL ENTWICKELN, Umfang: 3.000 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2019/03/18/trainingsplan-83-wassergefuehl-entwickeln-3-100-meter/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

@@ -1,0 +1,21 @@
+{
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 25m\n\n- Einschwimmen | Intensität GA1 | RPE 3-4/10 200 meters intensity=warmup\n\nSerie 2 4x\n- Technik in ganzer Lage oder als TÜ / mit Schnorchel | Intensität T | RPE 2-3/10 50 meters drill\n- Serienpause 30s intensity=rest\n\nSerie 3 4x\n- Technik in ganzer Lage oder als TÜ / mit Kurzflossen (optional + Schnorchel) | Intensität T | RPE 2-3/10 50 meters drill\n- Serienpause 30s intensity=rest\n\nSerie 4 4x\n- 15‑m Spurt + 25‑m locker + 10‑m Spurt | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 5 3x\n- 2 DURCHGÄNGE á 10×100‑m / 1. 25‑m / 2. 50‑m / 3. 75‑m GA2/WSA + / Rest auf 100‑m locker auffüllen | Intensität S-WSA | RPE 9-10/10 100 meters\n- Serienpause 40s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n- Pause 40s intensity=rest\n\n- VOLL | Intensität WSA | RPE 9-10/10 100 meters\n- Pause 40s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n- Pause 40s intensity=rest\n\nSerie 9 3x\n- 1. 25‑m / 2. 50‑m / 3. 75‑m GA2/WSA + / Rest auf 100‑m locker auffüllen | Intensität S-WSA | RPE 9-10/10 100 meters\n- Serienpause 40s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n- Pause 40s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3000,
+  "duration_minutes": null,
+  "generated_distance_m": 2000,
+  "goals": [],
+  "id": "docswim-158-25m",
+  "name": "#158: Wettkampf-Form aufbauen, Umfang: 3.000 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 2000m, while the source declares 3000m; complex alternatives or implicit repeats may require manual normalization.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2024/05/13/trainingsplan-158-wettkampf-form-aufbauen-3-000m/",
+  "tags": [
+    "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

@@ -1,16 +1,20 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2022/09/19/trainingsplan-139-200m-training-von-frederica-pellegrini-3-400-meter/",
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 6x\n- 15‑m Beine + 35‑m ganze Lage Technik mit Schwimmerschnorchel | Intensität Technik | RPE 2-3/10 50 meters drill\n\nSerie 3 6x\n- 15‑m Spurt „Supertechnik“ + 35‑m locker | Intensität S | RPE 9-10/10 50 meters drill\n\nSerie 4 3x\n- 3x HAUPTSERIE à 800‑m | RPE nach Vorgabe 800 meters\n\nSerie 5 8x\n- „Bester Schnitt“ / 1. Durchgang Pause: 10‑s. / 2. Durchgang Pause: 20‑s. / 3. Durchgang Pause: 30‑s. / 120‑s Pause | RPE nach Vorgabe 50 meters\n\n- „Beste Zeit“ | Intensität WSA | RPE 9-10/10 200 meters\n\n- locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 200 meters\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3400,
   "duration_minutes": null,
+  "generated_distance_m": 4200,
   "goals": [],
   "id": "docswim-139",
-  "name": "#139: Das Training von FEDERICA PELLEGRINI für 200 und 400m, 3.400m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#139: 200m- und 400m-Training von Federica Pellegrini, Umfang: 3.400 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 4200m, while the source declares 3400m; complex alternatives or implicit repeats may require manual normalization.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2022/09/19/trainingsplan-139-200m-training-von-frederica-pellegrini-3-400-meter/",
   "tags": [
     "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

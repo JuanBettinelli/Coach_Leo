@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Erklärungen im Video! / Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 8x\n- I m Wechsel: 50‑m – 25‑m Beine + 25‑m / Gesamtlage + 50‑m – 25‑m TÜ + 25‑m / Gesamtlage – Fokus: Technik + Atmung / HAUPTSERIE 1 / Fokus: GA1 + Technik | Intensität T | RPE 2-3/10 50 meters drill\n- Serienpause 20s intensity=rest\n\nSerie 3 5x\n- Langer Zug „Distance per Stroke“ | Intensität GA1 | RPE 3-4/10 100 meters\n- Serienpause 20s intensity=rest\n\nSerie 4 4x\n- 50‑m Supertechnik + 50‑m leicht progress | Intensität GA1 | RPE 3-4/10 100 meters drill\n- Serienpause 20s intensity=rest\n\nSerie 5 3x\n- Leichtes Überstrecken | Intensität GA1 | RPE 3-4/10 100 meters\n- Serienpause 20s intensity=rest\n\nSerie 6 2x\n- Betonung Druckphase (Krafteinsatz) | Intensität GA1 | RPE 3-4/10 100 meters\n- Serienpause 20s intensity=rest\n\n- Beste Technik | Intensität GA1 | RPE 3-4/10 100 meters drill\n- Pause 20s intensity=rest\n\n- Locker schwimmen als aktive Pause / HAUPTSERIE 2 / Fokus GA1 + Atmung | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 9 4x\n- Pro 50‑m: 2er-Zug / 3er-Zug / 4er-Zug / 5er-Zug ( Alternativ: 2er-/4er-Zug im 50‑m-Wechsel) / Optional mit Pullbuoy / oder auch Kurzflossen | Intensität GA1 | RPE 3-4/10 200 meters\n- Serienpause 30s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3200,
+  "duration_minutes": null,
+  "generated_distance_m": 3200,
+  "goals": [],
+  "id": "docswim-166-25m",
+  "name": "#166: Grundlagen-Training mit Technik-Fokus, Umfang: 3.200 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2025/01/20/trainingsplan-166-grundlagen-training-mit-technik-fokus-3-200m/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

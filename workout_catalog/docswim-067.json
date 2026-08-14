@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2018/11/12/trainingsplan-67-beschleunigungswerte-und-schnelligkeit-steigern-3-600-meter/",
-  "distance_m": 3400,
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | Intensität GA1 | RPE 3-4/10 200 meters intensity=warmup\n\nSerie 2 6x\n- Im Wechsel je 100‑m: / 25‑m Beine + 25‑m HSA + 50‑m Mini-Lagen / 25‑m Beine + 25‑m HSA + 50‑m TÜ | Intensität GA1 | RPE 3-4/10 100 meters drill\n\nSerie 3 8x\n- 10‑m Spurt ohne Wandabstoß + 40‑m lo. | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 38s intensity=rest\n\n- Grundtempo Kraul GA1 jedoch 5‑m vor / jeder 50‑m-Wende schnell anschwimmen / inkl. schneller Wende + Übrgang + 10‑m / Spurt und Übergang in GA1-Tempo | Intensität GA1/S | RPE 9-10/10 400 meters\n\nSerie 5 6x\n- 25‑m Spurt mit Zeitnahme + 75‑m locker | Intensität S | RPE 9-10/10 100 meters\n- Serienpause 60s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 7 4x\n- 50‑m Spurt mit Zeitnahme + Rest locker / bzw. GA1/ReKom | Intensität S/SA | RPE 9-10/10 200 meters\n- Serienpause 75s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 9 4x\n- 25‑m Delfin mit wenig Atemzügen + 25‑m lock. | Intensität S/AÜ | RPE nach Vorgabe 50 meters\n- Serienpause 60s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3600,
   "duration_minutes": null,
+  "generated_distance_m": 3600,
   "goals": [],
   "id": "docswim-067",
-  "name": "#67: Schnelligkeits- und Beschleunigung verbessern, 3.400m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#67: Beschleunigungswerte und Schnelligkeit steigern, Umfang: 3.600 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2018/11/12/trainingsplan-67-beschleunigungswerte-und-schnelligkeit-steigern-3-600-meter/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

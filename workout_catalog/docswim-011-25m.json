@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 300 meters intensity=warmup\n\nSerie 2 8x\n- 1-4 Kraul und 5-8 Brust oder Rücken jeweils: / Tempo leicht gesteigert auf den letzten 10 Metern | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 3 2x\n- 15‑m Beine + 35‑m TÜ + 25‑m Beine + / 25‑m Wassergefühl-Übung + 50‑m ganze / Lage auf Technik | Intensität GA1 | RPE 3-4/10 150 meters drill\n- Serienpause 30s intensity=rest\n\nSerie 4 8x\n- Delphin Strecke steigern (2x 15‑m/25‑m/35‑m / /50‑m), Rest jeweils Kraul GA1-ReKom | RPE nach Vorgabe 100 meters\n- Serienpause 30s intensity=rest\n\n- locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 6 8x\n- Kraul jeweils 25‑m GA1 + 25‑m GA2 | RPE nach Vorgabe 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 7 6x\n- Kraul jeweils 25‑m GA2 + 25‑m ReKom | RPE nach Vorgabe 50 meters\n- Serienpause 40s intensity=rest\n\nSerie 8 4x\n- HSA jeweils 25‑m GA1 + 25‑m GA2 | RPE nach Vorgabe 50 meters\n- Serienpause 50s intensity=rest\n\nSerie 9 2x\n- HSA GA2 / Optional: Paddles | RPE nach Vorgabe 50 meters\n- Serienpause 60s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3100,
+  "duration_minutes": null,
+  "generated_distance_m": 3100,
+  "goals": [],
+  "id": "docswim-011-25m",
+  "name": "#11: GA2 Intervalle, Umfang: 3.100 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2017/09/18/trainingsplan-11-ga2intervalle-3-300m/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

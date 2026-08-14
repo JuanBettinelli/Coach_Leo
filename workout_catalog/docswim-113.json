@@ -1,16 +1,20 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2020/01/13/trainingsplan-113-entwicklungsbereich-ansteuern-3-300-meter/",
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\n- Im Wechsel: 50‑m Arme und 50‑m Beine | Intensität GA1 | RPE 3-4/10 200 meters\n\nSerie 3 2x\n- Lagen | Intensität GA1 | RPE 3-4/10 100 meters\n\nSerie 4 4x\n- 15‑m Spurt + 35‑m locker / HAUPTSERIE: 5×200‑m | Intensität S | RPE 9-10/10 50 meters\n\nSerie 5 5x\n- mit Serienpause: 200‑m locker | RPE 1-2/10 400 meters\n\nSerie 6 4x\n- Hauptlage | Intensität GA2 | RPE 7-8/10 50 meters\n- Serienpause 20s intensity=rest\n\nSerie 7 2x\n- Hauptlage | Intensität GA2 | RPE 7-8/10 100 meters\n- Serienpause 40s intensity=rest\n\n- Hauptlage | Intensität GA2 | RPE 7-8/10 200 meters\n\nSerie 9 2x\n- Hauptlage | Intensität GA2 | RPE 7-8/10 100 meters\n- Serienpause 40s intensity=rest\n\nSerie 10 4x\n- Hauptlage / Locker schwimmen als aktive Pause / nach jedem 200‑m-Block | Intensität GA2 | RPE 7-8/10 50 meters\n- Serienpause 20s intensity=rest\n\nSerie 11 6x\n- Im Wechsel: 50‑m Tauchübungen / 50‑m Kraul | RPE nach Vorgabe 50 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3300,
   "duration_minutes": null,
+  "generated_distance_m": 4300,
   "goals": [],
   "id": "docswim-113",
-  "name": "#113: ENTWICKLUNGSBEREICH gezielt ansteuern, 3.300m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#113: ENTWICKLUNGSBEREICH ansteuern, Umfang: 3.300 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 4300m, while the source declares 3300m; complex alternatives or implicit repeats may require manual normalization.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2020/01/13/trainingsplan-113-entwicklungsbereich-ansteuern-3-300-meter/",
   "tags": [
     "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 6x\n- Abstoß und maximal weit gleiten + ca. / 10‑m Beinarbeit + Rest Kraul | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 20s intensity=rest\n\nSerie 3 6x\n- 10‑m Beinarbeit Sprint Unterwasser + 40‑m / Technische Übungen | Intensität S/TÜ | RPE 9-10/10 50 meters drill\n\nSerie 4 8x\n- 2 Durchgänge à: / 15‑m Delphin GA2 + 85‑m Kraul GA1 / 25‑m Rücken GA2 +75‑m Kraul GA1 / 35‑m Brust GA2 + 65‑m Kraul GA1 / 50‑m Kraul GA2 + 50‑m Kraul GA1 | Intensität GA2/ | RPE 7-8/10 100 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 6 8x\n- 100‑m Lagen + (evtl. 5-10‑s Pause) + 25‑m Spurt je 2x pro Lage / + 25‑m locker in beliebiger Lage | RPE 9-10/10 150 meters\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3100,
+  "duration_minutes": null,
+  "generated_distance_m": 3100,
+  "goals": [],
+  "id": "docswim-111-25m",
+  "name": "#111: Lagen-Training für ein besseres Wassergefühl, Umfang: 3.100 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2019/12/16/trainingsplan-111-lagen-training-fuer-ein-besseres-wassergefuehl-3-100-meter/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

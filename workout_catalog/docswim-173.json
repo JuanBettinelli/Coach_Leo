@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2025/07/24/trainingsplan-173-intensives-aerobic-set-by-bob-bowman-3-000m/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 6x\n- 1.-3. TÜ – 4.-6. 25‑m Technik + 25‑m progr. | Intensität T | RPE 2-3/10 50 meters drill\n- Serienpause 25s intensity=rest\n\nSerie 3 4x\n- Mini-Lagen | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 25s intensity=rest\n\nSerie 4 2x\n- 25‑m Beine-Spurt + 25‑m Arme locker / 25‑m Arme-Spurt + 25‑m Beine locker / HAUPTSERIE | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 25s intensity=rest\n\nSerie 5 2x\n- Hauptlage bzw. Kraul | Intensität GA1 | RPE 3-4/10 150 meters\n- Serienpause 30s intensity=rest\n\n- Hauptlage bzw. Kraul | Intensität GA1/2 | RPE 3-4/10 200 meters\n- Pause 45s intensity=rest\n\n- Hauptlage bzw. Kraul / 90‑s Pause | Intensität GA1/2 | RPE 3-4/10 300 meters\n\nSerie 8 4x\n- Hauptlage bzw. Kraul | Intensität GA1 | RPE 3-4/10 100 meters\n- Serienpause 40s intensity=rest\n\nSerie 9 3x\n- Hauptlage bzw. Kraul | Intensität GA1/2 | RPE 3-4/10 100 meters\n- Serienpause 30s intensity=rest\n\nSerie 10 2x\n- Hauptlage bzw. Kraul | Intensität GA2 | RPE 7-8/10 100 meters\n- Serienpause 20s intensity=rest\n\n- Locker schwimmen | Intensität ReKom | RPE 1-2/10 200 meters\n\n- Hauptlage „Spurt mit Technik-Fokus“ | Intensität SA/T | RPE 9-10/10 50 meters drill\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 250 meters intensity=cooldown",
   "distance_m": 3000,
   "duration_minutes": null,
+  "generated_distance_m": 3000,
   "goals": [],
   "id": "docswim-173",
-  "name": "#173: Grundlagen! Das Aerobic-Set von Meistertrainer Bob Bowman, 3.000m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#173: Intensives Aerobic-Set by Bob Bowman, Umfang: 3.000 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2025/07/24/trainingsplan-173-intensives-aerobic-set-by-bob-bowman-3-000m/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

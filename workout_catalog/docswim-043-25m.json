@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 300 meters intensity=warmup\n\nSerie 2 6x\n- 25‑m Hauptlage mit hoher Stabilität / im Rumpf und exakter Technik + 25‑m / locker in beliebiger Lage | Intensität T | RPE 2-3/10 50 meters drill\n- Serienpause 30s intensity=rest\n\nSerie 3 2x\n- 50‑m Beine mit Endbeschleunigung auf / den letzten 7‑m + 15‑m Spurt mit dyna- / mischen Abstoss + Übergang + 85‑m / locker in beliebiger Lage | Intensität S/GA1 | RPE 9-10/10 150 meters\n- Serienpause 38s intensity=rest\n\nSerie 4 7x\n- HAUPTSERIE: Intensitäten-Wechsel / 250‑m Kr GA1/ReKom + 1 x 50‑m GA2 / 200‑m Kr GA1/ReKom + 2 x 50‑m GA2 / 150‑m Kr GA1/ReKom + 3 x 50‑m GA2 / 100‑m Kr GA1/ReKom + 4 x 50‑m GA2 / 150‑m Kr GA1/ReKom + 3 x 50‑m GA2 / 200‑m Kr GA1/ReKom + 2 x 50‑m GA2 / 250‑m Kr GA1/ReKom + 1 x 50‑m GA2 / Pausen: / 60‑s nach GA1/ReKom / 30‑s zwischen/nach den 50ern | RPE nach Vorgabe 300 meters\n\n- Ausschwimmen | RPE 1-2/10 300 meters intensity=cooldown",
+  "distance_m": 3300,
+  "duration_minutes": null,
+  "generated_distance_m": 3300,
+  "goals": [],
+  "id": "docswim-043-25m",
+  "name": "#43: AUSDAUER-MOTOR vergrößern mit Intensitäten-Mix, Umfang: 3.300 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2018/04/30/trainingsplan-43-ausdauer-motor-vergroessern-mit-16x50-m-3-300-meter/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

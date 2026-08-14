@@ -1,0 +1,21 @@
+{
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 4x\n- Warm-Up = 2 Durchgänge / Dressel-Drill – siehe Tipp 166 | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 3 2x\n- Lagen „Zuglänge“ (ggf. Kraul statt Delfin) | Intensität T | RPE 2-3/10 100 meters\n- Serienpause 30s intensity=rest\n\nSerie 4 2x\n- 15‑m Spurt mit Widerstand + 35‑m locker | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen / HAUPTSERIE 1 | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 6 8x\n- 1.-4. 25‑m/50‑m/75‑m/100‑m + Rest auf 100‑m lo. / 5.-8. 100‑m/75‑m/50‑m/25‑m + Rest auf 100‑m lo. | Intensität S bis | RPE nach Vorgabe 100 meters\n- Serienpause 40s intensity=rest\n\n- Locker schwimmen / HAUPTSERIE 2 | Intensität ReKom | RPE 1-2/10 200 meters\n\nSerie 8 8x\n- 1.-4. 15‑m/25‑m/35‑m/50‑m + Rest auf 50‑m locker / 5.-8. 50‑m/35‑m/25‑m/15‑m + Rest auf 50‑m locker | Intensität S bis | RPE 1-2/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen | Intensität ReKom | RPE 1-2/10 200 meters\n\nSerie 10 6x\n- Pro 50‑m versuchen, die ohne Atmung / zurückgelegte Strecke zu verlängern | Intensität Atmung | RPE nach Vorgabe | Pause beliebig 50 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3100,
+  "duration_minutes": null,
+  "generated_distance_m": 2900,
+  "goals": [],
+  "id": "docswim-174-25m",
+  "name": "#174: Intensives Inside-Pyramiden-Training, Umfang: 3.100 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 2900m, while the source declares 3100m; complex alternatives or implicit repeats may require manual normalization.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2025/08/28/trainingsplan-174-intensives-inside-pyramiden-training-3-100m/",
+  "tags": [
+    "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

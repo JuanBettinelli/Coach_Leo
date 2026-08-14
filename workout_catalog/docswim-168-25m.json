@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 8x\n- Technische Übungen je 4x25‑m / pro Übung – Fokus: Wassergefühl | Intensität T | RPE 2-3/10 25 meters drill\n- Serienpause 25s intensity=rest\n\nSerie 3 8x\n- Kurzflossen: 35‑m Technik + 15‑m Tempo | Intensität T/S | RPE 2-3/10 50 meters drill\n- Serienpause 30s intensity=rest\n\nSerie 4 12x\n- 1.-4. je pro 25‑m das Tempo erhöhen / 5.-8. je 25‑m Spurt + 50‑m easy going / 9.-12. je 50‑m „fast“ + 25‑m locker | Intensität GA2 | RPE 9-10/10 75 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 200 meters\n\nSerie 6 8x\n- 15‑m „Voll“ + 10‑m locker beliebig | Intensität S | RPE 9-10/10 25 meters\n- Serienpause 38s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 8 4x\n- VO2Max-Training jeweils 100‑m + 2x25‑m / 100‑m GA2 / 2x25‑m „Voll“ / Serienpause: 60-90‑s | RPE 9-10/10 150 meters\n\n- Ausschwimmen / Arme / Beine / Floss. | Intensität ReKom | RPE 1-2/10 400 meters intensity=cooldown",
+  "distance_m": 3200,
+  "duration_minutes": null,
+  "generated_distance_m": 3200,
+  "goals": [],
+  "id": "docswim-168-25m",
+  "name": "#168: 100-Meter-Training des Olympiasiegers (25m-Bahn), Umfang: 3.200 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2025/03/10/trainingsplan-168-100-meter-training-des-olympiasiegers/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

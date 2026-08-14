@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2018/12/17/trainingsplan-72-konzentration-auf-die-hauptlage-3-500-meter/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 4x\n- 50‑m Beine + 50‑m TÜ + 50‑m HSA Techn. | Intensität GA1 | RPE 3-4/10 150 meters drill\n\nSerie 3 8x\n- Im Wechsel je 50‑m: / 50‑m: 15‑m Spurt in HSA + 35‑m locker belieb. / 50‑m: TÜ / Übungen zum Wassergefühl | RPE 9-10/10 50 meters drill\n\nSerie 4 8x\n- Hauptschwimmart (HSA) / Gleichmäßiges Tempo = gleiche Zeit | Intensität GA1-2 | RPE 5-7/10 100 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 200 meters\n\nSerie 6 4x\n- Hauptschwimmart (HSA) / Gleichmäßiges Tempo = gleiche Zeit | Intensität GA1-2 | RPE 5-7/10 200 meters\n- Serienpause 60s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 200 meters\n\n- Hauptschwimmart (HSA) / Voll! Im Idealfall vom Startblock + Zeitn. | Intensität GA2 | RPE 9-10/10 100 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3500,
   "duration_minutes": null,
+  "generated_distance_m": 3500,
   "goals": [],
   "id": "docswim-072",
-  "name": "#72: Konzentration auf die HAUPTLAGE (HSA), 3.500m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#72: KONZENTRATION auf die HAUPTLAGE, Umfang: 3.500 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2018/12/17/trainingsplan-72-konzentration-auf-die-hauptlage-3-500-meter/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

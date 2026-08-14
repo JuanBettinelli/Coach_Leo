@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\n- 15‑m Beine + 35‑m TÜ + 50‑m ganze Lage | Intensität GA1 | RPE 3-4/10 200 meters drill\n\nSerie 3 3x\n- Im Wechsel: 50‑m Arme + 50‑m Beine / mit Brett als Pullbuoy-Ersatz, jeweils die / ersten 10‑m Spurt | Intensität GA1 | RPE 9-10/10 200 meters\n- Serienpause 30s intensity=rest\n\nSerie 4 3x\n- Kraul GA1 – aus jeder 50‑m-Wende / 6 schnelle Züge – dann wieder GA1 | Intensität GA1 / S | RPE 3-4/10 200 meters\n- Serienpause 30s intensity=rest\n\nSerie 5 3x\n- Lagen ggf. das Delfinschwimmen durch / eine Del-TÜ ersetzen, jeweils 10‑m Spurt | Intensität GA1 | RPE 9-10/10 200 meters drill\n- Serienpause 38s intensity=rest\n\nSerie 6 3x\n- 50‑m 1-armiges Schwimmen in beliebiger / Lage + 25‑m Kraul + 25‑m außer Kraul | Intensität GA1 | RPE 3-4/10 200 meters\n- Serienpause 38s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3000,
+  "duration_minutes": null,
+  "generated_distance_m": 3000,
+  "goals": [],
+  "id": "docswim-073-25m",
+  "name": "#73: 15×200 Meter für die Grundlagenausdauer, Umfang: 3.000 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2019/01/07/trainingsplan-73-15x200-meter-fuer-die-grundlagenausdauer-3-000-meter/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

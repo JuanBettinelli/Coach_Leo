@@ -1,18 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2018/07/09/trainingsplan-53-super-sprint-plan-des-olympiasiegers-3-100-meter/",
-  "distance_m": 3100,
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\n- Rücken, Brust, Kraul beliebiger Wechsel | RPE nach Vorgabe 200 meters\n\nSerie 3 4x\n- 25‑m Zeitlupenschwimmen + 25‑m / Stabilitätsübungen z.B. Rücken- Beine | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 4 4x\n- 25‑m Tempo-Erhöhung mit Kurzflossen | Intensität S | RPE 9-10/10 100 meters\n- Serienpause 30s intensity=rest\n\nSerie 5 6x\n- 15‑m Spurt mit Startsprung + 85‑m / sehr locker ausschwimmen | Intensität S | RPE 9-10/10 100 meters intensity=cooldown\n- Serienpause 52s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 7 4x\n- 25‑m Beine-Spurt + 25‑m Arme locker | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 60s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 9 4x\n- 25‑m Kraul-Sprint mit Paddles + locker | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 60s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 11 4x\n- 25‑m Hauptlage mit Zeitnahme + 25‑m locker | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 60s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 13 4x\n- Abstoss > Gleiten bis Stillstand > 25‑m / Sprint + 25‑m locker schwimmen | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 60s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3000,
   "duration_minutes": null,
+  "generated_distance_m": 3000,
   "goals": [],
   "id": "docswim-053",
-  "name": "#53: Der SPRINT-Plan für maximales Tempo, 3.100m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#53: Super-Sprint-Plan des Olympiasiegers, Umfang: 3.000 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2018/07/09/trainingsplan-53-super-sprint-plan-des-olympiasiegers-3-100-meter/",
   "tags": [
     "docswim",
-    "speed",
-    "sprint",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

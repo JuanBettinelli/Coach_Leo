@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\nSerie 1 4x\n- Achtung: pro Trainingseinheit nur 1 Hauptserie auswählen! / HAUPTSERIE 1 / (Option: 2-4 Durchgänge) / 25‑m Supertechnik mit Widerstand + lo. | Intensität S | RPE 9-10/10 50 meters drill\n- Serienpause 40s intensity=rest\n\n- Lockeres Schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n- Pause 40s intensity=rest\n\n- 25‑m Spurt Supertechnik ohne Widerst. / + 75‑m locker schwimmen / HAUPTSERIE 2 | Intensität S | RPE 9-10/10 100 meters drill\n- Pause 40s intensity=rest\n\nSerie 4 3x\n- (Option: 2 – max. 3 Durchgänge) / 15‑m Supertechnik mit Widerstand + lo. | Intensität S | RPE 9-10/10 50 meters drill\n- Serienpause 40s intensity=rest\n\nSerie 5 3x\n- 25‑m Supertechnik mit Widerstand + lo. | Intensität S | RPE 9-10/10 50 meters drill\n- Serienpause 40s intensity=rest\n\n- Lockeres Schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\n- Supertechnik Spurt ohne Widerstand | Intensität SA | RPE 9-10/10 50 meters drill\n\n- Lockeres Schwimmen als aktive Pause / HAUPTSERIE 3 | Intensität ReKom | RPE 1-2/10 150 meters\n\nSerie 9 6x\n- (Option: 2 – max. 3 Durchgänge) / 25‑m Supertechnik mit Widerstand + lo. | Intensität S | RPE 9-10/10 50 meters drill\n- Serienpause 60s intensity=rest\n\n- Lockeres Schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\n- „Voll“ mit Supertechnik Kurzflossen | RPE 9-10/10 50 meters drill\n\n- Lockeres Schwimmen als aktive Pause | RPE 1-2/10 150 meters",
+  "distance_m": 1600,
+  "duration_minutes": null,
+  "generated_distance_m": 1600,
+  "goals": [],
+  "id": "docswim-165-25m",
+  "name": "#165: 3 Trainingspläne – Spezifisches Technik-Training mit Widerständen, Umfang: 1.600 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2024/12/23/trainingsplan-165-spezifisches-technik-training-mit-widerstaenden/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

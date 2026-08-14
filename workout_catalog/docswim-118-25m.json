@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- ACHTUNG: Dieser Trainingsplan ist gedacht, um an einem / Pool Athlete oder AquaGym (d.h. / am Seil) in einem kleinen Pool durchgeführt zu / werden. Siehe dazu auch unser: / GARTEN-POOL-SPECIAL und VIDEO! / 4 Minuten Einschwimmen mit Anti-Paddles | Intensität GA1 | RPE 3-4/10 200 meters intensity=warmup\n\nSerie 2 8x\n- 40 Züge mit Anti-Paddles | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 20s intensity=rest\n\nSerie 3 6x\n- 30 Züge jeweils Wechsel: / 4 Züge links/rechts als Technikübung | Intensität TÜ | RPE 2-3/10 30 meters drill\n- Serienpause 20s intensity=rest\n\nSerie 4 4x\n- 20‑s Beinarbeit progressiv | Intensität SA | RPE 9-10/10 25 meters\n- Serienpause 20s intensity=rest\n\nSerie 5 2x\n- 10‑s Sprint / Zugzahl-Pyramide mit Erhöhung der / Frequenz bei kürzer werdender Dauer | Intensität S | RPE 9-10/10 15 meters\n- Serienpause 20s intensity=rest\n\n- 100 Züge – 80 Züge – 60 Züge – 40 / Züge – 2×20 Züge – 40 – 60 – 80 -100 / mit Anti-Paddles und ggf. Schnorchel | Intensität GA1-2 | RPE 5-7/10 600 meters\n- Pause 30s intensity=rest\n\nSerie 7 4x\n- 10 Züge Brust-Arme Sprint (mit Pullbuoy) | Intensität S | RPE 9-10/10 25 meters\n- Serienpause 30s intensity=rest\n\nSerie 8 2x\n- 20 Züge Kraul Spurt (ggf. mit Anti-Paddles) | Intensität S | RPE 9-10/10 25 meters\n- Serienpause 30s intensity=rest\n\nSerie 9 4x\n- 10 Züge Brust-Arme Sprint (mit Pullbuoy) | Intensität S | RPE 9-10/10 25 meters\n- Serienpause 30s intensity=rest\n\nSerie 10 2x\n- 20 Züge Kraul Spurt (ggf. mit Anti-Paddles) | Intensität S | RPE 9-10/10 25 meters\n- Serienpause 30s intensity=rest\n\n- ALL OUT maximaler Sprint (ca. 40 Züge) | Intensität SA | RPE 9-10/10 50 meters\n\n- 3-4 Min lockeres Ausschwimmen mit / Anti-Paddles | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 2060,
+  "duration_minutes": null,
+  "generated_distance_m": 2060,
+  "goals": [],
+  "id": "docswim-118-25m",
+  "name": "#118: GARTEN-POOL-TRAINING, Umfang: 2.060 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2020/05/11/trainingsplan-118-garten-pool-training-2-000-meter/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

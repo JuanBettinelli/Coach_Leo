@@ -1,18 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2017/10/02/trainingsplan-13-wettkampfnahe-ga2-intervalle-3-000m/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 300 meters intensity=warmup\n\nSerie 2 8x\n- 1-4 TÜ, 5-8 25‑m Faust + 25‑m ganze Lage / auf Technik | RPE 2-3/10 50 meters drill\n\nSerie 3 3x\n- 75 GA1, Pause: 10‑s + 25 GA2 | RPE nach Vorgabe 100 meters\n- Serienpause 40s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 5 3x\n- 50 GA1 Pause: 10‑s +25 GA2 / Pause: 10‑s + 25 GA2 | RPE nach Vorgabe 100 meters\n- Serienpause 40s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 7 3x\n- 25 GA2 Pause:10‑s + 75 GA1 | RPE nach Vorgabe 100 meters\n- Serienpause 40s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 9 3x\n- 50 GA2 Pause: 10‑s + 50 GA2 | RPE nach Vorgabe 100 meters\n- Serienpause 60s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 11 3x\n- 25 GA2 Pause: 10‑s + 25 GA1 Pause: / 10‑s + 50 GA2 | RPE nach Vorgabe 100 meters\n- Serienpause 60s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\n- Ausschwimmen | RPE 1-2/10 300 meters intensity=cooldown",
   "distance_m": 3000,
   "duration_minutes": null,
+  "generated_distance_m": 3000,
   "goals": [],
   "id": "docswim-013",
-  "name": "#13: Tempohärte entwickeln mit punktuellen GA2-Abschnitten, 3.000m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#13: Wettkampfnahe GA2-Intervalle, Umfang: 3.000 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2017/10/02/trainingsplan-13-wettkampfnahe-ga2-intervalle-3-000m/",
   "tags": [
     "docswim",
-    "ga2",
-    "speed",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

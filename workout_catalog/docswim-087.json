@@ -1,18 +1,20 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2019/04/15/trainingsplan-87-technik-verbesserung-mit-feedback-methoden-3-100-meter/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 3x\n- 3x dieselbe TÜ aber Tempo steigern! | Intensität T | RPE 2-3/10 50 meters drill\n\n- 25‑m schnell mit guter Technik + locker | Intensität S | RPE 9-10/10 50 meters drill\n\nSerie 4 3x\n- 3x dieselbe TÜ aber Tempo steigern! | Intensität T | RPE 2-3/10 50 meters drill\n\n- 25‑m schnell mit guter Technik + locker | Intensität S | RPE 9-10/10 50 meters drill\n\nSerie 6 6x\n- 25‑m Kraul-Abschlag „Faust“ + 10‑m Sprint + / HAUPTSERIE 1/3: | Intensität T/S | RPE 9-10/10 50 meters\n\nSerie 7 8x\n- Kraul Pullbuoy + Fußschlaufe / Atemrhythmus 3/5/3/7 bzw. 2/4/2/6 | Intensität GA1 | RPE 3-4/10 100 meters\n\n- Locker schwimmen als aktive Pause / HAUPTSERIE 2/3: | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 9 6x\n- 50‑m: 25‑m „dead man“ + 25‑m locker / 50‑m: 15‑m Wasserball-Kr + 35‑m Kr | Intensität S/T | RPE 1-2/10 100 meters\n\n- Locker schwimmen als aktive Pause / HAUPTSERIE 3/3: | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 11 4x\n- 50‑m:1-armig im 25er-Wechsel / 50‑m: ganze Lage Technik vor Tempo | Intensität GA1/T | RPE 3-4/10 100 meters drill\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3100,
   "duration_minutes": null,
+  "generated_distance_m": 3100,
   "goals": [],
   "id": "docswim-087",
-  "name": "#87: Feedback-Methoden zur Verbesserung deiner Schwimm-Technik, 3.100m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#87: Technik-Verbesserung mit Feedback-Methoden, Umfang: 3.100 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2019/04/15/trainingsplan-87-technik-verbesserung-mit-feedback-methoden-3-100-meter/",
   "tags": [
     "docswim",
-    "swim",
-    "technique"
+    "owner-authorized",
+    "pool-50m",
+    "swim"
   ],
   "type": "Swim"
 }

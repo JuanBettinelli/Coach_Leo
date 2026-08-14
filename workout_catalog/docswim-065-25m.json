@@ -1,0 +1,21 @@
+{
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 4x\n- 25‑m Beine ohne Brett + 50‑m TÜ oder / Übung z. Wasserlage + 25‑m ganze Lage | RPE 2-3/10 100 meters drill\n- Serienpause 25s intensity=rest\n\nSerie 3 2x\n- 50‑m HSA auf Technik – 10‑s Pause – / 15/25‑m HSA Spurt + Rest locker / HAUPTSERIE 1 | RPE 9-10/10 100 meters drill\n- Serienpause 40s intensity=rest\n\nSerie 4 8x\n- Gesteigert vom 1.-4. und wieder vom / 5.-8., d.h. von GA1 bis GA2 – HSA | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause / HAUPTSERIE 2 | RPE 1-2/10 100 meters\n\nSerie 6 8x\n- Gesteigert vom 1.-4. und wieder vom / 5.-8., d.h. von GA1 bis GA2 – Arme oder / Beine oder Nebenlage | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause / HAUPTSERIE 3 / 400-300-200-100-2x50‑m wie folgt / Kraul-Arme mit Pullbuoy ggf. Paddles / Optional mit Schwimmerschnorchel! / GA1 gleichmäig langer Zug / GA1-2 Druckphase betonen / GA1>GA1-2 zweite Hälfte schneller / 75‑m GA1 + 25‑m GA2 / Bestes Tempo mit wenig Atemzügen | RPE 1-2/10 100 meters\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3100,
+  "duration_minutes": null,
+  "generated_distance_m": 2000,
+  "goals": [],
+  "id": "docswim-065-25m",
+  "name": "#65: Effektive Temposteigerungen, Umfang: 3.100 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 2000m, while the source declares 3100m; complex alternatives or implicit repeats may require manual normalization.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2018/10/29/trainingsplan-65-effektive-temposteigerungen-3-100-meter/",
+  "tags": [
+    "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

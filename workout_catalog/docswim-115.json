@@ -1,17 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2020/02/10/trainingsplan-115-tempo-wechsel-training-ga1-3-100-meter/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\n- Jeweils 3x50‑m + 1x150‑m wie folgt / 3x50‑m: 25‑m Kraul-Abschlag schnell + / 25‑m Kraul „distance per stroke“ / 150‑m: 50‑m TÜ + 25‑m ganze Lage auf / Technik jeweils 2x hintereinander | Intensität GA1 | RPE 3-4/10 600 meters drill\n\nSerie 3 3x\n- Jeweils (8x50‑m + 1x100‑m locker) / 1.) 25‑m GA1 + 10‑m Spurt + 15‑m locker / 2.) 15‑m Spurt + 20‑m locker + 15‑m Spurt / 3.) 15‑m GA1 + 20‑m Spurt + 15‑m locker | RPE 9-10/10 500 meters\n\nSerie 4 4x\n- 3 Durchgänge á 8x50‑m wie folgt: / Kraul GA1 inkl. Hypoxie-Wende, d.h. / jeweils 5‑m vor und ca. 7-10‑m nach den / 50‑m-Wenden keine Luft holen | Intensität GA1 | RPE 3-4/10 150 meters\n- Serienpause 50s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3100,
   "duration_minutes": null,
+  "generated_distance_m": 3100,
   "goals": [],
   "id": "docswim-115",
-  "name": "#115: TEMPO-WECHSEL-TRAINING, 3.100m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#115: TEMPO-Wechsel-Training & GA1, Umfang: 3.100 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2020/02/10/trainingsplan-115-tempo-wechsel-training-ga1-3-100-meter/",
   "tags": [
     "docswim",
-    "speed",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

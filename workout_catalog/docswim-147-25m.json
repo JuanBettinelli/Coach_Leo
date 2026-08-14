@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 8x\n- 50‑m: 1-armig Zugzahl steigern / 50‑m: ganze Lage auf Technik | RPE 2-3/10 50 meters drill\n- Serienpause 20s intensity=rest\n\nSerie 3 8x\n- 50‑m: Kraul/Rücken-Wechsel 4/6/8/6/4 Züge / 50‑m: Delfin/Brust je 2/4 Züge im Wechsel | RPE nach Vorgabe 50 meters\n- Serienpause 20s intensity=rest\n\nSerie 4 5x\n- 50‑m: 3 Züge Kraul + Liegenlassen / 50‑m: Del oder Br je 3 Züge + Liegenlassen | RPE nach Vorgabe 100 meters\n- Serienpause 35s intensity=rest\n\nSerie 5 5x\n- Lagen: 2 Züge Del + 4 Z. Rü + 2 Z. Br. + / 4 Z. Kr. + 3 Z. Del. + 6 Z. Rü + usw. | RPE nach Vorgabe 100 meters\n- Serienpause 35s intensity=rest\n\nSerie 6 5x\n- 50‑m: Kraul 4 Züge Wasserball-Kr + 6 / Züge Kraul ohne Atmung schnell / 50‑m: 6 Züge Rü locker + 4 Züge Kraul / schnell | RPE 1-2/10 100 meters\n- Serienpause 35s intensity=rest\n\nSerie 7 5x\n- 50‑m: Kraul 2 Züge lang + 2 Züge Tempo + 4 Züge ohne Atmung / 50‑m: Timing-Aufgabe / Kraul > HSA Anschlag-Timing Zug- / zahl erhöhen: Del/Br 2/3/4/5/6 und Kr/Rü 4/6/8/10 Züge bis Anschlag | RPE nach Vorgabe 100 meters\n- Serienpause 35s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3200,
+  "duration_minutes": null,
+  "generated_distance_m": 3200,
+  "goals": [],
+  "id": "docswim-147-25m",
+  "name": "#147: Zugzahl- und Rhythmus-Training, Umfang: 3.200 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2023/04/17/trainingsplan-147-zugzahl-rhythmus-training-fuer-mehr-vortrieb-3-200m/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

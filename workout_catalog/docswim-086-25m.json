@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 2x\n- 25‑m Hundepaddeln + 25‑m TÜ HSA / 25‑m Beine + 25‑m TÜ HSA / 25‑m HSA gute Technik + 25‑m beliebig | Intensität GA1 | RPE 3-4/10 150 meters drill\n- Serienpause 40s intensity=rest\n\nSerie 3 2x\n- Tempospiele: 4-5x jeweils 6-10‑m Spurt / dazwischen jeweils locker beliebig | Intensität S | RPE 9-10/10 150 meters\n- Serienpause 40s intensity=rest\n\nSerie 4 16x\n- Jeweils: 35‑m „schnell“ + 15‑m locker | Intensität GA1-2/ GA2 | RPE 4-8/10 50 meters\n- Serienpause 12s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 200 meters\n\nSerie 6 8x\n- Jeweils: 35‑m „schnell“ + 15‑m locker | Intensität GA1-2/ GA2 | RPE 4-8/10 50 meters\n- Serienpause 12s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 200 meters\n\nSerie 8 4x\n- Jeweils: 35‑m „schnell“ + 15‑m locker | Intensität GA1-2/ GA2 | RPE 4-8/10 50 meters\n- Serienpause 12s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 400 meters intensity=cooldown",
+  "distance_m": 3000,
+  "duration_minutes": null,
+  "generated_distance_m": 3000,
+  "goals": [],
+  "id": "docswim-086-25m",
+  "name": "#86: USRPT für die Mittelstrecke !, Umfang: 3.000 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2019/04/08/trainingsplan-86-usrpt-fuer-die-mittelstrecke-3-000-meter/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

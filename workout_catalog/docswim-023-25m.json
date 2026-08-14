@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 300 meters intensity=warmup\n\nSerie 2 6x\n- Wassergefühl-Übungen / 1-armig, Faust, Koordination, Arme/Beine / Optionale Hilfsmittel: Fingerpaddles | RPE nach Vorgabe 50 meters\n- Serienpause 25s intensity=rest\n\n- Kraul, leicht steigern auf der 2. Hälfte | RPE nach Vorgabe 400 meters\n- Pause 25s intensity=rest\n\n- 50‑m Abschlagschw. + 50‑m ganze Lage | RPE nach Vorgabe 300 meters\n- Pause 25s intensity=rest\n\n- Kraul, leicht steigern auf der 2. Hälfte | RPE nach Vorgabe 200 meters\n- Pause 25s intensity=rest\n\n- 50‑m Abschlagschw. + 50‑m ganze Lage | RPE nach Vorgabe 100 meters\n- Pause 25s intensity=rest\n\n- locker schwimmen als aktive Pause / Optionale Hilfsmittel: Kurzflossen | RPE 1-2/10 100 meters\n\n- Kraul „distance per stroke“ | RPE nach Vorgabe 100 meters\n- Pause 25s intensity=rest\n\n- Kraul GA1/ReKom „sauberer Zug“ | RPE nach Vorgabe 200 meters\n- Pause 25s intensity=rest\n\n- Kraul 50‑m 1-armig + 50‑m Druckaufbau | RPE nach Vorgabe 300 meters\n- Pause 25s intensity=rest\n\n- Kraul GA1 „stabile Technik“ | RPE 2-3/10 400 meters drill\n- Pause 25s intensity=rest\n\n- locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 13 4x\n- 25‑m Zeitlupe + 25‑m ganze Lage | RPE nach Vorgabe 50 meters\n- Serienpause 25s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3200,
+  "duration_minutes": null,
+  "generated_distance_m": 3200,
+  "goals": [],
+  "id": "docswim-023-25m",
+  "name": "#23: Gezielte Regeneration, Umfang: 3.200 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2017/12/11/trainingsplan-23-rhythmus-gefuehl-fuer-bessere-koodination-3-200m/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

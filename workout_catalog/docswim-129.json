@@ -1,17 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2021/08/23/trainingsplan-129-intensive-tempovariationen-3-300-meter/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | Intensität GA1 | RPE 3-4/10 300 meters intensity=warmup\n\nSerie 2 4x\n- 50‑m Arme oder Beine (Brett) + 50‑m TÜ + / 25‑m Supertechnik + 25 locker | Intensität GA1 | RPE 3-4/10 150 meters drill\n- Serienpause 30s intensity=rest\n\nSerie 3 8x\n- 25‑m Supertechnik + 15‑m Tempoaufbau + / 10‑m Anschlagsprint | Intensität TÜ/S | RPE 2-3/10 50 meters drill\n- Serienpause 35s intensity=rest\n\nSerie 4 2x\n- 2 Durchgänge á: / 300‑m: 200‑m GA1 + 50‑m lo + 50‑m gest. / 200‑m: 100‑m GA1 + 50‑m lo + 50‑m gest. / 100‑m: 50‑m GA1 + 25‑m lo + 25‑m Sprint / 2x50‑m: Tempoaufbau progressiv + Anschlagfinale / 100‑m locker schwimmen / aktive Pause | RPE 9-10/10 800 meters\n\nSerie 5 6x\n- Ausschwimmen mit Tauchübungen und / Atemübungen in Kraul zur bewussten / Wahrnehmung der Atmung (Tempo niedrig!) | Intensität ReKom | RPE 1-2/10 | Pause beliebig 50 meters intensity=cooldown\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 100 meters intensity=cooldown",
   "distance_m": 3300,
   "duration_minutes": null,
+  "generated_distance_m": 3300,
   "goals": [],
   "id": "docswim-129",
-  "name": "#129: Intensive TEMPO-VARIATIONEN, 3.300m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#129: Intensive TEMPOVARIATIONEN, Umfang: 3.300 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2021/08/23/trainingsplan-129-intensive-tempovariationen-3-300-meter/",
   "tags": [
     "docswim",
-    "speed",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

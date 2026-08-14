@@ -1,17 +1,20 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2019/09/02/trainingsplan-99-kraulschwimmen-lernen-der-kraul-kurs-teil-2-2-1-700m/",
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 50m\n\n- Einschwimmen in beliebiger Lage / Übung 11 | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 4x\n- 1-armiges Schwimmen mit Kurzflossen | RPE nach Vorgabe | Pause Beliebig 50 meters\n\nSerie 3 8x\n- und Stützarm in Streckposition, Atmung / Übung 12 | RPE 2-3/10 | Pause Alternativ 25 meters drill\n\nSerie 4 4x\n- Kraul-Abschlagschwimmen mit | RPE nach Vorgabe | Pause Beliebig 50 meters\n\nSerie 5 8x\n- Kurzflossen (Atmung zur Seite) / Übung 13 | RPE nach Vorgabe | Pause Alternativ 25 meters\n\nSerie 6 4x\n- Dynamisches Abschlagschwimmen mit | RPE nach Vorgabe | Pause Beliebig 50 meters\n\nSerie 7 8x\n- dynamischem Abdruck in Druckphase mit / Kurzflossen / Übung 14 | RPE nach Vorgabe | Pause Alternativ 25 meters\n\nSerie 8 4x\n- Dynamisches Abschlagschwimmen mit | RPE nach Vorgabe | Pause Beliebig 50 meters\n\nSerie 9 8x\n- mit Kurzflossen und Schnorchel / Übung 15 | RPE nach Vorgabe | Pause Alternativ 25 meters\n\nSerie 10 4x\n- 1-armiges Kraulschwimmen ohne Kurz- | RPE nach Vorgabe | Pause Beliebig 50 meters\n\nSerie 11 8x\n- flossen mit Stützarm in Streckposition / Übung 16 | RPE 2-3/10 | Pause Alternativ 25 meters drill\n\nSerie 12 4x\n- Kraul-Abschlagschwimmen auf Länge | RPE nach Vorgabe | Pause Beliebig 50 meters\n\nSerie 13 8x\n- Strecken und Atemvorgang beachten / Übung 17 | RPE nach Vorgabe | Pause Alternativ 25 meters\n\nSerie 14 4x\n- Kraulschwimmen in der | RPE nach Vorgabe | Pause Beliebig 50 meters\n\nSerie 15 8x\n- Gesamtkoordination | RPE nach Vorgabe | Pause Alternativ 25 meters\n\n- Ausschwimmen | RPE 1-2/10 100 meters intensity=cooldown",
   "distance_m": 1700,
   "duration_minutes": null,
+  "generated_distance_m": 3100,
   "goals": [],
   "id": "docswim-100",
-  "name": "#100: KRAUL-KURS – die FORTSETZUNG Teil 3/3, 1.700m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#100: KRAULSCHWIMMEN lernen – der KRAUL-KURS Teil 3/3, Umfang: 1.700 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 3100m, while the source declares 1700m; complex alternatives or implicit repeats may require manual normalization.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2019/09/02/trainingsplan-99-kraulschwimmen-lernen-der-kraul-kurs-teil-2-2-1-700m/",
   "tags": [
     "docswim",
-    "freestyle",
+    "needs-review",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2021/12/06/trainingsplan-132-usrpt-training-auf-der-kurzbahn-3-100-meter/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen (25‑m-Bahn) | RPE nach Vorgabe 300 meters intensity=warmup\n\nSerie 2 3x\n- Lagen „easy going“ | Intensität GA1 | RPE 3-4/10 100 meters\n- Serienpause 30s intensity=rest\n\nSerie 3 2x\n- 15‑m Abstoß/Beine-Spurt + 35‑m locker | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 4 2x\n- 15‑m HSA-Spurt + 35‑m locker | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen mit 2x10‑m-Anschlag- / Sprint zur Aktivierung, Rest locker / USRPT-Grundregel zur Ermittlung von Zielzeit und Pause / (siehe auch Artikel): / Zielzeit: 100‑m-Zeit : 4 = 25‑m-Zielzeit / Beispiel: 1:20 Min : 4 = 20‑s / Pausengestaltung = 25‑m-Zielzeit | Intensität S/ReKom | RPE 1-2/10 200 meters\n\nSerie 6 16x\n- USRPT-Training | Intensität WSA | RPE 9-10/10 25 meters\n\n- Sehr locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 400 meters\n\nSerie 8 12x\n- USRPT-Training | Intensität WSA | RPE 9-10/10 25 meters\n\n- Sehr locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 400 meters\n\nSerie 10 8x\n- USRPT-Training | Intensität WSA | RPE 9-10/10 25 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 400 meters intensity=cooldown",
   "distance_m": 3100,
   "duration_minutes": null,
+  "generated_distance_m": 3100,
   "goals": [],
   "id": "docswim-132",
-  "name": "#132: USRPT-Training des Olympiasiegers für die Kurzbahn, 3.100m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#132: USRPT-Training auf der Kurzbahn, Umfang: 3.100 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2021/12/06/trainingsplan-132-usrpt-training-auf-der-kurzbahn-3-100-meter/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

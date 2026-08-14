@@ -1,0 +1,21 @@
+{
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\n- Lagen, Optional Del als TÜ | Intensität TÜ | RPE 2-3/10 200 meters drill\n- Pause 30s intensity=rest\n\nSerie 3 2x\n- je 15-25‑m Beine + 25-35‑m Supertechnik | Intensität TÜ | RPE 2-3/10 100 meters drill\n- Serienpause 20s intensity=rest\n\nSerie 4 4x\n- 15‑m-Sprints als Aktivierung + 35‑m locker | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 5 2x\n- HAUPTSERIE – 2 DURCHGÄNGE | RPE nach Vorgabe 900 meters\n\nSerie 6 4x\n- HSA gleichmäßig GA1-2 „Strong“ | Intensität GA1-2 | RPE 5-7/10 100 meters\n- Serienpause 35s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 8 6x\n- HSA „bester Schnitt“ | Intensität GA2 | RPE 7-8/10 50 meters\n- Serienpause 35s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\n- GA1 Strecke – beliebige Aufteilung / Optional mit Atemübungen, lange / Unterwasserphase, 2 Tauchzüge u.ä. | Intensität GA1 | RPE 3-4/10 400 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3200,
+  "duration_minutes": null,
+  "generated_distance_m": 4100,
+  "goals": [],
+  "id": "docswim-138-25m",
+  "name": "#138: Formerhaltung in der Übergangsphase, Umfang: 3.200 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 4100m, while the source declares 3200m; complex alternatives or implicit repeats may require manual normalization.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2022/08/08/trainingsplan-138-formerhaltung-in-der-uebergangsphase-3-200-meter/",
+  "tags": [
+    "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 2x\n- 25‑m Kraul-Abschlag + 50‑m Kraul / langer Zug (distance per stroke) | RPE nach Vorgabe 150 meters\n- Serienpause 30s intensity=rest\n\nSerie 3 8x\n- Je: 25‑m Kraul mit Faust + 10‑m Kraul schnell / + 15‑m Kraul „austrudeln“ | RPE nach Vorgabe 50 meters\n- Serienpause 25s intensity=rest\n\n- Kraul GA1 | Intensität GA1 | RPE 3-4/10 100 meters\n\n- Im Wechsel: 50‑m Beine + 50‑m Arme | RPE nach Vorgabe 200 meters\n\n- Kraul GA1 | RPE nach Vorgabe 400 meters\n\n- Je 100‑m Kr + 100‑m Lagen | RPE nach Vorgabe 800 meters\n\n- Kraul GA1 | RPE nach Vorgabe 400 meters\n\n- Im Wechsel: 50‑m Beine + 50‑m Arme | RPE nach Vorgabe 200 meters\n\n- Kraul GA1 | RPE nach Vorgabe 100 meters\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3300,
+  "duration_minutes": null,
+  "generated_distance_m": 3300,
+  "goals": [],
+  "id": "docswim-012-25m",
+  "name": "#12: Ausdauer-Pyramide, Umfang: 3.300 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2017/09/25/trainingsplan-12-ausdauer-pyramide-3-300m/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

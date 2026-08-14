@@ -1,17 +1,20 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2018/02/12/trainingsplan-32-hilfsmittel-fest-3-600-meter/",
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 8x\n- Fingerpaddles: 25‑m TÜ + 25‑m ganze / Lage in Kraul, Rücken oder Brust | Intensität GA1 | RPE 3-4/10 50 meters drill\n- Serienpause 25s intensity=rest\n\nSerie 3 6x\n- Schwimmbrett: 25‑m Brust-Arme mit Brett / zwischen den Beinen + 25‑m Beine locker / + 25‑m Beine GA2 + 25‑m Brust-Arme | Intensität GA1 – GA2 | RPE 4-8/10 100 meters\n- Serienpause 35s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 5 8x\n- Handpaddles: 25‑m Rücken + 25‑m Kraul / Alternativ: 50‑m Kraul, guter Schnitt! / gesteigert vom 1.-3. und 4.-6. | Intensität GA2 | RPE 7-8/10 50 meters\n- Serienpause 25s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 7 8x\n- Schwimmbrett: 15‑m Beine-Spurt mit / senkrecht gestelltem Brett + 10‑m locker / Brett auf das Wasser legen + 25‑m Kraul- / Arme mit Endbeschleunigung letzte 5‑m | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 25s intensity=rest\n\nSerie 8 6x\n- Kurzflossen: Kraul gesteigert 1.-3. und / 4.-6., Optional mit Finger- oder Handpad. | Intensität GA1 – GA2 | RPE 4-8/10 100 meters\n- Serienpause 35s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3600,
   "duration_minutes": null,
+  "generated_distance_m": 3000,
   "goals": [],
   "id": "docswim-032",
-  "name": "#32: Paddles, Brett, Kurzflossen & Co. – Hilfsmittel-Einsatz, 3.600m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#32: PADDLES, PULLBUOY & CO., Umfang: 3.600 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 3000m, while the source declares 3600m; complex alternatives or implicit repeats may require manual normalization.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2018/02/12/trainingsplan-32-hilfsmittel-fest-3-600-meter/",
   "tags": [
     "docswim",
-    "equipment",
+    "needs-review",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

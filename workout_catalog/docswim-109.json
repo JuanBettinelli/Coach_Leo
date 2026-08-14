@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2019/11/25/trainingsplan-109-zentrale-und-periphere-ermuedung-steuern-3-200-meter/",
-  "distance_m": 3100,
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 6x\n- 50‑m Beine und 50‑m Arme im Wechsel | Intensität GA1 | RPE 3-4/10 50 meters\n\nSerie 3 3x\n- 50‑m TÜ + 25‑m ganze Lage + 25‑m locker | Intensität GA1 | RPE 3-4/10 100 meters drill\n\nSerie 4 6x\n- 50‑m Kraul – 10‑s Pause – / 25‑m Spurt – 25‑m locker | Intensität GA1/S | RPE 9-10/10 100 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 50 meters\n\n- Voll | Intensität GA2 | RPE 9-10/10 50 meters\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 8 8x\n- Jeweils: 3x GA1 + 1x „Voll“ | Intensität GA1/GA2 | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 50 meters\n\n- Voll | RPE 9-10/10 50 meters\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 12 4x\n- Jeweils 150‑m GA1 und 50‑m GA2 / Den GA2-50er pro Durchgang um eine / Position weiter schieben, d.h. / 50GA2+150, 50+50GA2+100 / 100+50GA2+50, 150+50GA2 | Intensität GA1/GA2 | RPE 4-8/10 200 meters\n- Serienpause 60s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3200,
   "duration_minutes": null,
+  "generated_distance_m": 3200,
   "goals": [],
   "id": "docswim-109",
-  "name": "#109: Zentrale und periphere Ermüdung steuern, 3.100m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#109: Zentrale und Periphere Ermüdung steuern, Umfang: 3.200 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2019/11/25/trainingsplan-109-zentrale-und-periphere-ermuedung-steuern-3-200-meter/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

@@ -1,17 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2023/05/15/trainingsplan-148-grundlagen-training-mit-abwechslung-3-500m/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\n- Arme/Beine im Wechsel mit Brett | Intensität GA1 | RPE 3-4/10 200 meters\n\nSerie 3 6x\n- Rhythmus-Übungen (siehe Plan 147) | Intensität TÜ | RPE nach Vorgabe 50 meters\n- Serienpause 25s intensity=rest\n\nSerie 4 4x\n- Aktivierung Beinarbeit, siehe Tipp 96 | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 25s intensity=rest\n\nSerie 5 2x\n- 15‑m Spurt + 35‑m locker / Umgekehrte Pyramide | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 25s intensity=rest\n\n- Kraul mit Pullbuoy 3/5er- oder 2/4er-Zug | Intensität GA1 | RPE 3-4/10 400 meters\n- Pause 60s intensity=rest\n\n- Kraul und Rücken im beliebigen Wechs. | Intensität GA1 | RPE 3-4/10 300 meters\n- Pause 50s intensity=rest\n\n- 50‑m Kraul + 50‑m HSA im Wechsel | Intensität GA1 | RPE 3-4/10 200 meters\n- Pause 40s intensity=rest\n\n- Beinarbeit in HSA | Intensität GA1 | RPE 3-4/10 100 meters\n- Pause 30s intensity=rest\n\n- 50‑m Kraul + 50‑m HSA im Wechsel | Intensität GA1 | RPE 3-4/10 200 meters\n- Pause 40s intensity=rest\n\n- Kraul 3/5/3/7er- oder 2/4/2/6er-Zug | Intensität GA1 | RPE 3-4/10 300 meters\n- Pause 50s intensity=rest\n\n- Lagen ggf. statt Kraul statt Del oder eine TÜ | Intensität GA1 | RPE 3-4/10 400 meters drill\n- Pause 60s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 14 6x\n- Kraul Strecke steigern ohne Atmung / Rest auf 50‑m jeweils locker | Intensität Atmung | RPE 1-2/10 50 meters\n- Serienpause 52s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3500,
   "duration_minutes": null,
+  "generated_distance_m": 3500,
   "goals": [],
   "id": "docswim-148",
-  "name": "#148: GA1 Grundlagen-Training mit viel Abwechslung, 3.500 m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#148: Grundlagen-Training mit Abwechslung, Umfang: 3.500 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2023/05/15/trainingsplan-148-grundlagen-training-mit-abwechslung-3-500m/",
   "tags": [
     "docswim",
-    "ga1",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

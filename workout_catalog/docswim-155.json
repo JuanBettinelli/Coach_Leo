@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2024/02/12/trainingsplan-155-der-doppelblock-8x100-meter-3-100m/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 4x\n- Übungen für das Wassergefühl / z.B. Faust, Sculling, 1-armig | Intensität TÜ | RPE nach Vorgabe 50 meters\n- Serienpause 20s intensity=rest\n\nSerie 3 4x\n- 50‑m TÜ + 25‑m ganze Lage mit dynamischem / Übergang + guter Technik + 25‑m lock. | Intensität TÜ/S | RPE 2-3/10 100 meters drill\n- Serienpause 30s intensity=rest\n\nSerie 4 2x\n- 25‑m Spurt vom Block + 75‑m locker / HAUPTSERIE 1/2: FRONT-SPRINT | Intensität S | RPE 9-10/10 100 meters\n\nSerie 5 8x\n- 2x15‑m Spurt + 2x25‑m Spurt + 2x35‑m / Spurt + 2x50‑m Spurt und jeweils auf / 100‑m Rest locker „ausschwimmen“ | Intensität S/SA | RPE 9-10/10 100 meters intensity=cooldown\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause / HAUPTSERIE 2/2: BACK-END-SPRINT | RPE 9-10/10 200 meters\n\nSerie 7 8x\n- 2x15‑m Anschlagspurt + 2x25‑m Anschlag- / spurt + 2x35‑m Anschlagspurt + 2x50‑m / Anschlagspurt – davor jeweils Kraul / GA1 „anschwimmen“ | Intensität S/SA | RPE 9-10/10 100 meters\n- Serienpause 30s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 300 meters intensity=cooldown",
   "distance_m": 3100,
   "duration_minutes": null,
+  "generated_distance_m": 3100,
   "goals": [],
   "id": "docswim-155",
-  "name": "#155: Der 8x100m-Doppelblock, 3.100m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#155: Der DOPPELBLOCK 8×100 Meter, Umfang: 3.100 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2024/02/12/trainingsplan-155-der-doppelblock-8x100-meter-3-100m/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

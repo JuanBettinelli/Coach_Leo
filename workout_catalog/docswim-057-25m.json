@@ -1,0 +1,21 @@
+{
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 6x\n- Kraul-Abschlag, Tempo leicht steigern | Intensität GA1 | RPE 3-4/10 50 meters\n\nSerie 3 6x\n- 25‑m Bein-Arbeit-Spurt + 25‑m Arme lock. / Hauptserie 1 | Intensität S | RPE 9-10/10 50 meters\n\nSerie 4 6x\n- Kraul 1-armig: 25‑m links + 25‑m rechts | Intensität GA1 | RPE 3-4/10 50 meters\n\n- Kraul GA1 auf Druck leicht gesteigert | Intensität GA1-2 | RPE 5-7/10 200 meters\n\n- Locker schwimmen als aktive Pause / Hauptserie 2 | RPE 1-2/10 100 meters\n\nSerie 7 6x\n- Delphin 1-armig: 25‑m links + 25‑m rechts | Intensität GA1 | RPE 3-4/10 50 meters\n\n- Lagen oder Del-Variation jeweils 3 Züge / links + 3 Züge rechts + 3 Züge ganze Lage | RPE nach Vorgabe 200 meters\n\n- Locker schwimmen als aktive Pause / Hauptserie 3 | RPE 1-2/10 100 meters\n\nSerie 10 6x\n- Kraul 1-armig: 25‑m links + 25‑m rechts | RPE nach Vorgabe 50 meters\n\n- Kraul GA1 auf Druck leicht gesteigert | RPE nach Vorgabe 200 meters\n\n- Locker schwimmen als aktive Pause / Hauptserie 4 | RPE 1-2/10 100 meters\n\nSerie 13 6x\n- Brust oder Rücken: 25‑m links + 25‑m rechts | RPE nach Vorgabe 50 meters\n\n- Brust oder Rücken leicht gesteigert | RPE nach Vorgabe 200 meters\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3000,
+  "duration_minutes": null,
+  "generated_distance_m": 3300,
+  "goals": [],
+  "id": "docswim-057-25m",
+  "name": "#57: Anspruchsvolles Technik-Training, Umfang: 3.000 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 3300m, while the source declares 3000m; complex alternatives or implicit repeats may require manual normalization.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2018/08/20/trainingsplan-57-anspruchsvolles-technik-training-3-000-meter/",
+  "tags": [
+    "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

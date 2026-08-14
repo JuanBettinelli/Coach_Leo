@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\n- Kraul, Brust, Rücken in bel. Aufteilung | Intensität GA1 | RPE 3-4/10 200 meters\n\nSerie 3 2x\n- Übungen: Technik, Wassergefühl, Koord. | Intensität GA1 | RPE 3-4/10 100 meters drill\n\nSerie 4 6x\n- Tempospiele jeweils 10‑m beliebige Stelle | Intensität S | RPE 9-10/10 50 meters\n\n- locker schwimmen als aktive Pause / HOW LONG CAN YOU GO? / Pause jeweils Persönliche Bestzeit (PB)+ / die jeweilige Pause-Angabe | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 6 3x\n- HSA, Pause: PB + 40‑s / 2 Minuten Serienpause | Intensität GA1 | RPE 3-4/10 100 meters\n\nSerie 7 3x\n- HSA, Pause: PB + 35‑s / 2 Minuten Serienpause | Intensität GA1 | RPE 3-4/10 100 meters\n\nSerie 8 3x\n- HSA, Pause: PB + 30‑s / 2 Minuten Serienpause | Intensität GA1 | RPE 3-4/10 100 meters\n\nSerie 9 3x\n- HSA, Pause: PB + 25‑s / 2 Minuten Serienpause | Intensität GA1-2 | RPE 5-7/10 100 meters\n\nSerie 10 3x\n- HSA, Pause: PB + 20‑s / 2 Minuten Serienpause | Intensität GA1-2 | RPE 5-7/10 100 meters\n\nSerie 11 3x\n- HSA, Pause: PB + 15‑s / 4 Minuten Serienpause !!! | Intensität GA2 | RPE 7-8/10 100 meters\n\n- HSA voll! | Intensität WSA | RPE 9-10/10 100 meters\n\n- Ausschwimmen | RPE 1-2/10 400 meters intensity=cooldown",
+  "distance_m": 3300,
+  "duration_minutes": null,
+  "generated_distance_m": 3300,
+  "goals": [],
+  "id": "docswim-034-25m",
+  "name": "#34: HOW LONG CAN YOU GO?, Umfang: 3.300 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2018/02/26/trainingsplan-34-how-long-can-you-go-3-300-meter/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

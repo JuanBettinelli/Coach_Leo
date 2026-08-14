@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2022/02/17/trainingsplan-133-anspruchsvolle-wellen-intervalle-3-300-meter/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 6x\n- Hauptlage in verschiedene Phasen zer- / legen (z.B. Zug,Druck,Überwasser) und / je 2x50‑m konzentriert betonen | Intensität TÜ | RPE nach Vorgabe 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 3 4x\n- 50‑m Beine mit Endbeschleunigung letzte / 15‑m + 50‑m Mini-Lagen + 50‑m HSA mit / Endbeschleunigung letzte 15‑m mit / Anschlag-Sprint / HAUPTSERIE 1: 2x(5x100‑m) | Intensität TÜ/S | RPE 9-10/10 150 meters\n- Serienpause 50s intensity=rest\n\nSerie 4 5x\n- GA1 – GA1-2 – GA2 – GA1-2 – GA1 | Intensität ReKom | RPE 1-2/10 100 meters\n- Serienpause 40s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität bis | RPE 1-2/10 100 meters\n\nSerie 6 5x\n- GA2 – GA1 – ReKom – GA1 – GA2 | Intensität GA2 | RPE 7-8/10 100 meters\n- Serienpause 40s intensity=rest\n\n- Locker schwimmen als aktive Pause / HAUPTSERIE 2: 2x(7x50‑m) | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 8 7x\n- Reihenfolge: ReKom – GA1 – GA1-2 – / GA2 – GA1-2 – GA1 – ReKom | Intensität ReKom | RPE 1-2/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 10 7x\n- Reihenfolge: WA – GA1-2 – GA1 – ReKom / – GA1 – GA1-2 – WA | RPE nach Vorgabe 50 meters\n- Serienpause 30s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3300,
   "duration_minutes": null,
+  "generated_distance_m": 3300,
   "goals": [],
   "id": "docswim-133",
-  "name": "#133: Die Wellenbrecher-Intervalle, 3.300m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#133: Anspruchsvolle Wellen-Intervalle, Umfang: 3.300 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2022/02/17/trainingsplan-133-anspruchsvolle-wellen-intervalle-3-300-meter/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

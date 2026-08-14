@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\nSerie 1 4x\n- Die wichtigsten Hauptserien! / Umfang-Reduzierung gilt auf Basis / der üblichen Umfangsleistung / der Vorwochen! / Montag / ca. 40% Umfang-Reduzierung / 25‑m Spurt vom Startblock + 75‑m locker / Jeweils 1.-3. gesteigert als moderate / Wettkampf-Simulation / Serienpause jeweils: 250‑m locker / Mittwoch / ca. 50% Umfang-Reduzierung | Intensität S | RPE 9-10/10 100 meters\n- Serienpause 90s intensity=rest\n\nSerie 2 4x\n- 25‑m Spurt vom Startblock + 125‑m locker / Jeweils 1.-4. gesteigert! / Locker schwimmen als aktive Serienpause / Freitag / ca. 60% Umfang Reduzierung | Intensität S | RPE 9-10/10 150 meters\n- Serienpause 90s intensity=rest\n\nSerie 3 3x\n- 25‑m Spurt vom Startblock + 175‑m locker | Intensität S | RPE 9-10/10 200 meters\n- Serienpause 90s intensity=rest\n\nSerie 4 3x\n- 1.-3. gesteigert als Tempoaufnahme für / die angestrebte Wettkampfstrecke | Intensität GA2-SA | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 250 meters\n\n- 50‑m „Voll“, im Idealfall vom Startblock / danach 150‑m locker schwimmen | Intensität SA + | RPE 9-10/10 200 meters",
+  "distance_m": 2200,
+  "duration_minutes": null,
+  "generated_distance_m": 2200,
+  "goals": [],
+  "id": "docswim-093-25m",
+  "name": "#93: Der TAPERING-PLAN für die letzte Trainingswoche, Umfang: 2.200 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2019/06/03/trainingsplan-93-der-tapering-plan-fuer-die-letzte-trainingswoche/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

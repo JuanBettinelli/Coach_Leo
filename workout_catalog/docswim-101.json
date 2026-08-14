@@ -1,17 +1,20 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2019/09/07/trainingsplan-100-zuende-die-ausdauer-rakete-3-400m/",
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 4x\n- Alle 25‑m die Lage wechseln | Intensität GA1 | RPE 3-4/10 50 meters\n\nSerie 3 4x\n- 15‑m Spurt + 35‑m locker / HAUPTSERIE 1 | Intensität S | RPE 9-10/10 50 meters\n\nSerie 4 2x\n- Pyramide mit jeweils 10‑s. Pause zw. / 25 – 50 – 75 – 100 – 75 – 50 – 25 / Gesamtzeit abzgl. 60‑s! / Locker schwimmen als aktive Serien-Pause / HAUPTSERIE 2 / 4×100‑m GA1, Pause: 30‑s / – 90‑s Extrapause – / 1×100‑m „Voll“ / Locker schwimmen als aktive Pause | RPE 9-10/10 400 meters\n- Serienpause 10s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3400,
   "duration_minutes": null,
+  "generated_distance_m": 1600,
   "goals": [],
   "id": "docswim-101",
-  "name": "#101: AUSDAUER-RAKETE zünden! Der Plan zum Abheben, 3.400m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#101: Zünde die AUSDAUER-RAKETE, Umfang: 3.400 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 1600m, while the source declares 3400m; complex alternatives or implicit repeats may require manual normalization.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2019/09/07/trainingsplan-100-zuende-die-ausdauer-rakete-3-400m/",
   "tags": [
     "docswim",
-    "endurance",
+    "needs-review",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

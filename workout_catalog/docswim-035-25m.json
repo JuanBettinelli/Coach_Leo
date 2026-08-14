@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 4x\n- 50‑m TÜ + 25‑m gute Technik + 25‑m locker | RPE 2-3/10 100 meters drill\n\nSerie 3 4x\n- 25‑m Beine schnell + 25‑m Arme locker | RPE 1-2/10 50 meters\n\nSerie 4 4x\n- Kraul Atemzüge pro 50er verringern | RPE nach Vorgabe 50 meters\n\nSerie 5 5x\n- 1. 200‑m Lagen und 200‑m Kraul ineinander / geschoben, 50‑m Del + 50 Kr + 50 Rü … / 2. 75‑m Kraul 4er- oder 5er-Zug + 25‑m alles / ausser Kraul / 3. 25‑m HSA auf Druck + 75‑m Kraul / 4. Kraul GA1 aus jeder 50‑m-Wende jew. / 6 Züge ohne Atmung mit intensiver Beinarbeit / 5.Kraul mit Fingerpaddles jeweils 75‑m / Kraul + 25‑m alles ausser Kraul | RPE nach Vorgabe 400 meters\n- Serienpause 50s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3200,
+  "duration_minutes": null,
+  "generated_distance_m": 3200,
+  "goals": [],
+  "id": "docswim-035-25m",
+  "name": "#35: 4 GEWINNT mit 400ern, Umfang: 3.200 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2018/03/05/trainingsplan-35-4-gewinnt-mit-400ern-3-200-meter/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

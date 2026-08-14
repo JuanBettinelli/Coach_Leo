@@ -1,17 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2018/12/03/trainingsplan-70-atemlos-das-hypoxie-training-3-000-meter/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 300 meters intensity=warmup\n\nSerie 2 8x\n- Jeweils 2 beliebige Lagen im 25er-Wechs. | Intensität GA1 | RPE 3-4/10 50 meters\n\nSerie 3 4x\n- 50‑m GA1 + 50‑m 3/5er- oder 2/4er-Zug + / 50‑m 3/7er- oder 2/6er-Zug + 25‑m locker + / 25‑m mit so wenig Atemzügen w. möglich | Intensität GA1 | RPE 3-4/10 200 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 5 6x\n- 50‑m Kraul GA1 + 10‑s Pause + / 25‑m HSA Hypoxie wenig Atemzüge + / 15‑m locker + 10‑m tauchen | Intensität GA1 | RPE 3-4/10 100 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 7 8x\n- 25‑m Kraul GA1 + 25‑m HSA dabei die / letzten 10-15‑m ohne Atmung | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 38s intensity=rest\n\nSerie 8 2x\n- Möglichste lange Strecke ohne Atmung / Rest auf 50‑m locker schwimmen | RPE 1-2/10 | Pause beliebig 50 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3000,
   "duration_minutes": null,
+  "generated_distance_m": 3000,
   "goals": [],
   "id": "docswim-070",
-  "name": "#70: Nie mehr atemlos – das Hypoxie-Training, 3.000m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#70: Nie mehr Atemlos – das Hypoxie-Training, Umfang: 3.000 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2018/12/03/trainingsplan-70-atemlos-das-hypoxie-training-3-000-meter/",
   "tags": [
-    "breathing",
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

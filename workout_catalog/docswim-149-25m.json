@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 8x\n- 1.-4. Kraul mit Schnorchel auf Technik / 5.-8. HSA 35‑m TÜ + 15‑m Technik | Intensität TÜ | RPE 2-3/10 50 meters drill\n- Serienpause 30s intensity=rest\n\nSerie 3 8x\n- 1.-4. jeweils 3 Züge „liegenlassen“ (Plan 147) / 5.-8. 15‑m Spurt „Dead Start“ + 35‑m lock. | Intensität TÜ | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 4 8x\n- Hauptlage „bester Schnitt“ | Intensität GA2 | RPE 7-8/10 50 meters\n- Serienpause 60s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 6 8x\n- Hauptlage 15/25/35/50/50/35/25/15‑m / als Spurt, Rest auf 50‑m locker | Intensität S/GA2 | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 8 8x\n- Hauptlage: 25‑m Spurt + 25‑m locker | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 9 8x\n- 1.-4. 25‑m Wasserball-Kraul + 25‑m belieb. / 5.-8. 23‑m Badewanne + 6 Züge schnell + Rest / Rest locker schwimmen (siehe Tipp 87!) | Intensität TÜ | RPE 1-2/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3000,
+  "duration_minutes": null,
+  "generated_distance_m": 3000,
+  "goals": [],
+  "id": "docswim-149-25m",
+  "name": "#149: 6x(8x50Meter) für die Wettkampf-Form, Umfang: 3.000 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2023/06/29/trainingsplan-149-6x8x50meter-fuer-die-wettkampf-form-3-000m/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

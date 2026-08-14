@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 6x\n- Kraul dabei 25‑m bewusst Beine hängen / lassen und erst ab 25‑m einsetzen! | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 3 4x\n- 10‑m Beine-Spurt mit senkrecht gestelltem / Brett + 15‑m Beine locker + 25‑m Arme lock. | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 4 2x\n- 25‑m Kraul Faust + 15‑m Spurt mit / offenen Händen + 10‑m locker | Intensität TÜ/S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 5 6x\n- 50‑m: 8 Züge Kraul/Rücken bzw. 4 Züge / Brust/Delfin mit Faust + 8/4 Züge offen! / 50‑m: progressiv Tempo erhöhen mit / Highspeed auf den letzten 15 Metern! | Intensität TÜ/S | RPE nach Vorgabe 100 meters\n- Serienpause 40s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 7 6x\n- 15‑m Spurt + 35‑m locker + 25‑m Spurt + / 25‑m locker | Intensität GA2 | RPE 9-10/10 100 meters\n- Serienpause 40s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 9 6x\n- Kurzflossen! / 25‑m Spurt + 60‑m sehr locker !!! / 15‑m Anschlagsprint im Höchsttempo | RPE 9-10/10 100 meters\n- Serienpause 40s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3000,
+  "duration_minutes": null,
+  "generated_distance_m": 3000,
+  "goals": [],
+  "id": "docswim-095-25m",
+  "name": "#95: KOORDINATIONS-TRAINING im HIGHSPEED-BEREICH, Umfang: 3.000 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2019/06/17/trainingsplan-95-koordinations-training-im-highspeed-bereich-3-000m/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

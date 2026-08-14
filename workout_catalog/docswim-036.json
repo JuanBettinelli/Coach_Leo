@@ -1,17 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2018/03/12/trainingsplan-36-grundlagen-set-der-weltrekordlerin-3-100-meter/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 300 meters intensity=warmup\n\nSerie 2 6x\n- 35‑m Technische Übung + 15‑m auf / Technik in ganzer Lage | Intensität TÜ | RPE 2-3/10 50 meters drill\n\nSerie 3 4x\n- 15‑m Beine-Spurt ohne Schwimmbrett / + 35‑m ganze Lsge auf Technik | Intensität S | RPE 9-10/10 50 meters drill\n\nSerie 4 2x\n- 15‑m Spurt ganze Lage + 35‑m locker | Intensität S | RPE 9-10/10 50 meters\n\n- Kraul GA1 | Intensität GA1 | RPE 3-4/10 400 meters\n- Pause 40s intensity=rest\n\nSerie 6 2x\n- Je: 50‑m Beine + 100‑m ganze Lage | Intensität GA1 | RPE 3-4/10 300 meters\n- Serienpause 30s intensity=rest\n\nSerie 7 3x\n- Kraul GA1, die zweite Hälfte leicht schneller | Intensität GA1 | RPE 3-4/10 200 meters\n- Serienpause 20s intensity=rest\n\nSerie 8 4x\n- Kraul GA1, gleichmäßig je dieselbe Zeit | Intensität GA1 | RPE 3-4/10 100 meters\n- Serienpause 10s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3100,
   "duration_minutes": null,
+  "generated_distance_m": 3100,
   "goals": [],
   "id": "docswim-036",
-  "name": "#36: Ausdauer-Set der Weltrekordlerin, 3.100m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#36: Grundlagen-Set der Weltrekordlerin, Umfang: 3.100 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2018/03/12/trainingsplan-36-grundlagen-set-der-weltrekordlerin-3-100-meter/",
   "tags": [
     "docswim",
-    "endurance",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

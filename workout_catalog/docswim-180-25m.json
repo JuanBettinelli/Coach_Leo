@@ -1,0 +1,21 @@
+{
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\n- 15‑m Supertechnik + 35‑m locker | Intensität S | RPE 9-10/10 200 meters drill\n- Pause 30s intensity=rest\n\nSerie 3 2x\n- 15‑m/25‑m Spurt > Rest locker / HAUPTSERIE 1 | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 4 6x\n- 25‑m HYPERSPEED + 75‑m locker | Intensität S | RPE 9-10/10 100 meters\n\n- Kraul GA1 langer Zug, gleichmäßig / HAUPTSERIE 2 / mit Kurzflossen | Intensität GA1 | RPE 3-4/10 300 meters\n\nSerie 6 6x\n- 50‑m Spurt HIGHSPEED + / 100‑m sehr lockeres Schwimmen | Intensität GA2 | RPE 9-10/10 150 meters\n\n- Kraul GA1 langer Zug, gleichmäßig | Intensität GA1 | RPE 3-4/10 300 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3100,
+  "duration_minutes": null,
+  "generated_distance_m": 2800,
+  "goals": [],
+  "id": "docswim-180-25m",
+  "name": "#180: Technik-Optimierung im Tempo-Bereich, Umfang: 3.100 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 2800m, while the source declares 3100m; complex alternatives or implicit repeats may require manual normalization.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/2026/04/08/trainingsplan-180/",
+  "tags": [
+    "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

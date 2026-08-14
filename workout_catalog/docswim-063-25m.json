@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 300 meters intensity=warmup\n\nSerie 2 4x\n- 50‑m Kraul 1-armig dabei Arm am Ober- / körper anlegen + Kraul-Abschlag mit / leichter Tempo-Erhöhung + 50‑m ganze / Lage mit guter Technik | Intensität GA1 | RPE 3-4/10 150 meters drill\n- Serienpause 30s intensity=rest\n\nSerie 3 6x\n- TÜ in beliebiger Lage | Intensität TÜ | RPE 2-3/10 50 meters drill\n- Serienpause 25s intensity=rest\n\nSerie 4 4x\n- 25‑m Beine + 25‑m ganze Lage beliebig | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 25s intensity=rest\n\nSerie 5 2x\n- 15‑m Spurt + 35‑m locker Lage beliebig / HAUPTSERIE (Umfang: 1.000‑m) | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 25s intensity=rest\n\nSerie 6 4x\n- Hauptlage gleichmäßig im oberen | Intensität GA1-2 | RPE 5-7/10 50 meters\n- Serienpause 20s intensity=rest\n\nSerie 7 2x\n- GA1-Bereich oder alternativ | Intensität GA1-2 | RPE 5-7/10 100 meters\n- Serienpause 30s intensity=rest\n\n- jeweils die zweite Hälfte eines | Intensität GA1-2 | RPE 5-7/10 200 meters\n- Pause 60s intensity=rest\n\nSerie 9 2x\n- jeden Intervalls schneller als die | Intensität GA1-2 | RPE 5-7/10 100 meters\n- Serienpause 30s intensity=rest\n\nSerie 10 4x\n- erste Hälfte | Intensität GA1-2 | RPE 5-7/10 50 meters\n- Serienpause 20s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\n- Kraul mit Fingerpaddles, Atemrhythmus / 3/5/3/7er-Zug oder 2/4/2/6er-Zug | Intensität GA1 | RPE 3-4/10 400 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3200,
+  "duration_minutes": null,
+  "generated_distance_m": 3200,
+  "goals": [],
+  "id": "docswim-063-25m",
+  "name": "#63: Variable Intervall-Pyramide für intensive Ausdauer, Umfang: 3.200 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2018/10/15/trainingsplan-63-variable-intervall-pyramide-fuer-intensive-ausdauer-3-200-meter/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

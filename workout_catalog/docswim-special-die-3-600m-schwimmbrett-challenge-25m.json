@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 8x\n- Im Wechsel: 25‑m Beine + 25‑m Kraul-Arme / und 25‑m Brust-Arme + 25‑m Beine | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 25s intensity=rest\n\nSerie 3 4x\n- 15‑m Beine schnell + 85‑m Kraul-Arme GA1 | Intensität S/GA1 | RPE 3-4/10 100 meters\n- Serienpause 30s intensity=rest\n\nSerie 4 6x\n- 15‑m Beine-Spurt Brett senkrecht gestellt als / Widerstands-Erhöhung + 35‑m Kraul-Arme / locker | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Arm-/Beinarbeit locker als aktive Pause | Intensität ReKom | RPE 1-2/10 200 meters\n\nSerie 6 6x\n- 15‑m Brust-Arme-Spurt + 35‑m Beine locker | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 7 4x\n- Im Wechsel: 50‑m Beine- und 50‑m Arme- / Spurt auf Zeit + 50‑m locker | Intensität SA/ReKom | RPE 1-10/10 wechselnd 100 meters\n- Serienpause 60s intensity=rest\n\n- Kraul-Arme aktive Pause im 4er oder 5er-Zug | Intensität ReKom | RPE 1-2/10 200 meters\n\nSerie 9 4x\n- 50‑m Kraul Brett zwischen die Sprunggelenke / als Stabi-Übung der Wasserlage (dann / Brett rauslegen) + 100‑m alles außer Kraul | Intensität GA1 | RPE 3-4/10 150 meters\n- Serienpause 40s intensity=rest\n\n- locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\n- Jeweils: 25‑m Brett in der Luft halten (kein / Wasserkontakt!) + 25‑m Beine locker + / 25‑m Brett möglichst Unterwasser halten / (Kein Luftkontakt) + 25‑m Arme locker | Intensität GA1 | RPE 3-4/10 300 meters\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3600,
+  "duration_minutes": null,
+  "generated_distance_m": 3600,
+  "goals": [],
+  "id": "docswim-special-die-3-600m-schwimmbrett-challenge-25m",
+  "name": "Special: „Special“: Die 3.600m-Schwimmbrett-Challenge, Umfang: 3.600 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2017/06/30/trainingsplan-special-die-3-600m-schwimmbrett-challenge/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

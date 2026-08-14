@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 8x\n- VOLL | Intensität S/GA2 | RPE 9-10/10 25 meters\n- Serienpause 10s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 4 6x\n- VOLL | Intensität S/GA2 | RPE 9-10/10 25 meters\n- Serienpause 10s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 6 4x\n- VOLL | Intensität S/GA2 | RPE 9-10/10 25 meters\n- Serienpause 10s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 150 meters intensity=cooldown",
+  "distance_m": 1000,
+  "duration_minutes": null,
+  "generated_distance_m": 1000,
+  "goals": [],
+  "id": "docswim-081-25m",
+  "name": "#81: Der flexible MEGA-TAUSENDER, Umfang: 1.000 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2019/03/04/trainingsplan-81-der-mega-tausender-1-000-meter/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

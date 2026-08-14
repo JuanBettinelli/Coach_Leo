@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 4x\n- 1-armiges Schwimmen (25+25) mit / Kurzflossen | Intensität TÜ | RPE nach Vorgabe 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 3 4x\n- 35‑m Technik-Aufbau + 15‑m Beschleunigung / mit Kurzflossen | Intensität TÜ/S | RPE 2-3/10 50 meters drill\n- Serienpause 30s intensity=rest\n\nSerie 4 4x\n- 25‑m Beine-Sprint + 25‑m Arme locker | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 5 2x\n- 25‑m Spurt + 75‑m locker / KURZFLOSSEN-TRAINING | Intensität S | RPE 9-10/10 100 meters\n- Serienpause 50s intensity=rest\n\nSerie 6 2x\n- 15‑m Spurt + 85‑m locker | Intensität S | RPE 9-10/10 100 meters\n- Serienpause 30s intensity=rest\n\nSerie 7 2x\n- 25‑m Spurt + 75‑m locker | Intensität S | RPE 9-10/10 100 meters\n- Serienpause 40s intensity=rest\n\nSerie 8 2x\n- 35‑m Spurt + 65‑m locker | Intensität S | RPE 9-10/10 100 meters\n- Serienpause 50s intensity=rest\n\nSerie 9 4x\n- Kraul Paddles Kurzflossen „voll“ / Abgangszeit alle 2:00 Minuten | Intensität SA | RPE 9-10/10 50 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 2000,
+  "duration_minutes": null,
+  "generated_distance_m": 2000,
+  "goals": [],
+  "id": "docswim-154-25m",
+  "name": "#154: HYPER-SPEED-Training Grundschnelligkeit, Umfang: 2.000 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2024/01/15/trainingsplan-154-hyper-speed-training-grundschnelligkeit-2-000m/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

@@ -1,0 +1,21 @@
+{
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 6x\n- Im Wechsel: 50‑m Beine + 50‑m Armarbeit | RPE nach Vorgabe 50 meters\n- Serienpause 20s intensity=rest\n\nSerie 3 6x\n- Ein-armiges Schwimmen in verschiedenen / Lagen | RPE nach Vorgabe 50 meters\n- Serienpause 20s intensity=rest\n\nSerie 4 10x\n- 250‑m jeweils: / 4x50‑m Aufgabe + 50‑m locker schwimmen | RPE 1-2/10 | Pause à 250 meters\n\nSerie 5 4x\n- Kraul gesteigert | RPE nach Vorgabe 50 meters\n- Serienpause 20s intensity=rest\n\nSerie 6 4x\n- 200‑m Lagen in 50ern gebrochen | RPE nach Vorgabe 50 meters\n- Serienpause 20s intensity=rest\n\nSerie 7 4x\n- HSA gesteigert | RPE nach Vorgabe 50 meters\n- Serienpause 20s intensity=rest\n\nSerie 8 4x\n- Kraul-Arme mit Paddles/Pullbuoy GA2 | RPE nach Vorgabe 50 meters\n- Serienpause 20s intensity=rest\n\nSerie 9 4x\n- 25‑m Brust-Arme Spurt mit Brett zw. den / Beinen + 25‑m Beine locker | RPE 9-10/10 50 meters\n- Serienpause 20s intensity=rest\n\nSerie 10 4x\n- 25‑m Beine Spurt + 25‑m Arme locker | RPE 9-10/10 50 meters\n- Serienpause 20s intensity=rest\n\nSerie 11 4x\n- Kraul mit möglichst wenig Atemzügen | RPE nach Vorgabe 50 meters\n- Serienpause 20s intensity=rest\n\nSerie 12 4x\n- 25‑m Delfin + 25‑m locker beliebige Lage | RPE 1-2/10 50 meters\n- Serienpause 20s intensity=rest\n\nSerie 13 4x\n- 25‑m TÜ + 25‑m ganze Lage auf Technik | RPE 2-3/10 50 meters drill\n- Serienpause 20s intensity=rest\n\nSerie 14 4x\n- HSA GA2 / ACHTUNG: Jeweils 50‑m locker nach jedem 4x50‑m-Set | RPE 1-2/10 50 meters\n- Serienpause 20s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3500,
+  "duration_minutes": null,
+  "generated_distance_m": 5500,
+  "goals": [],
+  "id": "docswim-029-25m",
+  "name": "#29: 50er-RALLYE als FORMBRINGER, Umfang: 3.500 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 5500m, while the source declares 3500m; complex alternatives or implicit repeats may require manual normalization.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2018/01/22/trainingsplan-29-50er-rallye-als-formbringer/",
+  "tags": [
+    "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

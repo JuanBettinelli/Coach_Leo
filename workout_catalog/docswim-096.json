@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2019/06/24/trainingsplan-96-das-turbo-training-mit-3-000-meter-am-stueck-3-400m/",
-  "distance_m": 3000,
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\n- Jeweils: 100‑m TÜ + 100‑m alles außer Kr | Intensität GA1 | RPE 3-4/10 400 meters drill\n\n- Jeweils: 25‑m Beine + 25‑m TÜ + 25‑m / ganze Lage – (Lage: alles außer Kraul) | Intensität GA1 | RPE 3-4/10 300 meters drill\n\n- Alles außer Kraul negative Split | Intensität GA1-2 | RPE 5-7/10 200 meters\n\n- Alles außer Kraul – negative Split | Intensität GA1-2 | RPE 5-7/10 100 meters\n\n- Jeweils: 100‑m Lagen TÜ + 100‑m Lagen | Intensität GA1 | RPE 3-4/10 400 meters drill\n\n- Jeweils: 25‑m Beine + 25‑m TÜ + 25‑m / ganze Lage – (in jeder Lage 1x) | Intensität GA1 | RPE 3-4/10 300 meters drill\n\n- Lagen | Intensität GA1-2 | RPE 5-7/10 200 meters\n\n- Lagen | Intensität GA1-2 | RPE 5-7/10 100 meters\n\n- Jeweils: 100‑m Kraul TÜ + 100‑m Kraul | Intensität GA1 | RPE 3-4/10 400 meters drill\n\n- Jeweils: 25‑m Beine + 25‑m Kr-Abschlag / leicht progressiv + 25‑m Kraul | Intensität GA1 | RPE 3-4/10 300 meters\n\n- Kraul – negative Split | Intensität GA1-2 | RPE 5-7/10 200 meters\n\n- Kraul – negative Split | Intensität GA1-2 | RPE 5-7/10 100 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3400,
   "duration_minutes": null,
+  "generated_distance_m": 3400,
   "goals": [],
   "id": "docswim-096",
-  "name": "#96: Der 3.000er – 3 Kilometer am Stück oder in Intervallen, 3.000m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#96: Das TURBO-TRAINING mit 3.000 Meter am Stück, Umfang: 3.400 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2019/06/24/trainingsplan-96-das-turbo-training-mit-3-000-meter-am-stueck-3-400m/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

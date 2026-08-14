@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2022/05/16/trainingsplan-135-das-4x800-meter-potpurri-3-500-meter/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\nSerie 1 2x\n- 1. Arme/ganzeLage/Beine/ganze Lage / 2. 200‑m La + 100‑m La + 2×50 Mini-La | Intensität GA1 | RPE 3-4/10 400 meters\n\nSerie 2 4x\n- 100‑m GA1 + 25‑m GA2/S + 50‑m GA1 + / 25‑m GA2/S | Intensität GA1/GA2 | RPE 4-8/10 200 meters\n- Serienpause 50s intensity=rest\n\n- Locker schwimmen als aktve Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 4 8x\n- 75‑m Arme GA1 > GA1-2 + 25‑m Beine / progressiv bis GA2 | Intensität GA1/GA2 | RPE 4-8/10 100 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktve Pause | RPE 1-2/10 100 meters\n\nSerie 6 16x\n- 1.-4.: 25‑m Del + 25‑m locker / 5.-8.: 35‑m Kr + 15‑m Del / 9.-12.: Brust o. Rücken mit Anschlagspr. / 13.-16.: Tauchen / Atemübungen | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 38s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 100 meters intensity=cooldown",
   "distance_m": 3500,
   "duration_minutes": null,
+  "generated_distance_m": 3500,
   "goals": [],
   "id": "docswim-135",
-  "name": "#135: Abwechslungsreiches 4×800-Meter-Potpurri, 3.500m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#135: Das 4×800-Meter-POTPURRI, Umfang: 3.500 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2022/05/16/trainingsplan-135-das-4x800-meter-potpurri-3-500-meter/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

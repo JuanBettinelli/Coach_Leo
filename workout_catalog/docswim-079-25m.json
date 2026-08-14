@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\n- 100‑m Arme / 100‑m Beine / 100‑m Lage | Intensität GA1 | RPE 3-4/10 300 meters\n\nSerie 3 4x\n- 15‑m Spurt + 35‑m locker | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 52s intensity=rest\n\nSerie 4 2x\n- HAUPTSERIE / 200‑m / 2x100‑m / 4x50‑m / 200‑m – locker / aktive Pause / 100‑m – VOLL / 200‑m – locker / aktive Pause / 1. Durchgang: HSA / 2. Durchgang: NSA | RPE 9-10/10 1100 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3100,
+  "duration_minutes": null,
+  "generated_distance_m": 3100,
+  "goals": [],
+  "id": "docswim-079-25m",
+  "name": "#79: Mit SELBSTÜBERLISTUNG SCHNELLER SCHWIMMEN, Umfang: 3.100 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2019/02/18/trainingsplan-79-mit-selbstueberlistung-schneller-schwimmen-3-100-meter/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

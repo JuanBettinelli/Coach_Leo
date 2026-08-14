@@ -1,16 +1,20 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2018/11/26/trainingsplan-69-die-virtuelle-1-500-meter-bestzeit-3-000-meter/",
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 300 meters intensity=warmup\n\nSerie 2 4x\n- Im Wechsel je 50‑m: / 15‑m Beine-Spurt + locker / 15‑m Arme-Spurt + locker | Intensität S | RPE 9-10/10 50 meters\n\nSerie 3 4x\n- Mini-Lagen jede Lage 1x schnell | Intensität GA1 | RPE 3-4/10 50 meters\n\nSerie 4 4x\n- 25‑m Druckphase betonen + 25‑m Tempo- / aufbau bis Vmax letzte 5-7‑m | Intensität S | RPE 9-10/10 50 meters\n\nSerie 5 15x\n- Kraul – Virtuelle 1.500‑m-Bestzeit / mit fester Abgangszeit! | Intensität GA1 bis | RPE 3-4/10 100 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 200 meters\n\nSerie 7 8x\n- Hauptschwimmart (HSA) jeweils im / Wechsel: 50‑m GA1 auf Technik und / 50‑m 25‑m Schnell + 25‑m locker beliebig | RPE 2-3/10 50 meters drill\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3000,
   "duration_minutes": null,
+  "generated_distance_m": 3200,
   "goals": [],
   "id": "docswim-069",
-  "name": "#69: Deine virtuelle 1.500-Meter-Bestzeit, 3.000m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#69: Die virtuelle 1.500-Meter-Bestzeit, Umfang: 3.000 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 3200m, while the source declares 3000m; complex alternatives or implicit repeats may require manual normalization.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2018/11/26/trainingsplan-69-die-virtuelle-1-500-meter-bestzeit-3-000-meter/",
   "tags": [
     "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

@@ -1,0 +1,21 @@
+{
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 25m\n\n- Einschwimmen (vorher Warm-Up) | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 8x\n- 1.-4.: 15‑m Faust + 25‑m TÜ + 10‑m gL / 5.-8.: 35‑m Rhythmus + 15‑m gL / HAUPTSERIE | Intensität TÜ | RPE 2-3/10 50 meters drill\n- Serienpause 25s intensity=rest\n\nSerie 3 2x\n- 2 DURCHGÄNGE á 800‑m / pro 50‑m (5x): 15‑m Spurt + 35‑m locker / / 25‑m Sp + 25‑m lo / 35‑m Sp +15‑m lo / / 50‑m Spurt / 50‑m locker (alles am Stück!) | Intensität S bis WSA | RPE 9-10/10 250 meters drill\n- Serienpause 60s intensity=rest\n\n- 25‑m Spurt vom Startblock + 75‑m locker | Intensität S | RPE 9-10/10 100 meters\n- Pause 60s intensity=rest\n\n- 50‑m Spurt vom Startblock + 50‑m locker | Intensität GA2/SA | RPE 9-10/10 100 meters\n- Pause 60s intensity=rest\n\n- Locker schwimmen als aktive Pause / COOL DOWN: | RPE 1-2/10 100 meters\n\n- Eigene Einteilung und Aufteilung / Ganze Lage (gL) und Beinarbeit / mit Kurzflossen | Intensität ReKom/ | RPE 1-2/10 600 meters\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3000,
+  "duration_minutes": null,
+  "generated_distance_m": 2200,
+  "goals": [],
+  "id": "docswim-157-25m",
+  "name": "#157: Die Tempo-Pyramide, Umfang: 3.000 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 2200m, while the source declares 3000m; complex alternatives or implicit repeats may require manual normalization.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2024/04/22/trainingsplan-157-die-tempo-pyramide-3-000m/",
+  "tags": [
+    "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

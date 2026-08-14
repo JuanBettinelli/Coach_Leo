@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 4x\n- 50‑m Beine + 50‑m Mini-Lagen als TÜ + / 50 Distance-per-Stroke Supertechnik | Intensität TÜ | RPE 2-3/10 150 meters drill\n- Serienpause 30s intensity=rest\n\nSerie 3 2x\n- 25‑m Spurt + 25‑m locker (Aktivierung) | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 50s intensity=rest\n\nSerie 4 4x\n- 25‑m GA1/25‑m GA1-2 + 50‑m GA1/50‑m / GA1-2 + 75‑m GA!/75‑m GA 1-2 | Intensität GA1-2 | RPE 5-7/10 300 meters\n- Serienpause 52s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 6 4x\n- GA1 inkl. aus jeder 50‑m-Wende heraus / 6 Züge ohne Atmung Distance-per-Str. / + die letzten 10‑m ohne Atmung! | Intensität GA1 | RPE 3-4/10 300 meters\n- Serienpause 50s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3600,
+  "duration_minutes": null,
+  "generated_distance_m": 3600,
+  "goals": [],
+  "id": "docswim-134-25m",
+  "name": "#134: LONG & STRONG, Umfang: 3.600 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2022/04/28/trainingsplan-134-long-strong-3-600-meter/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

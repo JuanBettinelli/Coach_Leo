@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | Intensität GA1/ReKom | RPE 1-2/10 200 meters intensity=warmup\n\nSerie 2 2x\n- 50‑m Kraul-Abschlag mit Betonung der / Druckphase + 25‑m Kraul Faust + 25‑m / Kraul-Abschlag + 50‑m Mini-Lagen | Intensität GA1 | RPE 3-4/10 150 meters\n- Serienpause 30s intensity=rest\n\nSerie 3 6x\n- 35‑m locker anschwimmen + 15‑m Spurt / ggf. auch mit Abstoss vom Poolboden / Tempo aufnehmen + Anschlag! | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 38s intensity=rest\n\nSerie 4 2x\n- Hauptserie 1 und 2 jeweils / 4x50‑m – Pause: 20‑s. / 2x100‑m – Pause: 30‑s. / 60‑s. / 1x200‑m – Pause: 120‑s. / 2x100‑m – Pause: 60‑s. / 4x50‑m – Pause: 40‑s. / Serienpause : / 200‑m locker schwimmen als aktive Pause / Empfehlenswert: / Ein Durchgang in der Hauptlage, ein / Durchgang in der Nebenlage (oder auch / Kraul mit Pullbuoy oder Lagen) | RPE 1-2/10 1200 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3400,
+  "duration_minutes": null,
+  "generated_distance_m": 3400,
+  "goals": [],
+  "id": "docswim-107-25m",
+  "name": "#107: Progressives Intervall-Training, Umfang: 3.400 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2019/10/21/trainingsplan-107-progressives-intervall-training-3-400-meter/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

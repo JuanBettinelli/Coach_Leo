@@ -1,17 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2018/05/07/trainingsplan-44-tempo-diktat-mit-15x100-metern-3-300-meter/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 4x\n- 25‑m Kraul/HSA mit Faust + 25‑m locker | RPE 1-2/10 50 meters\n- Serienpause 20s intensity=rest\n\nSerie 3 2x\n- Lagen-Beine | RPE nach Vorgabe 100 meters\n- Serienpause 30s intensity=rest\n\nSerie 4 4x\n- 15‑m Spurt + 35‑m locker / HAUPTSERIE 15×100‑m | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 40s intensity=rest\n\nSerie 5 5x\n- Hauptschwimmart gleichmäßig GA1-2 / Pause: 2 Minuten | Intensität GA1-2 | RPE 5-7/10 100 meters\n- Serienpause 40s intensity=rest\n\nSerie 6 4x\n- Hauptschwimmart gleichmäßig GA1-2 / Pause: 2 Minuten | Intensität GA1-2 | RPE 5-7/10 100 meters\n- Serienpause 30s intensity=rest\n\nSerie 7 3x\n- Hauptschwimmart gleichmäßig GA1-2 / Pause: 2 Minuten | Intensität GA1-2 | RPE 5-7/10 100 meters\n- Serienpause 20s intensity=rest\n\nSerie 8 2x\n- Hauptschwimmart gleichmäßig GA1-2 / Pause: 2 Minuten | Intensität GA1-2 | RPE 5-7/10 100 meters\n- Serienpause 10s intensity=rest\n\n- Hauptschwimmart „Voll“ | Intensität WA | RPE 9-10/10 100 meters\n\n- Locker schwimmen | Intensität ReKom | RPE 1-2/10 200 meters\n\nSerie 11 2x\n- Kraul GA1 leicht progressiv, d.h. die / zweiten 150‑m etwas schneller | Intensität GA1 | RPE 3-4/10 300 meters\n- Serienpause 60s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3300,
   "duration_minutes": null,
+  "generated_distance_m": 3300,
   "goals": [],
   "id": "docswim-044",
-  "name": "#44: Tempo-Diktat mit 15×100 Metern, 3.300m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#44: TEMPO-DIKTAT mit 15×100 Metern, Umfang: 3.300 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2018/05/07/trainingsplan-44-tempo-diktat-mit-15x100-metern-3-300-meter/",
   "tags": [
     "docswim",
-    "speed",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

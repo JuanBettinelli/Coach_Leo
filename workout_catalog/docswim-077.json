@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2019/02/04/trainingsplan-77-parallel-training-fuer-kurz-und-langstrecke-3-300-meter/",
-  "distance_m": 3300,
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 6x\n- 1.>3. Kraul Druckphase beachten / 4.>6. HSA 15/25/35‑m Druck + locker / HAUPTSERIE | Intensität GA1 | RPE 3-4/10 50 meters\n\n- (1 x 50 + 50) + 60‑s. Pause | Intensität GA2+ReKom | RPE 1-2/10 100 meters\n\n- (2 x 50 + 100) + 60‑s. Pause | Intensität GA2+ReKom | RPE 1-2/10 200 meters\n\n- (3 x 50 + 150) + 60‑s. Pause | Intensität GA2+ReKom | RPE 1-2/10 300 meters\n\n- (4 x 50 + 200) + 60‑s. Pause | Intensität GA2+ReKom | RPE 1-2/10 400 meters\n\n- (5 x 50 + 250) + 60‑s. Pause | Intensität GA2+ReKom | RPE 1-2/10 500 meters\n\n- (6 x 50 + 300) / Kurzstreckenschwimmer-Programm / jeweils die 50er-Intervalle mit / Pause: 45-60‑s / schwimmen und die folgende Strecke / am Stück jeweils locker GA1 / ReKom | Intensität GA2+ReKom | RPE 1-2/10 600 meters drill\n\nSerie 9 6x\n- Atemübungen jeweils vom 1.>3. und 4.>6. / die Strecke ohne Atmung verlängern | Intensität GA1 | RPE 3-4/10 | Pause beliebig 50 meters\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3100,
   "duration_minutes": null,
+  "generated_distance_m": 3100,
   "goals": [],
   "id": "docswim-077",
-  "name": "#77: Das GENIALE Parallel-Programm Kurz-/Mittelstrecke, 3.300m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#77: Kurz- und Langstrecke auf einer Bahn? Unmöglich?, Umfang: 3.100 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2019/02/04/trainingsplan-77-parallel-training-fuer-kurz-und-langstrecke-3-300-meter/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

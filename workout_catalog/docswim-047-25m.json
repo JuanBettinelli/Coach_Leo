@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | Intensität GA1 | RPE 3-4/10 300 meters intensity=warmup\n\nSerie 2 8x\n- 25‑m Wassergefühl-Übungen (z.B. mit / Faust oder Kontrastübungen) + 25‑m / ganze Lage auf Technik | Intensität GA1 | RPE 3-4/10 50 meters drill\n\nSerie 3 5x\n- 100‑m Kraul GA1 – 10‑s Pause – / 50‑m mit möglichst wenig Atemzügen + / 25‑m locker beliebig + 25‑m mit möglichst / wenig Atemzügen | Intensität GA1 | RPE 3-4/10 200 meters\n- Serienpause 60s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 5 8x\n- 50‑m Kraul GA1 – 10‑s Pause – / 25‑m mit möglichst wenig Atemzügen + / 25‑m locker beliebig | Intensität GA1 | RPE 3-4/10 100 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 7 8x\n- 10‑s vor dem Wandabstoss / abtauchen. 15‑m Sprint mit möglichst / wenig Atenzügen + 35‑m locker schwimmen | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3300,
+  "duration_minutes": null,
+  "generated_distance_m": 3300,
+  "goals": [],
+  "id": "docswim-047-25m",
+  "name": "#47: HYPOXIE – mit Atemmangel zurechtkommen, Umfang: 3.300 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2018/05/28/trainingsplan-47-hypoxie-mit-atemmangel-zurechtkommen-3-300-meter/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

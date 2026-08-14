@@ -1,17 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2018/05/14/trainingsplan-45-speedwork-ueber-300-200-100-meter-3-600-meter/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 4x\n- Lagen mit Kraul statt Delphin | Intensität GA1 | RPE 3-4/10 100 meters\n- Serienpause 30s intensity=rest\n\nSerie 3 6x\n- 15‑m Beine + 35‑m ganze Lage in Hauptl. | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 4 3x\n- Kraul oder Hauptlage / 1. GA1 / 2. GA1-2 / 3. ReKom | RPE nach Vorgabe 300 meters\n- Serienpause 60s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 6 4x\n- Kraul oder Hauptlage / 1. GA1 / 2. GA1-2 / 3. ReKom / 4. GA2 | RPE nach Vorgabe 200 meters\n- Serienpause 45s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 8 5x\n- Kraul oder Hauptlage / 1. GA1 / 2. GA 1-2 / 3. ReKom / 4. GA1 / 5. GA2 | RPE nach Vorgabe 100 meters\n- Serienpause 30s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 300 meters intensity=cooldown",
   "distance_m": 3600,
   "duration_minutes": null,
+  "generated_distance_m": 3600,
   "goals": [],
   "id": "docswim-045",
-  "name": "#45: Speedwork mit 300ern, 200ern und 100ern, 3.600m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#45: SPEEDWORK über 300-200-100 Meter, Umfang: 3.600 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2018/05/14/trainingsplan-45-speedwork-ueber-300-200-100-meter-3-600-meter/",
   "tags": [
     "docswim",
-    "speed",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

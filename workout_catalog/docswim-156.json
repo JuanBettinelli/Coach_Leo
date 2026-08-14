@@ -1,17 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2024/03/25/trainingsplan-156-lets-talk-about-6x600m-3-600m/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | Intensität ReKom | RPE 1-2/10 300 meters intensity=warmup\n\n- 25‑m Faust + 25‑m TÜ + 50‑m Kraul / distance per stroke | Intensität TÜ/GA1 | RPE 3-4/10 600 meters drill\n- Pause 75s intensity=rest\n\n- 50‑m Beinarbeit + 100‑m Kraul-Atem-Training / 3/5/3/7er-Zug oder 2/4/2/6er-Zug | Intensität Atmung | RPE nach Vorgabe 600 meters\n- Pause 75s intensity=rest\n\n- Kraul Fingerpaddles „Negative Split“ / die zweiten 300‑m ca. 10‑s schneller | Intensität GA1 bis | RPE 3-4/10 600 meters\n- Pause 75s intensity=rest\n\n- Kraul Paddles + Pullbuoy + Fußschlaufe / „Negative Split“ wie oben | Intensität GA1 bis | RPE 3-4/10 600 meters\n- Pause 75s intensity=rest\n\n- Kraul GA1 zusätzlich aus jeder 50‑m- / Wende heraus 6 Züge schnell ohne / Atmung | Intensität GA1 | RPE 3-4/10 600 meters\n- Pause 75s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 300 meters intensity=cooldown",
   "distance_m": 3600,
   "duration_minutes": null,
+  "generated_distance_m": 3600,
   "goals": [],
   "id": "docswim-156",
-  "name": "#156: Das 5×600-Meter-Grundlagen-Programm GA1, 3.600m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#156: Das 5x600m-Grundlagen-Programm, Umfang: 3.600 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2024/03/25/trainingsplan-156-lets-talk-about-6x600m-3-600m/",
   "tags": [
     "docswim",
-    "ga1",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

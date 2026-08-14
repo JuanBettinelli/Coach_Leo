@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 8x\n- Möglichst wenig Züge (auf „Druck“ / schwimmen) bei gutem Tempo. Im Wechsel: / 50‑m Kraul „Mini-Max“ / 50‑m Brust oder Rücken „Mini-Max“ | RPE nach Vorgabe 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 3 4x\n- 25‑m HSA Spurt vom Startblock + / 75‑m locker schwimmen | RPE 9-10/10 100 meters\n- Serienpause 60s intensity=rest\n\nSerie 4 3x\n- Kraul | Intensität GA1 | RPE 3-4/10 400 meters\n- Serienpause 40s intensity=rest\n\nSerie 5 2x\n- Kraul GA1, Tempo leicht gesteigert / gegenüber 400‑m-Tempo | Intensität GA1 | RPE 3-4/10 200 meters\n- Serienpause 30s intensity=rest\n\nSerie 6 5x\n- Kraul Tempo leicht gesteigert / gegenüber 200‑m-Tempo | Intensität GA 1-2 | RPE 5-7/10 100 meters\n- Serienpause 20s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3300,
+  "duration_minutes": null,
+  "generated_distance_m": 3300,
+  "goals": [],
+  "id": "docswim-special-gold-set-von-jan-frodeno",
+  "name": "Special: „Special“: Gold-Set von Jan Frodeno, Umfang: 3.300 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2017/06/24/trainingsplan-special-gold-set-von-jan-frodeno/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-50m",
+    "swim"
+  ],
+  "type": "Swim"
+}

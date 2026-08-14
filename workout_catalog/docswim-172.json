@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2025/06/16/trainingsplan-172-kona-set-von-weltmeister-patrick-lange-3-400m/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 8x\n- 1.-4. TÜ beliebig / 5.-8. 15‑m HSA Tech-Sprint + 35‑m locker | Intensität T | RPE 9-10/10 50 meters drill\n- Serienpause 30s intensity=rest\n\nSerie 3 4x\n- 1.-4. gesteigert – GA1 bis „voll“ | Intensität GA1 bis SA | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen / HAUPTSERIE 1 | RPE 1-2/10 100 meters\n\nSerie 5 8x\n- „Distance per Stroke“, gleichmäßig | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 20s intensity=rest\n\n- Locker schwimmen / HAUPTSERIE 2 | RPE 1-2/10 100 meters\n\nSerie 7 8x\n- gleichmäßig GA1, kurze Pause! | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 10s intensity=rest\n\n- Locker schwimmen / HAUPTSERIE 3 | RPE 1-2/10 100 meters\n\nSerie 9 8x\n- Kraul Paddles + Pullbuoy, kurze Pause! | Intensität GA1/2 | RPE 3-4/10 50 meters\n- Serienpause 10s intensity=rest\n\n- Locker schwimmen | RPE 1-2/10 100 meters\n\nSerie 11 2x\n- 1. Kraul Pullbuoy / 2. Kraul Paddles + Pullbuoy | Intensität GA1 | RPE 3-4/10 400 meters\n- Serienpause 38s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3400,
   "duration_minutes": null,
+  "generated_distance_m": 3400,
   "goals": [],
   "id": "docswim-172",
-  "name": "#172: Kona-Set! Das Hawaii-IRONMAN-Champion-Training von Patrick Lange, 3.400m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#172: KONA-SET von Weltmeister Patrick Lange, Umfang: 3.400 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2025/06/16/trainingsplan-172-kona-set-von-weltmeister-patrick-lange-3-400m/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

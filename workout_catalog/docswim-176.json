@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2025/11/27/trainingsplan-176-8x200-meter-grundlage-hauptlage-kombi-3-000m/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 6x\n- Arm- und Beinarbeit im beliebigen / Wechsel mit kleinen Tempo-Wechseln | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 20s intensity=rest\n\nSerie 3 6x\n- Hauptlage Rhythmus- und Technikübungen | Intensität TÜ | RPE 2-3/10 50 meters drill\n- Serienpause 20s intensity=rest\n\nSerie 4 2x\n- 25‑m Spurt + 75‑m locker (Aktivierung) | Intensität S | RPE 9-10/10 100 meters\n- Serienpause 30s intensity=rest\n\nSerie 5 8x\n- HAUPTSERIE / je Kraul GA1 + Hauptlage GA1 / 1. 175‑m Kraul GA1 + 25‑m Hauptlage / 2. 150‑m Kraul GA1 + 50‑m Hauptlage / 3. 125‑m Kraul GA1 + 75‑m Hauptlage / 4. 100‑m Kraul GA1 + 100‑m Hauptlage / 5. 75‑m Kraul GA1 + 125‑m Hauptlage / 6. 50‑m Kraul GA1 + 150‑m Hauptlage / 7. 25‑m Kraul GA1 + 175‑m Hauptlage / 8. 200‑m Hauptlage | RPE nach Vorgabe 200 meters\n- Serienpause 60s intensity=rest\n\n- Ausschwimmen (auch Kurzflossen) | Intensität ReKom | RPE 1-2/10 400 meters intensity=cooldown",
   "distance_m": 3000,
   "duration_minutes": null,
+  "generated_distance_m": 3000,
   "goals": [],
   "id": "docswim-176",
-  "name": "#176: 8×200-Meter im spezifischen Grundlagenbereich in der Hauptlage, 3.000m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#176: 8×200-Meter-Grundlage & Hauptlagen-Kombi, Umfang: 3.000 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2025/11/27/trainingsplan-176-8x200-meter-grundlage-hauptlage-kombi-3-000m/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

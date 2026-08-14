@@ -1,0 +1,21 @@
+{
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 2x\n- Kraul-Beine m. Kurzflossen + Schnorchel / jeweils 50‑m Streamline + 50‑m Schultern / an der Wasseroberfläche halten | Intensität GA1 | RPE 3-4/10 100 meters\n- Serienpause 30s intensity=rest\n\nSerie 3 4x\n- Unterwasser-Sculling mit Schnorchel / Beinarbeit-Timing beachten | Intensität TÜ | RPE nach Vorgabe 50 meters\n- Serienpause 20s intensity=rest\n\nSerie 4 4x\n- Kraul Flossen, Paddles, Schnorchel / 3 Del-Kicks Unterwasser + Züge zählen / und „distance per stroke“ | Intensität TÜ | RPE nach Vorgabe 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 5 6x\n- 15‑m Kraul-WASSER-Start „Bursts“ + 15‑m lo. | Intensität S | RPE 9-10/10 30 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 7 3x\n- Jeweils: 4x100‑m + 400‑m locker | RPE 1-2/10 800 meters\n\n- 15‑m Spurt Breakout + 85‑m locker | Intensität S | RPE 9-10/10 100 meters\n- Pause 60s intensity=rest\n\n- 25‑m „easy-Speed-95%“ + 75‑m locker | Intensität S | RPE 9-10/10 100 meters\n- Pause 120s intensity=rest\n\n- 35‑m Spurt Tempoaufbau + 65‑m locker | Intensität S | RPE 9-10/10 100 meters\n- Pause 180s intensity=rest\n\n- 50‑m Spurt „alle Punkte umsetzen“ + 50‑m / locker schwimmen als aktive Pause | Intensität S/WA | RPE 9-10/10 100 meters\n\n- Locker beliebig mit Kurzflossen | Intensität ReKom | RPE 1-2/10 400 meters\n\nSerie 13 4x\n- Kraul/Rücken-Beine | Intensität ReKom/GA1 | RPE 1-2/10 100 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 4080,
+  "duration_minutes": null,
+  "generated_distance_m": 4880,
+  "goals": [],
+  "id": "docswim-130-25m",
+  "name": "#130: SUPER SPRINT SESSION, Umfang: 4.080 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 4880m, while the source declares 4080m; complex alternatives or implicit repeats may require manual normalization.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2021/09/13/trainingsplan-130-super-sprint-plan-4-000-meter/",
+  "tags": [
+    "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

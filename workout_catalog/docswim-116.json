@@ -1,17 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2020/02/24/trainingsplan-116-paddles-training-wie-noch-nie-3-200-meter/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 6x\n- 25‑m Kraul + 25‑m Rücken | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 3 6x\n- 25‑m TÜ + 25‑m HSA auf Technik | Intensität T | RPE 2-3/10 50 meters drill\n- Serienpause 30s intensity=rest\n\nSerie 4 3x\n- Kraul gleichmäßiges Tempo im GA1-Bereich | Intensität GA1 | RPE 3-4/10 100 meters\n- Serienpause 30s intensity=rest\n\nSerie 5 2x\n- Kraul Fingerpaddles | Intensität GA1-2 | RPE 5-7/10 100 meters\n- Serienpause 40s intensity=rest\n\nSerie 6 4x\n- Kraul Handpaddles | Intensität GA2 | RPE 7-8/10 50 meters\n- Serienpause 50s intensity=rest\n\nSerie 7 2x\n- Kraul Fingerpaddles | Intensität GA1-2 | RPE 5-7/10 100 meters\n- Serienpause 40s intensity=rest\n\nSerie 8 3x\n- Kraul gleichmäßiges Tempo im GA1-Bereich | Intensität GA1 | RPE 3-4/10 100 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 200 meters\n\nSerie 10 6x\n- HSA gleichmäßiges Tempo im GA1-Bereich | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 11 4x\n- HSA Fingerpaddles | Intensität GA2 | RPE 7-8/10 50 meters\n- Serienpause 40s intensity=rest\n\nSerie 12 4x\n- HSA gleichmäßiges Tempo im GA1-Bereich | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 13 2x\n- HSA Fingerpaddles | Intensität GA2 | RPE 7-8/10 50 meters\n- Serienpause 40s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3200,
   "duration_minutes": null,
+  "generated_distance_m": 3200,
   "goals": [],
   "id": "docswim-116",
-  "name": "#116: PADDLES-Training wie noch nie, 3.200m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#116: PADDLES-Training wie noch nie, Umfang: 3.200 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2020/02/24/trainingsplan-116-paddles-training-wie-noch-nie-3-200-meter/",
   "tags": [
     "docswim",
-    "equipment",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

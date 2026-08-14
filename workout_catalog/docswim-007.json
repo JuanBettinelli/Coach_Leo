@@ -1,19 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2017/08/21/trainingsplan-07-lagen-training-3-500m/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 300 meters intensity=warmup\n\nSerie 2 3x\n- 25‑m Beine + 50‑m TÜ + 25‑m ganze Lage / (in drei verschiedenen Lagen) | Intensität GA1 | RPE 3-4/10 100 meters drill\n- Serienpause 30s intensity=rest\n\nSerie 3 8x\n- Lagen-Wechsel, immer mit der letzten Lage / wieder starten. Beispiel: 25‑m Del + 25‑m / Rü / 25‑m Rü + 25‑m Br / 25‑m Br + 25‑m | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 25s intensity=rest\n\nSerie 4 6x\n- Kr / 25‑m Kr + 25‑m Del = 2 Durchgänge / 100‑m Lagen GA1 + 50‑m Mini-Lagen GA2 / (d.h. alle 12.5‑m die Lage wechseln) | Intensität GA1/GA2 | RPE 4-8/10 150 meters\n- Serienpause 40s intensity=rest\n\n- Lockeres Schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 6 4x\n- 100‑m Kraul und 100‑m Lagen ineinander / geschoben, d.h.: 25‑m Kraul + 25‑m Delph. / + 25‑m Kraul + 25‑m Rücken usw. | Intensität GA1-2 | RPE 5-7/10 200 meters\n- Serienpause 40s intensity=rest\n\n- Lockeres Schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 8 8x\n- 400‑m Lagen gebrochen, gleichmäßig / Optional: Delphin als TÜ schwimmen | Intensität GA1 | RPE 3-4/10 50 meters drill\n- Serienpause 30s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3500,
   "duration_minutes": null,
+  "generated_distance_m": 3500,
   "goals": [],
   "id": "docswim-007",
-  "name": "#07: Lagen-Training (GA1/GA2), Umfang: 3.500 Meter",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#07: Lagen-Training, Umfang: 3.500 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2017/08/21/trainingsplan-07-lagen-training-3-500m/",
   "tags": [
     "docswim",
-    "ga1",
-    "ga2",
-    "individual-medley",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

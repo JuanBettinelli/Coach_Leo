@@ -1,0 +1,21 @@
+{
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\n- 2 Durchgänge à: / Lagen jeweils 25‑m Tü + 25‑m ganze Lage | Intensität GA1 | RPE 3-4/10 200 meters drill\n- Pause 30s intensity=rest\n\n- 25‑m mit schneller Überwasserphase / und 75‑m locker jedoch technisch gut | Intensität S | RPE 9-10/10 100 meters drill\n- Pause 30s intensity=rest\n\nSerie 4 2x\n- 15‑m Spurt ohne Wandabstoss mit schneller / Überwasserphase + 35‑m locker | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 45s intensity=rest\n\nSerie 5 8x\n- Gesamt 2 Durchgänge / Gleichmäßiges Tempo GA1 / 50‑m langer Zug + 50‑m hohe Frequenz / durch schnelle Überwasserphase | Intensität GA1 | RPE 3-4/10 100 meters\n- Serienpause 38s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 7 8x\n- Im Wechsel bei gleichmäßiger Intensität: / 50‑m schnelle Überwasserphase | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 9 8x\n- Progressive Überwasserphase / mit langem Zug beginnen und ab 25‑m / sukzessive Überwassphase beschleunig. | Intensität GA1>GA2 | RPE 4-8/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3000,
+  "duration_minutes": null,
+  "generated_distance_m": 2600,
+  "goals": [],
+  "id": "docswim-054-25m",
+  "name": "#54: Besserer Vortrieb durch Frequenz-Optimierung, Umfang: 3.000 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 2600m, while the source declares 3000m; complex alternatives or implicit repeats may require manual normalization.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2018/07/16/trainingsplan-54-frequenz-tuning-schneller-schwimmen-3-000-meter/",
+  "tags": [
+    "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

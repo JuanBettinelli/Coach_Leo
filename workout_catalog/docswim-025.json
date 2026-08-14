@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2017/12/25/trainingsplan-25-60-minuten-powereinheit-2-600m/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 6x\n- Im Wechsel: / 50‑m: 15‑m Beine-Spurt + 35‑m Arme locker / 50‑m: 15‑m Arme-Spurt + 35‑m Beine locker | RPE 9-10/10 50 meters\n\nSerie 3 4x\n- Beliebige Lage jeweils pro 50‑m: / 40‑m GA1 auf Technik + 10‑m Anschlag-Sprint / 16×50‑m-Set, dabei jeweils | RPE 9-10/10 50 meters drill\n\nSerie 4 4x\n- 15‑m GA2 HSA + 35‑m GA1 | RPE nach Vorgabe 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 5 4x\n- 25‑m GA2 HSA + 25‑m GA1 | RPE nach Vorgabe 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 6 4x\n- von 1.-4. gesteigert um ca. 6‑s | RPE nach Vorgabe 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 7 4x\n- Im Wechsel:50‑m locker und 50‑m GA2 HSA | RPE 1-2/10 50 meters\n- Serienpause 30s intensity=rest\n\n- locker schwimmen als aktive Pause / 8×100‑m-Set, dabei jeweils | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 9 2x\n- Kraul oder HSA: 85‑m GA1 + 15‑m GA2 | RPE nach Vorgabe 100 meters\n- Serienpause 30s intensity=rest\n\nSerie 10 2x\n- Kraul oder HSA: 75‑m GA1 + 25‑m GA2 | RPE nach Vorgabe 100 meters\n- Serienpause 30s intensity=rest\n\nSerie 11 2x\n- Kraul oder HSA: GA1 | RPE nach Vorgabe 100 meters\n- Serienpause 30s intensity=rest\n\nSerie 12 2x\n- Kraul oder HSA: bestmöglich | RPE nach Vorgabe 100 meters\n- Serienpause 30s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 2600,
   "duration_minutes": null,
+  "generated_distance_m": 2600,
   "goals": [],
   "id": "docswim-025",
-  "name": "#25: 60-Minuten-Powerprogramm, 2.600m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#25: 60-MINUTEN-Powereinheit, Umfang: 2.600 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2017/12/25/trainingsplan-25-60-minuten-powereinheit-2-600m/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

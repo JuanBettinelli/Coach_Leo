@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2017/10/30/trainingsplan-17-hiit-high-intensity-3-100m/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 4x\n- jeweils 100‑m Lagen: 1. Beine, 2. TÜ, 3. / Jeweils falsche Beinarbeit, 4. Ganze / Lage | RPE 2-3/10 100 meters drill\n- Serienpause 20s intensity=rest\n\nSerie 3 6x\n- TÜ – je 2x50‑m pro Übung, d.h. 3 Übungen | RPE 2-3/10 50 meters drill\n- Serienpause 30s intensity=rest\n\nSerie 4 4x\n- 50‑m Kraul GA1 + 15‑m HSA Spurt + / 35‑m locker beliebige Lage | RPE 9-10/10 100 meters\n- Serienpause 30s intensity=rest\n\nSerie 5 8x\n- Maximale Intensität, Höchstgeschwindigk. | RPE nach Vorgabe 25 meters\n- Serienpause 10s intensity=rest\n\n- Kraul oder beliebig | Intensität ReKom | RPE 1-2/10 200 meters\n\nSerie 7 6x\n- Maximale Intensität, Höchstgeschwindigk. | Intensität S | RPE 9-10/10 25 meters\n- Serienpause 10s intensity=rest\n\n- Kraul oder beliebig | Intensität ReKom | RPE 1-2/10 150 meters\n\nSerie 9 4x\n- Maximale Intensität, Höchstgeschwindigk. | Intensität S | RPE 9-10/10 25 meters\n- Serienpause 10s intensity=rest\n\n- Kraul oder beliebig | Intensität ReKom | RPE 1-2/10 200 meters\n\nSerie 11 6x\n- Maximale Intensität, Höchstgeschwindigk. | Intensität S | RPE 9-10/10 25 meters\n- Serienpause 10s intensity=rest\n\n- Kraul oder beliebig | Intensität ReKom | RPE 1-2/10 150 meters\n\nSerie 13 8x\n- Maximale Intensität, Höchstgeschwindigk. | Intensität S | RPE 9-10/10 25 meters\n- Serienpause 10s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3000,
   "duration_minutes": null,
+  "generated_distance_m": 3000,
   "goals": [],
   "id": "docswim-017",
-  "name": "#17: Hoch-Intensives-Intervall-Training (HIIT) im Wasser, 3.000 Meter",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#17: HIIT High-Intensity, Umfang: 3.000 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2017/10/30/trainingsplan-17-hiit-high-intensity-3-100m/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

@@ -1,0 +1,21 @@
+{
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 6x\n- 15‑m Kr-Abschlag+35‑m Kr „lang+strecken“ | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 25s intensity=rest\n\nSerie 3 6x\n- 15‑m Beine-20‑m ganze Lage-15‑m lang | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 25s intensity=rest\n\nSerie 4 4x\n- Dead-Man + 10‑m Beine + 15‑m ganze Lage / lang auf Druck – 25‑m locker – Abstoss + / gleiten bis Stillstand dann ganze Lage / beschleunigen bis 75‑m – 25‑m locker | Intensität TÜ/S | RPE 1-2/10 100 meters\n- Serienpause 25s intensity=rest\n\nSerie 5 3x\n- HAUPTSERIE à 2 DURCHGÄNGE / 50‑m 1-armig 25/25 mit Faust + / 15‑m Spurt + 35‑m locker | Intensität S | RPE 9-10/10 100 meters\n- Serienpause 25s intensity=rest\n\nSerie 6 2x\n- Tempovariationen im Wechsel je 50‑m / 1.) 15‑m Spurt + 35‑m locker / 2.) 25‑m Tempoaufbau + 15‑m Vmax + 10‑m lo + 35‑m Tempoaufbau + 15‑m / Anschlagsprint | RPE 9-10/10 150 meters\n- Serienpause 30s intensity=rest\n\nSerie 7 6x\n- 3.) 25‑m Badewanne + 25‑m Tempoaufbau mit / sehr guter Technik und WK-Anschlag | Intensität TÜ/S | RPE 2-3/10 50 meters drill\n- Serienpause 30s intensity=rest\n\n- Ausschwimmen davon 2-3x15‑m mit / SUPERTECHNIK | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3200,
+  "duration_minutes": null,
+  "generated_distance_m": 2300,
+  "goals": [],
+  "id": "docswim-124-25m",
+  "name": "#124: WASSERGEFÜHL der Trainingsplan, Umfang: 3.200 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 2300m, while the source declares 3200m; complex alternatives or implicit repeats may require manual normalization.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2020/09/14/trainingsplan-124-wassergefuehl-der-trainingsplan-3-200-meter/",
+  "tags": [
+    "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

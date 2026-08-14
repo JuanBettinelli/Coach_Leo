@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen: Kraul/Rücken | Intensität Warm-Up | RPE nach Vorgabe 300 meters intensity=warmup\n\n- Arme/Beine im Wechsel | Intensität Warm-Up | RPE nach Vorgabe 300 meters\n\nSerie 3 8x\n- 25‑m Delfin-Beine auf dem Rücken + / 25‑m 2 Links/ 2 Rechts/ Rest Delfin | Intensität T | RPE 2-3/10 50 meters\n\nSerie 4 8x\n- Kurzflossen: 10 Delfin-Kicks Unterwasser / „Voll“ + 10‑m locker + 25‑m Delfin mit / Progression | Intensität S bis SA | RPE 9-10/10 50 meters\n\n- Kurzflossen: 50‑m Delfin „Voll“ + 50‑m / locker | Intensität SA | RPE 9-10/10 100 meters\n\nSerie 6 10x\n- 2 DURCHGÄNGE à 5×50‑m / 1. 15‑m Del + 35‑m lo / 2. 25‑m Del + 25‑m / lo / 3. 35‑m Del + 15‑m lo / 4. 50‑m Del / / 5. 50‑m locker | RPE 1-2/10 50 meters\n\n- 50‑m Delfin „Voll“ + 50‑m locker | Intensität SA | RPE 9-10/10 100 meters\n\nSerie 8 4x\n- Kraul-Arme Paddles/Pullbuoy | Intensität GA1-2 | RPE 5-7/10 100 meters\n- Serienpause 15s intensity=rest\n\nSerie 9 4x\n- Kraul-Arme Paddles/Pullbuoy | Intensität GA2 | RPE 7-8/10 100 meters\n- Serienpause 30s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3100,
+  "duration_minutes": null,
+  "generated_distance_m": 3100,
+  "goals": [],
+  "id": "docswim-177-25m",
+  "name": "#177: Meine Universal-Einheit zur Formüberprüfung, Umfang: 3.100 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2026/01/05/trainingsplan-177-meine-universal-einheit-3-100m/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

@@ -1,19 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2025/04/17/trainingsplan-170-tempo-abschnitts-training-3-000m/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 8x\n- 1.-4. Rhythmus-Übungen / 5.-8. 35‑m TÜ + 15‑m ganze Lage progr. | Intensität TÜ | RPE 2-3/10 50 meters drill\n- Serienpause 25s intensity=rest\n\nSerie 3 8x\n- 15-Meter-Tempo-Abschnitte im Wechsel / 50‑m: 15‑m Spurt + 35‑m GA1 / 50‑m: 35‑m GA1 + 15‑m Spurt | RPE 9-10/10 50 meters\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 200 meters\n\nSerie 5 6x\n- 25-Meter-Tempo-Abschnitte im Wechsel (2 Durchgänge) / 100‑m: 25‑m Spurt + 75‑m GA1 / 100‑m: 35‑m GA1 + 30‑m Spurt + 35‑m lo. / 100‑m: 75‑m GA1 + 25‑m Spurt | RPE 9-10/10 100 meters\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 200 meters\n\nSerie 7 4x\n- 50‑m-Tempo-Abschnitte im Wechsel / 50‑m GA2 + 150‑m GA1 / 50‑m GA1 + 50‑m GA2 + 100‑m GA1/ReKom / 100‑m GA1 + 50‑m GA2 / + 50‑m ReKom / 150‑m GA1 + 50‑m GA2 / Methodik: 50‑m-GA2-Abschnitt jeweils um eine 50‑m-Position nach hinten schieben | Intensität GA2/GA1 | RPE 4-8/10 200 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3000,
   "duration_minutes": null,
+  "generated_distance_m": 3000,
   "goals": [],
   "id": "docswim-170",
-  "name": "#170: Grundlagenausdauer GA1 mit punktuellen Tempospitzen, 3.000 m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#170: GA1 + Tempo-Abschnitts-Training, Umfang: 3.000 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2025/04/17/trainingsplan-170-tempo-abschnitts-training-3-000m/",
   "tags": [
     "docswim",
-    "endurance",
-    "ga1",
-    "speed",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

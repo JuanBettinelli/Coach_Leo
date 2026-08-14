@@ -1,17 +1,20 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2019/08/19/trainingsplan-98-kraulschwimmen-lernen-der-kraul-kurs-teil-1-2-2-500m/",
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 50m\n\n- Einschwimmen in beliebiger Lage / Übung 1 | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 4x\n- Kraul-Beinarbeit mit Kurzflossen | RPE nach Vorgabe | Pause Beliebig 50 meters\n\nSerie 3 8x\n- und Schwimmbrett / Übung 2 | RPE nach Vorgabe | Pause Alternativ 25 meters\n\nSerie 4 4x\n- Kraul-Beinarbeit mit Kurzflossen | RPE nach Vorgabe | Pause Beliebig 50 meters\n\nSerie 5 8x\n- mit Brust-Armzug statt Schwimmbrett / Übung 3 | RPE nach Vorgabe | Pause Alternativ 25 meters\n\nSerie 6 4x\n- 1-armiges Schwimmen mit Kurzflossen / Übung 4 | RPE nach Vorgabe | Pause Beliebig 50 meters\n\nSerie 7 4x\n- 1-armiges Schwimmen mit Kurzflossen, Hand | RPE nach Vorgabe | Pause Beliebig 50 meters\n\nSerie 8 8x\n- am Pullbuoy mit Schnorchel | RPE nach Vorgabe | Pause Alternativ 25 meters\n\nSerie 9 4x\n- Übung 5 | RPE nach Vorgabe | Pause Beliebig 50 meters\n\nSerie 10 8x\n- 1-armiges Schwimmen mit Kurzflossen / Übung 6 | RPE nach Vorgabe | Pause Alternativ 25 meters\n\nSerie 11 4x\n- Kraul-Abschlagschwimmen mit | RPE nach Vorgabe | Pause Beliebig 50 meters\n\nSerie 12 8x\n- Kurzflossen und Schnorchel | RPE nach Vorgabe | Pause Alternativ 25 meters\n\n- Ausschwimmen | RPE 1-2/10 100 meters intensity=cooldown",
   "distance_m": 1500,
   "duration_minutes": null,
+  "generated_distance_m": 2500,
   "goals": [],
   "id": "docswim-098",
-  "name": "#98: KRAUL-KURS für EINSTEIGER Teil 1/3, 1.500m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#98: KRAULSCHWIMMEN lernen – der KRAUL-KURS Teil 1/3, Umfang: 1.500 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 2500m, while the source declares 1500m; complex alternatives or implicit repeats may require manual normalization.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2019/08/19/trainingsplan-98-kraulschwimmen-lernen-der-kraul-kurs-teil-1-2-2-500m/",
   "tags": [
     "docswim",
-    "freestyle",
+    "needs-review",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

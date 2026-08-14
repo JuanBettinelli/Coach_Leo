@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2022/10/13/trainingsplan-140-meine-top-3-intervall-serien-formbooster/",
-  "distance_m": null,
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\nSerie 1 4x\n- INTERVALL-SERIE 1 / 2 DURCHGÄNGE à 700‑m / Race-Pace | Intensität S | RPE 9-10/10 25 meters\n- Serienpause 15s intensity=rest\n\nSerie 2 2x\n- Bestes Tempo | Intensität SA | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Bestes Tempo | Intensität WA | RPE nach Vorgabe 100 meters\n- Pause 40s intensity=rest\n\nSerie 4 2x\n- Bestes Tempo | Intensität SA | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 5 4x\n- Race-Pace | Intensität S | RPE 9-10/10 25 meters\n- Serienpause 15s intensity=rest\n\n- Locker schwimmen als aktive Pause / INTERVALL-SERIE 2 | Intensität ReKom | RPE 1-2/10 200 meters\n\nSerie 7 4x\n- 2 DURCHGÄNGE à 600‑m / Bester Schnitt (Addition mind. 200‑m-Bestzeit) / —- 60‑s Extrapause —- | Intensität SA | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Kraul ggf. mit Paddles | Intensität GA1-2 | RPE 5-7/10 300 meters\n\n- Locker schwimmen als aktive Pause / INTERVALL-SERIE 3 | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 10 16x\n- Race-Pace | Intensität S | RPE 9-10/10 25 meters\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 200 meters\n\nSerie 12 12x\n- Race-Pace | Intensität S | RPE 9-10/10 25 meters\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 200 meters\n\nSerie 14 8x\n- Race-Pace | Intensität S | RPE 9-10/10 25 meters\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 200 meters",
+  "distance_m": 2800,
   "duration_minutes": null,
+  "generated_distance_m": 2800,
   "goals": [],
   "id": "docswim-140",
-  "name": "#140: FORM-BOOSTER – 3 TOP-Intervall-Serien",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#140: Meine Top-3-Intervall-Serien Formbooster, Umfang: 2.800 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2022/10/13/trainingsplan-140-meine-top-3-intervall-serien-formbooster/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

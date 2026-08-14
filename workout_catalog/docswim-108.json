@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2019/10/28/trainingsplan-108-doppel-intervallblock-fuer-mehr-rennhaerte-3-300-meter/",
-  "distance_m": 3300,
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 2x\n- Alle 25‑m die Lage wechseln (ohne Delfin) | Intensität GA1 | RPE 3-4/10 100 meters\n- Serienpause 30s intensity=rest\n\nSerie 3 2x\n- 15‑m Beine-Spurt + 35‑m ganze Lage / locker + 15‑m ganze Lage Spurt + 70‑m / ganze Lage locker + 15‑m Anschlagspurt | RPE 9-10/10 150 meters\n- Serienpause 50s intensity=rest\n\nSerie 4 2x\n- Hauptserie 1 mit 2 Blöcken à / 4×50 Pause: 40‑s / 300‑m Kraul gleichmäßig | RPE nach Vorgabe 500 meters\n\n- Locker schwimmen | RPE 1-2/10 200 meters\n\nSerie 6 2x\n- Hauptserie 2 mit 2 Blöcken à / 3x50‑m Pause: 30‑s / 100‑m locker schwimmen als aktive Pause / 100‑m „Voll“ / 150‑m locker schwimmen als aktive Pause | RPE 9-10/10 500 meters\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3100,
   "duration_minutes": null,
+  "generated_distance_m": 3100,
   "goals": [],
   "id": "docswim-108",
-  "name": "#108: DOPPELBLOCK für mehr RENNHÄRTE, 3.300m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#108: Doppel-INTERVALL-BLOCK für mehr Rennhärte, Umfang: 3.100 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2019/10/28/trainingsplan-108-doppel-intervallblock-fuer-mehr-rennhaerte-3-300-meter/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2017/11/06/trainingsplan-18-grundlagen-dauerprogramm-3-000m/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 100 meters intensity=warmup\n\n- Lagen 1-armig als TÜ | RPE 2-3/10 200 meters drill\n\n- 100‑m Arme + 100‑m Beine + 100‑m ganze Lage | RPE nach Vorgabe 300 meters\n\n- Lagen, ggf. andere Lage statt Delfin | RPE nach Vorgabe 400 meters\n\n- Kraul, zweite Hälfte etwas schneller | RPE nach Vorgabe 400 meters\n\n- 25‑m Brust-Arme mit Delfin-Beine + 50‑m / Delfin-TÜ + 25‑m Delfin | RPE 2-3/10 300 meters drill\n\n- Bein-/Armarbeit im beliebigen Wechsel | RPE nach Vorgabe 200 meters\n\n- locker schwimmen, beliebig | RPE 1-2/10 100 meters\n\n- 25‑m Kraul-Abschlag + 75‑m Kraul 5er od. / 6er-Atmung | RPE nach Vorgabe 400 meters\n\n- Brust oder Rücken im beliebigen Wechsel | RPE nach Vorgabe 300 meters\n\n- Bein-/Armarbeit im beliebigen Wechsel | RPE nach Vorgabe 200 meters\n\n- Ausschwimmen | RPE 1-2/10 100 meters intensity=cooldown",
   "distance_m": 3000,
   "duration_minutes": null,
+  "generated_distance_m": 3000,
   "goals": [],
   "id": "docswim-018",
-  "name": "#18: 4-3-2-1 Grundlagen-Training leicht gemacht, 3.000 Meter",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#18: Grundlagen-Dauerprogramm, Umfang: 3.000 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2017/11/06/trainingsplan-18-grundlagen-dauerprogramm-3-000m/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

@@ -1,0 +1,21 @@
+{
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 4x\n- 50‑m Technik mit Schnorchel + 10‑s. / Pause + 100‑m 25‑m Beine + 75‑m ganze / Lage Technik | RPE 2-3/10 150 meters drill\n\nSerie 3 2x\n- Tempospiele à 3x 5-10‑m pro 100‑m | RPE nach Vorgabe 100 meters\n\nSerie 4 3x\n- 3x HAUPTSERIE 1 à 400‑m: | RPE nach Vorgabe 400 meters\n\nSerie 5 3x\n- 1. Durchgang: 85‑m Tempoaufbau + / 15‑m Endspurt / 2. Durchgang: 75‑m Tempoaufbau + / 25‑m Endspurt / 3. Durchgang: 65‑m Tempoaufbau + / 35‑m Endspurt | Intensität WA/S | RPE nach Vorgabe 100 meters\n- Serienpause 60s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 7 3x\n- 3x HAUPTSERIE 2 à 300‑m: | RPE nach Vorgabe 300 meters\n\nSerie 8 4x\n- 1. Durchgang: 35‑m Tempoaufbau + 15‑m Sprint / 2. Durchgang: 25‑m Tempoaufbau + 25‑m Sprint / 3. Durchgang: 15‑m Tempoaufbau + 35‑m Sprint | Intensität WA/S | RPE 9-10/10 50 meters\n- Serienpause 40s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3300,
+  "duration_minutes": null,
+  "generated_distance_m": 4000,
+  "goals": [],
+  "id": "docswim-142-25m",
+  "name": "#142: Back End und Tempo-Härte mit Chad Le Clos, Umfang: 3.300 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 4000m, while the source declares 3300m; complex alternatives or implicit repeats may require manual normalization.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2022/11/21/trainingsplan-142-tempo-haerte-mit-chad-le-clos/",
+  "tags": [
+    "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

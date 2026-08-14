@@ -1,0 +1,21 @@
+{
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\n- Kraul, Brust, Rücken beliebiger Wechsel | RPE nach Vorgabe 200 meters\n\nSerie 3 4x\n- TÜ in der HSA | RPE 2-3/10 50 meters drill\n- Serienpause 20s intensity=rest\n\nSerie 4 4x\n- 25‑m Kraul möglichst wenig atmen + / 25‑m locker beliebig | RPE 1-2/10 50 meters\n- Serienpause 20s intensity=rest\n\nSerie 5 6x\n- Kraul 1-3 Tempo leicht gesteigert + / Lagen 4-6 Tempo leicht gesteigert | Intensität GA1 | RPE 3-4/10 100 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 7 4x\n- HSA Beinschlag | Intensität SA | RPE 9-10/10 50 meters\n- Serienpause 60s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 9 4x\n- HSA Armarbeit GA2 | Intensität SA | RPE 9-10/10 50 meters\n- Serienpause 60s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 11 4x\n- HSA „Voll“ (Start vom Startblock möglich) | Intensität SA | RPE 9-10/10 50 meters\n- Serienpause 60s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 13 4x\n- 25‑m HSA Sprint (vom Startblock) + 25‑m lock. | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 60s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 300 meters intensity=cooldown",
+  "distance_m": 2800,
+  "duration_minutes": null,
+  "generated_distance_m": 2900,
+  "goals": [],
+  "id": "docswim-002-25m",
+  "name": "#02: Schnelligkeitsausdauer, Umfang: 2.800 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 2900m, while the source declares 2800m; complex alternatives or implicit repeats may require manual normalization.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2017/07/17/trainingsplan-02-schnelligkeitsausdauer-3-000m/",
+  "tags": [
+    "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2018/03/26/trainingsplan-38-training-nach-dem-kiss-prinzip-3-700-meter/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 6x\n- Im Wechsel: / 25‑m Kraul mit Faust + 25‑m Kraul / 25‑m Kraul Windmühle + 25‑m Kraul | Intensität TÜ | RPE nach Vorgabe 50 meters\n- Serienpause 25s intensity=rest\n\n- 400‑m Kraul GA1 + 100‑m Beinarbeit / Optional: 100‑m HSA + 300‑m Kr + 100‑m B | Intensität GA1 | RPE 3-4/10 1500 meters\n- Pause 75s intensity=rest\n\n- 300‑m Kraul GA1 + 100‑m Beinarbeit / Optional: 100‑m HSA + 200‑m Kr + 100‑m B | Intensität GA1 | RPE 3-4/10 800 meters\n- Pause 75s intensity=rest\n\n- 200‑m Kraul GA1 + 200‑m Kraul GA1-2 / Optional: 50‑m HSA + 150‑m Kraul | Intensität GA1 | RPE 3-4/10 400 meters\n- Pause 75s intensity=rest\n\n- 200‑m Kraul 3-/5er-Zug oder 2er-/4er-Zug / Optional: je 25‑m HSA + 75‑m Kraul | Intensität GA1 | RPE 3-4/10 200 meters\n- Pause 60s intensity=rest\n\n- Kraul GA1-2 | Intensität GA1-2 | RPE 5-7/10 100 meters\n- Pause 120s intensity=rest\n\n- Kraul oder HSA Spurt | Intensität SA | RPE 9-10/10 50 meters\n\n- Ausschwimmen | RPE 1-2/10 150 meters intensity=cooldown",
   "distance_m": 3700,
   "duration_minutes": null,
+  "generated_distance_m": 3700,
   "goals": [],
   "id": "docswim-038",
-  "name": "#38: K-I-S-S mit 1500-800-400-200-100+50, 3.700m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#38: Training nach dem KISS-Prinzip, Umfang: 3.700 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2018/03/26/trainingsplan-38-training-nach-dem-kiss-prinzip-3-700-meter/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

@@ -1,17 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2025/02/17/trainingsplan-167-krafttraining-im-wasser-mit-overload/",
-  "distance_m": null,
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\nSerie 1 16x\n- Achtung: pro Trainingseinheit nur 1 Hauptserie auswählen! / HAUPTSERIE 1 / USRPT – hohes Tempo von Beginn an | Intensität S/SA | RPE 9-10/10 25 meters\n- Serienpause 30s intensity=rest\n\n- Lockeres Schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 200 meters\n\nSerie 3 12x\n- USRPT – hohes Tempo von Beginn an | Intensität S/SA | RPE 9-10/10 25 meters\n- Serienpause 30s intensity=rest\n\n- Lockeres Schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 200 meters\n\nSerie 5 8x\n- USRPT – hohes Tempo von Beginn an | Intensität S/SA | RPE 9-10/10 25 meters\n- Serienpause 30s intensity=rest\n\n- Lockeres Schwimmen als aktive Pause / HAUPTSERIE 2 | Intensität ReKom | RPE 1-2/10 200 meters\n\nSerie 7 4x\n- (2 – max. 3 Durchgänge) / Maximales Tempo mit Widerstand | Intensität S/SA | RPE 9-10/10 25 meters\n- Serienpause 15s intensity=rest\n\nSerie 8 2x\n- Maximales Tempo mit Widerstand | Intensität SA | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Maximales Tempo mit Widerstand | Intensität SA | RPE 9-10/10 100 meters\n- Pause 60s intensity=rest\n\nSerie 10 2x\n- Maximales Tempo mit/ohne Widerstand | Intensität SA | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 11 4x\n- Maximales Tempo mit/ohne Widerstand | Intensität S/SA | RPE 9-10/10 25 meters\n- Serienpause 15s intensity=rest\n\n- Lockeres Schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 200 meters",
+  "distance_m": 2200,
   "duration_minutes": null,
+  "generated_distance_m": 2200,
   "goals": [],
   "id": "docswim-167",
-  "name": "#167: Krafttraining im Wasser mit diesen 3 Bausteinen",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#167: 2 Pläne – Krafttraining im Wasser mit Overload, Umfang: 2.200 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2025/02/17/trainingsplan-167-krafttraining-im-wasser-mit-overload/",
   "tags": [
     "docswim",
-    "strength",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

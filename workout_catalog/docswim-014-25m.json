@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 300 meters intensity=warmup\n\n- Kraul-Armarbeit mit Pullbuoy | Intensität GA1 | RPE 3-4/10 200 meters\n- Pause 30s intensity=rest\n\n- Beinarbeit mit Brett | Intensität GA1 | RPE 3-4/10 200 meters\n- Pause 30s intensity=rest\n\n- Lagenwechsel, beliebige Aufteilung | Intensität GA1 | RPE 3-4/10 200 meters\n- Pause 30s intensity=rest\n\nSerie 5 4x\n- 15‑m Spurt HSA (Startblock) + 85‑m ReKom | Intensität S | RPE 9-10/10 100 meters\n- Serienpause 60s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 7 4x\n- 25‑m Spurt HSA (Startblock) + 75‑m ReKom | Intensität S | RPE 9-10/10 100 meters\n- Serienpause 60s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 9 4x\n- 50‑m Spurt HSA (Startblock) + 150‑m ReKom | Intensität S/SA | RPE 9-10/10 200 meters\n- Serienpause 60s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 300 meters intensity=cooldown",
+  "distance_m": 3000,
+  "duration_minutes": null,
+  "generated_distance_m": 3000,
+  "goals": [],
+  "id": "docswim-014-25m",
+  "name": "#14: Höchsttempo entwickeln, Umfang: 3.000 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2017/10/09/trainingsplan-14-hoechsttempo-entwickeln-3-000m/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

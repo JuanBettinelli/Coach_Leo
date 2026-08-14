@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2019/04/01/trainingsplan-85-laktat-training-wie-sarah-sjoestroem-3-100-meter/",
-  "distance_m": 3100,
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 4x\n- Lagen ggf. Delphin durch TÜ ersetzen | Intensität GA1 | RPE 3-4/10 100 meters drill\n- Serienpause 30s intensity=rest\n\nSerie 3 3x\n- 15‑m Beine schnell + 35‑m beliebig | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 50 meters\n\nSerie 5 3x\n- 15‑m ganze Lage Spurt + 35‑m locker | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 50 meters\n\nSerie 7 3x\n- SERIE 1: HSA | Intensität GA2 | RPE 7-8/10 100 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 200 meters\n\nSerie 9 3x\n- SERIE 2: NSA | Intensität GA2 | RPE 7-8/10 100 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 200 meters\n\nSerie 11 3x\n- SERIE 3: Schneller als Serie 1! | Intensität GA2 | RPE 7-8/10 100 meters\n- Serienpause 60s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 300 meters\n\n- HSA „VOLL“ ggf. auch im Rennanzug! | Intensität All OUT! | RPE 9-10/10 100 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 300 meters intensity=cooldown",
+  "distance_m": 3000,
   "duration_minutes": null,
+  "generated_distance_m": 3000,
   "goals": [],
   "id": "docswim-085",
-  "name": "#85: Das Sarah Sjöström-LAKTAT-Training, 3.100m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#85: Anaerobes Laktat-Training nach Sarah Sjöström, Umfang: 3.000 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2019/04/01/trainingsplan-85-laktat-training-wie-sarah-sjoestroem-3-100-meter/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

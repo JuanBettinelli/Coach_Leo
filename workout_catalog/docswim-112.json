@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2020/01/06/trainingsplan-112-wichtiges-rhythmus-training-3-100-meter/",
-  "distance_m": null,
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 2x\n- Jeweils 150‑m – 100‑m – 50‑m á: / 150‑m: je 50‑m Rücken, Brust, Kraul / 100‑m: 50‑m 1-armig + 50‑m ganze Lage / 50‑m: 25‑m Kraul-Abschlag Faust + Kraul | Intensität GA1 | RPE 3-4/10 300 meters\n\nSerie 3 2x\n- Jeweils: 2x50‑m – 100‑m – 200‑m / 50‑m: Kraul 3/5er- oder 2/4er-Zug / 100‑m: Kraul 3/7er- oder 2/6er-Zug / 200‑m: 3/5/3/7er- oder 2/4/2/6er-Zug | Intensität GA1-2 | RPE 5-7/10 400 meters\n- Serienpause 38s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 5 12x\n- Jeweils 4x (3x50‑m im Wechsel): / 25‑m Beine + 25‑m ganze Lage Technik / 25‑m Arme + 25‑m ganze Lage Technik / 50‑m ganze Lage „auf Druck“ | RPE 2-3/10 50 meters drill\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 7 6x\n- 25‑m HSA mit betonter Beinarbeit + 25‑m / Kraul locker + 25‑m HSA Abschlag + 25‑m / HSA auf Technik mit Endbeschleunigung! | Intensität GA1/ | RPE 3-4/10 100 meters drill\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3200,
   "duration_minutes": null,
+  "generated_distance_m": 3200,
   "goals": [],
   "id": "docswim-112",
-  "name": "#112: RHYTHMUS-TRAINING für schnellere Zeiten,",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#112: Wichtiges Rhythmus-Training, Umfang: 3.200 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2020/01/06/trainingsplan-112-wichtiges-rhythmus-training-3-100-meter/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

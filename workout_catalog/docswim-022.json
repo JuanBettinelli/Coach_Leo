@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2017/12/04/trainingsplan-22-negative-splits-fuer-besseres-pacing-3-500m/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 300 meters intensity=warmup\n\nSerie 2 6x\n- Kraul mit Pullbuoy „Ellenbogen stellen“ | RPE nach Vorgabe 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 3 6x\n- 15‑m Beine Spurt mit senkrecht gestelltem / Brett + 10‑m locker + 25‑m Arm-Arbeit | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\n- 100‑m GA1 + 200‑m GA1-2 + 200‑m GA1 + 100‑m GA 1-2 | RPE nach Vorgabe 600 meters\n- Pause 75s intensity=rest\n\nSerie 5 2x\n- 100‑m GA1 + 50‑m GA1-2 + 100‑m GA1 + / 50‑m GA 1-2 + 100‑m GA1 | RPE nach Vorgabe 400 meters\n- Serienpause 60s intensity=rest\n\nSerie 6 3x\n- 100‑m GA1 + 100‑m GA 1-2 | RPE nach Vorgabe 200 meters\n- Serienpause 52s intensity=rest\n\nSerie 7 4x\n- HSA: 50‑m GA1 + 50‑m GA2 | RPE nach Vorgabe 100 meters\n- Serienpause 38s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3500,
   "duration_minutes": null,
+  "generated_distance_m": 3500,
   "goals": [],
   "id": "docswim-022",
-  "name": "#22: Negative Splits für eine schnelle zweite Rennhälfte, 3.500m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#22: Negative Splits für besseres Pacing, Umfang: 3.500 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2017/12/04/trainingsplan-22-negative-splits-fuer-besseres-pacing-3-500m/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

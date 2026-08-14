@@ -1,0 +1,21 @@
+{
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 6x\n- Schnorchel: Technik + TÜ im Wechsel | Intensität TÜ | RPE 2-3/10 50 meters drill\n- Serienpause 20s intensity=rest\n\nSerie 3 4x\n- Schnorchel: 15‑m Beine-Spurt + 25‑m lo / + 10‑m Spurt | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 20s intensity=rest\n\nSerie 4 2x\n- 25‑m ohne Atmung + 25‑m locker | Intensität Atem-Ü | RPE 1-2/10 50 meters\n- Serienpause 20s intensity=rest\n\nSerie 5 2x\n- POWER-PAKET: 2 Durchgänge | RPE nach Vorgabe 900 meters\n\nSerie 6 2x\n- 25‑m Spurt + 75‑m locker schwimmen | Intensität S | RPE 9-10/10 100 meters\n- Serienpause 30s intensity=rest\n\nSerie 7 4x\n- „Bester Schnitt“ in Hauptlage | Intensität GA2 | RPE 7-8/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 200 meters\n\n- „VOLL“ in Hauptlage (Startblock) | Intensität WSA | RPE 9-10/10 100 meters\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 200 meters\n\nSerie 11 8x\n- Kurzflossen: Langsam mit sehr exaktem / Zugmuster beginnen, dann Frequenz / langsam anheben bis 5‑m vor Anschlag / High-Speed | Intensität TÜ | RPE nach Vorgabe 50 meters\n- Serienpause 20s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3200,
+  "duration_minutes": null,
+  "generated_distance_m": 4100,
+  "goals": [],
+  "id": "docswim-145-25m",
+  "name": "#145: GA2-POWER-PAKETE, Umfang: 3.200 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 4100m, while the source declares 3200m; complex alternatives or implicit repeats may require manual normalization.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2023/02/09/trainingsplan-145-power-pakete-als-trainingsmethode/",
+  "tags": [
+    "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

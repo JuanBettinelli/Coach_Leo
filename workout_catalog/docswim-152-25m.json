@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | Intensität GA1 | RPE 3-4/10 400 meters intensity=warmup\n\nSerie 2 4x\n- 50‑m Beine + 50‑m TÜ + 50‑m ganze Lage | Intensität T/GA1 | RPE 3-4/10 150 meters drill\n- Serienpause 30s intensity=rest\n\nSerie 3 2x\n- 25‑m Spurt + 110‑m locker + 15‑m An- / schlag-Sprint (siehe auch Video) / 8×100-Meter-Test (siehe auch Video) | Intensität S | RPE 9-10/10 150 meters\n- Serienpause 30s intensity=rest\n\nSerie 4 8x\n- Hauptlage „bester Schnitt“ / Wichtig: Einzelzeiten erfassen und im Anschluß zu einer / 800-Meter-Gesamt-Zeit addieren! / Zur Pausengestaltung Artikel lesen / und Video ansehen! | RPE nach Vorgabe 100 meters\n- Serienpause 15s intensity=rest\n\n- Locker schwimmen | Intensität ReKom | RPE 1-2/10 200 meters\n\n- Kraul mit Pullbuoy oder ggf. Flossen / Atemtraining jeweils 3/5/3/7er-Zug / oder 2/4/2/6er-Zug hintereinander | Intensität GA1 | RPE 3-4/10 600 meters\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3100,
+  "duration_minutes": null,
+  "generated_distance_m": 3100,
+  "goals": [],
+  "id": "docswim-152-25m",
+  "name": "#152: 8×100-Meter-Test zur Formbestimmung, Umfang: 3.100 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2023/10/23/trainingsplan-152-8x100-meter-test-zur-formbestimmung/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

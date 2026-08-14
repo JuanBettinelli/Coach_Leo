@@ -1,0 +1,21 @@
+{
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\n- Arme/Beine im beliebigen Wechsel | Intensität GA1 | RPE 3-4/10 200 meters\n\n- 10‑m Beine-Spurt + 40‑m ganze Lage | Intensität S/T | RPE 9-10/10 150 meters\n\n- 35‑m TÜ + 15‑m Suptertechnik | Intensität TÜ | RPE 2-3/10 100 meters drill\n\n- 10‑m Faust + 15‑m Offen + 10‑m F. + 15‑m Off. | Intensität TÜ | RPE nach Vorgabe 50 meters\n\n- 25‑m Spurt + 75‑m locker | Intensität S/T | RPE 9-10/10 100 meters\n\nSerie 7 4x\n- HAUPTSERIE – 2 DURCHGÄNGE / GA1 sehr gleichmäßig! / —– 1 Minute Pause —– | RPE nach Vorgabe 100 meters\n- Serienpause 20s intensity=rest\n\n- GA2 / —– 2 Minuten Pause —– | RPE nach Vorgabe 100 meters\n\n- 75‑m GA2 + 25‑m locker / —– 90‑s Pause —– | RPE 1-2/10 100 meters\n\n- 50‑m Spurt Spurt + 50‑m locker / —– 60‑s Pause —– | RPE 9-10/10 100 meters\n\n- 25‑m Spurt + 175‑m locker | RPE 9-10/10 200 meters\n\n- Kraul mit Kurzflossen „easy going“ | Intensität GA1 | RPE 3-4/10 400 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3200,
+  "duration_minutes": null,
+  "generated_distance_m": 2300,
+  "goals": [],
+  "id": "docswim-160-25m",
+  "name": "#160: Intensives GA2-Intervall-Training, Umfang: 3.200 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 2300m, while the source declares 3200m; complex alternatives or implicit repeats may require manual normalization.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2024/08/05/trainingsplan-160-intensives-ausdauer-training-ga2-3-200m/",
+  "tags": [
+    "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

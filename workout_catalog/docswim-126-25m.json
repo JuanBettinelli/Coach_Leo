@@ -1,0 +1,21 @@
+{
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\n- 3 Durchgänge à 400‑m / 50‑m Arm- + 50‑m Beinarbeit m. Brett | Intensität GA1 | RPE 3-4/10 100 meters\n- Pause 30s intensity=rest\n\nSerie 3 2x\n- 25‑m SUPER-Technik + 25‑m locker | Intensität T | RPE 2-3/10 50 meters drill\n- Serienpause 30s intensity=rest\n\n- Lagen jede Lage letzten 10‑m/25‑m schnell | Intensität S | RPE 9-10/10 100 meters\n- Pause 30s intensity=rest\n\nSerie 5 2x\n- 15‑m Über-Frequenz + 35‑m locker | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 6 4x\n- 2 Durchgänge mit Kurzflossen à 600‑m / 25‑m Spurt mit sehr schneller / Überwasserphase + 25‑m locker ReKom | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 50s intensity=rest\n\nSerie 7 2x\n- Pro 50‑m: 25‑m Kraul mit Faust + 25‑m / Hand öffnen und Frequenz progress. steigern | Intensität T | RPE 2-3/10 100 meters\n- Serienpause 50s intensity=rest\n\nSerie 8 2x\n- 50‑m „All Out“ mit Kurzflossen + Paddles | Intensität GA2/WA | RPE 7-8/10 50 meters\n- Serienpause 90s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 200 meters\n\nSerie 10 6x\n- Kontrastschwimmen im Wechsel / 25‑m „Schneiden“ + 25‑m SUPER- / Technik mit progressiver Frequenz / 25‑m „gerader Arm“ Unterwasser + / 25‑m SUPER-Technik mit progressiver / Frequenz | RPE 2-3/10 50 meters drill\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3100,
+  "duration_minutes": null,
+  "generated_distance_m": 1800,
+  "goals": [],
+  "id": "docswim-126-25m",
+  "name": "#126: Durch FREQUENZ-ERHÖHUNG in neue Tempobereiche, Umfang: 3.100 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 1800m, while the source declares 3100m; complex alternatives or implicit repeats may require manual normalization.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2020/10/26/trainingsplan-126-durch-frequenz-erhoehung-in-neue-tempobereiche-3-100-meter/",
+  "tags": [
+    "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

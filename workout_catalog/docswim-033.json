@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2018/02/19/trainingsplan-33-schwerpunkt-hauptschwimmart-3-200-meter/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 4x\n- Kraul-Arme mit Pullbuoy auf Technik | RPE 2-3/10 50 meters drill\n- Serienpause 20s intensity=rest\n\nSerie 3 4x\n- Beinarbeit GA1 die letzten 10‑m schnell | RPE nach Vorgabe 50 meters\n- Serienpause 20s intensity=rest\n\nSerie 4 4x\n- 15‑m Wasserball-Kraulen + 10‑m locker + / 25‑m Kraul auf technik dabei die letzten 5‑m / schnell mit Anschlag! | RPE 2-3/10 50 meters drill\n- Serienpause 20s intensity=rest\n\nSerie 5 4x\n- 25‑m Kraul-Abschlag-Spurt + 25‑m locker + / 25‑m HSA auf Druck + 25‑m locker belieb. | RPE 9-10/10 100 meters\n- Serienpause 30s intensity=rest\n\nSerie 6 4x\n- HSA gleichmäßig „guter Schnitt“ | Intensität GA 1-2 | RPE 5-7/10 200 meters\n- Serienpause 40s intensity=rest\n\n- locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 8 4x\n- HSA die zweiten 50‑m schneller als die / ersten 50‑m | Intensität GA 1-2 | RPE 5-7/10 100 meters\n- Serienpause 30s intensity=rest\n\n- locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 10 8x\n- HSA im Wechsel: 50‑m ReKom + 50‑m GA2 | Intensität ReKom/GA2 | RPE 1-2/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3200,
   "duration_minutes": null,
+  "generated_distance_m": 3200,
   "goals": [],
   "id": "docswim-033",
-  "name": "#33: Spezifisch trainieren in der Hauptlage, 3.200m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#33: SCHWERPUNKT Hauptschwimmart, Umfang: 3.200 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2018/02/19/trainingsplan-33-schwerpunkt-hauptschwimmart-3-200-meter/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

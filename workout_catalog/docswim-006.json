@@ -1,17 +1,20 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2017/08/14/trainingsplan-06-schnelligkeitsausdauer-3-000m/",
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 300 meters intensity=warmup\n\nSerie 2 4x\n- 50‑m Beine + 50‑m TÜ + 50‑m ganze Lage / auf Technik. Mind. 2 verschiedene Lagen | RPE 2-3/10 150 meters drill\n- Serienpause 30s intensity=rest\n\nSerie 3 2x\n- 15‑m/25‑m Spurt vom Startblock + Rest locker | Intensität S | RPE 9-10/10 100 meters\n\n- lockeres Schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 5 4x\n- HSA „voll“ (wenn möglich vom Startblock / mit Zeitnahme), in der Pause jeweils 50‑m / lockeres Schwimmen | Intensität SA | RPE 9-10/10 50 meters\n- Serienpause 240s intensity=rest\n\n- lockeres Schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 200 meters\n\nSerie 7 4x\n- Beliebige Lage „voll“ (wie oben), / in der Pause jeweils 50‑m locker | Intensität SA | RPE 9-10/10 50 meters\n- Serienpause 240s intensity=rest\n\n- lockeres Schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\n- Kraul GA1 gleichmäßig, optional mit Pullbuoy / oder Wechsel zwischen Arme/Beine und / ganze Lage | Intensität GA1 | RPE 3-4/10 800 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3000,
   "duration_minutes": null,
+  "generated_distance_m": 2900,
   "goals": [],
   "id": "docswim-006",
-  "name": "#06: Schnelligkeitsausdauer (SA), Umfang: 3.000 Meter",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#06: Schnelligkeitsausdauer, Umfang: 3.000 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 2900m, while the source declares 3000m; complex alternatives or implicit repeats may require manual normalization.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2017/08/14/trainingsplan-06-schnelligkeitsausdauer-3-000m/",
   "tags": [
     "docswim",
-    "endurance",
+    "needs-review",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

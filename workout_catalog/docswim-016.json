@@ -1,16 +1,20 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2017/10/23/trainingsplan-16-effektives-kurzprogramm-1-500m/",
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 50m\n\n- Einschwimmen | Intensität GA1 | RPE 3-4/10 200 meters intensity=warmup\n\nSerie 2 4x\n- Lagen Grundtempo GA1 auf Technik / dabei jeweils jede Lage einmal als / Spurt innerhalb der 100‑m schwimmen | Intensität GA1 | RPE 9-10/10 100 meters drill\n- Serienpause 20s intensity=rest\n\nSerie 3 4x\n- 25‑m TÜ + 25mKraul Tempo leicht gesteigert / bis zum Anschlag d.h. die letzten / 5‑m Vmax (Höchstgeschwindigkeit) | Intensität S | RPE 9-10/10 50 meters drill\n\nSerie 4 3x\n- HSA WSA (=Vmax), ggf. auch 4x50‑m | Intensität GA2/WSA | RPE 9-10/10 50 meters\n- Serienpause 10s intensity=rest\n\n- Kraul oder andere Lage, ReKom | Intensität ReKom | RPE 1-2/10 150 meters\n\nSerie 6 8x\n- HSA WSA (=Vmax) | Intensität S | RPE 9-10/10 25 meters\n- Serienpause 10s intensity=rest\n\n- Kraul ReKom, aus jeder Wende heraus / 4 Züge Vmax ohne Atmung / Ausschwimmen | Intensität ReKom | RPE 1-2/10 150 meters intensity=cooldown",
   "distance_m": 1500,
   "duration_minutes": null,
+  "generated_distance_m": 1450,
   "goals": [],
   "id": "docswim-016",
-  "name": "#16: Das effektive 1.500-Meter-Kurzprogramm, 1.500m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#16: Effektives Kurzprogramm, Umfang: 1.500 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 1450m, while the source declares 1500m; complex alternatives or implicit repeats may require manual normalization.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2017/10/23/trainingsplan-16-effektives-kurzprogramm-1-500m/",
   "tags": [
     "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

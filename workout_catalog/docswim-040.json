@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2018/04/09/trainingsplan-40-weckruf-kampfgeist-3-000-meter/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 4x\n- Je: 15‑m Kraul-Beine ohne Brett + 35‑m / ganze Lage | RPE nach Vorgabe 50 meters\n- Serienpause 25s intensity=rest\n\nSerie 3 4x\n- TÜ beliebig | RPE 2-3/10 | Pause 20.30 50 meters drill\n\nSerie 4 2x\n- 15‑m Spurt + 85‑m locker | RPE 9-10/10 100 meters\n- Serienpause 50s intensity=rest\n\nSerie 5 2x\n- 25‑m Spurt + 25‑m locker | RPE 9-10/10 100 meters\n- Serienpause 50s intensity=rest\n\nSerie 6 3x\n- Jeweils: 4x50‑m + 300‑m Kraul GA1 / und 60‑s Pause nach jedem 500er / 1. Durchgang: / 4x50‑m HSA GA2 / 2. Durchgang: / 4x50‑m Kraul gesteigert von 1.-4. / 3. Durchgang: / 4x50‑m HSA GA2 | RPE nach Vorgabe 500 meters\n\n- locker schwimmen als aktive Pause | RPE 1-2/10 200 meters\n\n- HSA Spurt | RPE 9-10/10 100 meters\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3000,
   "duration_minutes": null,
+  "generated_distance_m": 3000,
   "goals": [],
   "id": "docswim-040",
-  "name": "#40: Der perfekte Allrounder-Plan für Schwimmer & Triathleten, 3.000m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#40: DER PERFEKTE ALLROUNDER-PLAN, Umfang: 3.000 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2018/04/09/trainingsplan-40-weckruf-kampfgeist-3-000-meter/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

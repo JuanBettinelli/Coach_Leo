@@ -1,19 +1,20 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2017/12/18/trainingsplan-24-leistungsfaehiger-mit-besser-atemtechnik-3-100m/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 6x\n- Beliebig je 3x50‑m pro Lage gleichmäßig | Intensität GA1 | RPE 3-4/10 50 meters\n\nSerie 3 6x\n- Abtauchen und am Beckenrand 10‑s / die Luft anhalten > Abstoss Unterwasser > / so lange wie möglich tauchen + 25‑m: / Kraul wenig Atemzüge | Intensität GA1 | RPE 3-4/10 50 meters\n\nSerie 4 4x\n- Kraul 3/3/5 oder 2/2/4-Zug | Intensität GA1 | RPE 3-4/10 100 meters\n- Serienpause 30s intensity=rest\n\nSerie 5 3x\n- Kraul 3/3/7 oder 2/2/6-Zug | Intensität GA1 | RPE 3-4/10 100 meters\n- Serienpause 30s intensity=rest\n\nSerie 6 2x\n- Kraul 3/5/3/7 oder 2/4/2/6-Zug | Intensität GA1 | RPE 3-4/10 100 meters\n- Serienpause 30s intensity=rest\n\n- Kraul 3/5/7 oder 2/4/6-Zug | Intensität GA1 | RPE 3-4/10 100 meters\n- Pause 30s intensity=rest\n\n- locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 9 8x\n- 10‑m ohne Atmung + 5‑m vor/hinter der / 50‑m-Wende ohne Atmung + letzten 7-10 / Meter ohne Atmung | Intensität GA1 | RPE 3-4/10 100 meters\n- Serienpause 38s intensity=rest\n\nSerie 10 4x\n- Tauchen, Strecke verlängern ohne Atm. | RPE nach Vorgabe | Pause beliebig 50 meters\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3100,
   "duration_minutes": null,
+  "generated_distance_m": 3100,
   "goals": [],
   "id": "docswim-024",
-  "name": "#24: Verbesserung der Atemtechnik, 3.100m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#24: Leistungsfähiger mit besserer Atemtechnik, Umfang: 3.100 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2017/12/18/trainingsplan-24-leistungsfaehiger-mit-besser-atemtechnik-3-100m/",
   "tags": [
-    "breathing",
     "docswim",
-    "swim",
-    "technique"
+    "owner-authorized",
+    "pool-50m",
+    "swim"
   ],
   "type": "Swim"
 }

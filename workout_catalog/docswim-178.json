@@ -1,17 +1,20 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/2026/02/09/trainingsplan-178-tempo-einheit-von-olympiasiegerin-summer-mcintosh-3-200m/",
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 6x\n- beliebig / Lagen-Wechsel / Arme-Beine / Technikübungen u.ä. | Intensität T | RPE 2-3/10 50 meters drill\n- Serienpause 25s intensity=rest\n\nSerie 3 6x\n- Kr mit Pullbuoy – langer/kraftvoller Zug | Intensität GA1/T | RPE 3-4/10 50 meters\n- Serienpause 20s intensity=rest\n\nSerie 4 3x\n- Kr mit Paddles – Zugzahl verringern + / Atemmangel 5er/7er-Zug | Intensität T + | RPE nach Vorgabe 100 meters\n- Serienpause 30s intensity=rest\n\nSerie 5 2x\n- Kurzflossen: pro 50‑m schneller werden! | Intensität GA1 bis GA2 | RPE 4-8/10 150 meters\n- Serienpause 40s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 7 2x\n- 3 Durchgänge à 500‑m / Kraul lang auf Druck schwimmen | Intensität GA1-2 | RPE 5-7/10 100 meters\n- Serienpause 30s intensity=rest\n\nSerie 8 4x\n- HSA – 30‑m „strong“ + 20‑m „hard“ | Intensität WSA | RPE 9-10/10 50 meters\n- Serienpause 20s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3200,
   "duration_minutes": null,
+  "generated_distance_m": 2200,
   "goals": [],
   "id": "docswim-178",
-  "name": "#178: Das Tempo-Training von Summer McIntosh, 3.200m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#178: Tempo-Einheit von Olympiasiegerin Summer McIntosh, Umfang: 3.200 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 2200m, while the source declares 3200m; complex alternatives or implicit repeats may require manual normalization.",
   "schema_version": 1,
   "source_url": "https://docswim.de/2026/02/09/trainingsplan-178-tempo-einheit-von-olympiasiegerin-summer-mcintosh-3-200m/",
   "tags": [
     "docswim",
-    "speed",
+    "needs-review",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

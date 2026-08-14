@@ -1,0 +1,21 @@
+{
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 25m\n\n- Einschwimmen (Opt.: mit Schnorchel) | RPE nach Vorgabe 200 meters intensity=warmup\n\n- im Wechsel: 50‑m Beine + 50‑m Arme | Intensität Warm-Up | RPE nach Vorgabe 200 meters\n- Pause 30s intensity=rest\n\nSerie 3 2x\n- 25‑m Kr-Abschlag + 25‑m Kr „distance / per Stroke“ + 50‑m leicht progressiv | Intensität T | RPE 2-3/10 100 meters\n- Serienpause 30s intensity=rest\n\nSerie 4 4x\n- 15‑m Spurt „Dead Start“ + 35‑m locker / HAUPTSERIE | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 5 3x\n- 3 Durchgänge à 700‑m – je / 150‑m: GA1 „easy Endurance“ / 3×50‑m: WSA (Opt.: vom Startblock) / Optionale Aufteilung mit Hilfsmitteln / 1. Durchgang: ohne Hilfsmittel / 2. Durchgang: Fingerpaddles | Intensität GA1 | RPE 3-4/10 700 meters\n- Serienpause 45s intensity=rest\n\n- Lockerschwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 200 meters\n\n- Ausschwimmen / inkl. leichten Atem(mangel)übungen | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3100,
+  "duration_minutes": null,
+  "generated_distance_m": 3300,
+  "goals": [],
+  "id": "docswim-184-25m",
+  "name": "#184: Von AEROB zu ANAEROB – Transition, Umfang: 3.100 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 3300m, while the source declares 3100m; complex alternatives or implicit repeats may require manual normalization.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/2026/07/02/trainingsplan-184-von-aerob-zu-anaerob-transition-3-100m/",
+  "tags": [
+    "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

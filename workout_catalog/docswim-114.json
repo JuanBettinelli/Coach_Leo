@@ -1,17 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2020/01/27/trainingsplan-113-tempo-blockaden-loesen-3-200-meter/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 3x\n- Jeweils 3x (50‑m + 100‑m + 50‑m): / 50‑m: Kraul „distance per stroke“ / 100‑m: Lagen auf Technik „langer Zug“ / 50‑m: 35‑m HSA auf Technik + 15‑m locker | RPE 2-3/10 200 meters drill\n\nSerie 3 4x\n- 25‑m Beschleunigung + 75‑m locker + / 15‑m Beschleunigung + 35‑m locker | Intensität S/ReKom | RPE 1-2/10 150 meters\n- Serienpause 40s intensity=rest\n\nSerie 4 2x\n- HAUPTSERIE: 2 Durchgänge á / Jeweils 4x100‑m + 100‑m + 50‑m + 50‑m: / 4x100‑m: GA1-2 „negative split“ / 100‑m: 50‑m GA2 + 50‑m locker / 50‑m: 25‑m „Voll“ + 25‑m locker / 50‑m: 15‑m „Voll“ + 35‑m locker / Locker schwimmen als aktive Pause / Serienpause ! | RPE 9-10/10 700 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3000,
   "duration_minutes": null,
+  "generated_distance_m": 3000,
   "goals": [],
   "id": "docswim-114",
-  "name": "#114: TEMPOBLOCKADEN lösen, 3.000m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#114: TEMPO-BLOCKADEN erfolgreich lösen, Umfang: 3.000 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2020/01/27/trainingsplan-113-tempo-blockaden-loesen-3-200-meter/",
   "tags": [
     "docswim",
-    "speed",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

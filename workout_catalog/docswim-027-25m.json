@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 8x\n- Im Wechsel jeweils: / 50‑m: 25‑m Faust + 25‑m ganze Lage / 50‑m: 25‑m TÜ beliebig + 25‑m ganze Lage | RPE 2-3/10 50 meters drill\n- Serienpause 20s intensity=rest\n\n- 100‑m Arme + 100‑m Beine + 200‑m ganze / Lage + 200‑m Lagen + 100‑m Arme + 100‑m / Beine | Intensität GA1 | RPE 3-4/10 800 meters\n\n- Kraul GA1 jedoch aus jeder 50‑m-Wende / heraus 6 Züge schnell ohne Atmung | Intensität GA1 | RPE 3-4/10 800 meters\n\n- 15‑m Del + 85‑m Kraul / 25‑m Rücken + 75‑m / Kraul / 35‑m Brust + 65‑m Kraul / 100‑m / Kraul | Intensität GA1 | RPE 3-4/10 800 meters\n\n- Kraul mit Pullbuoy und Fußschlaufe ggf. / Finger- oder Handpaddles jeweils: / 200‑m GA1 + 200‑m GA 1-2 leicht gesteigert | Intensität GA1 | RPE 3-4/10 800 meters\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 4000,
+  "duration_minutes": null,
+  "generated_distance_m": 4000,
+  "goals": [],
+  "id": "docswim-027-25m",
+  "name": "#27: ZEITSPARER-PROGRAMM GA1, Umfang: 4.000 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2018/01/08/trainingsplan-27-zeitsparer-programm-ga1-4-000-meter/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

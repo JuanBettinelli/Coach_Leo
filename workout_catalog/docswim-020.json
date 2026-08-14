@@ -1,17 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2017/11/20/trainingsplan-20-der-kraftmeier-2-500m/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 4x\n- 50‑m Kraul 1-armig + 25‑m Kraul auf Technik + / 25‑m beliebige Lage | Intensität GA1 | RPE 3-4/10 100 meters drill\n- Serienpause 25s intensity=rest\n\nSerie 3 8x\n- 25‑m Brust-Arme Spurt+25‑m Kraul-Arme GA1 | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Kraul-Arme mit Pullbuoy | Intensität GA1 | RPE 3-4/10 200 meters\n\nSerie 5 8x\n- 25‑m Kraul-Spurt NUR mit Fußschlaufe, / dann Fußschlaufe abnehmen und In / Schwimmhose- / anzug transportieren) + / 25‑m locker beliebig | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\n- lockeres Schwimmen | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 7 4x\n- 15‑m Beinarbeit Spurt dabei das Brett / steil stellen + 35‑m Brust-Armarbeit | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\n- lockeres Schwimmen | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 9 4x\n- Kraul mit Boardershorts: 25‑m schnell + / 25‑m GA1 | Intensität GA2 | RPE 7-8/10 50 meters\n- Serienpause 60s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 300 meters intensity=cooldown",
   "distance_m": 2500,
   "duration_minutes": null,
+  "generated_distance_m": 2500,
   "goals": [],
   "id": "docswim-020",
-  "name": "#20: Kräftigungsprogramm für mehr Schwimmkraft, 2.500 Meter",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#20: Der Kraftmeier, Umfang: 2.500 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2017/11/20/trainingsplan-20-der-kraftmeier-2-500m/",
   "tags": [
     "docswim",
-    "strength",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

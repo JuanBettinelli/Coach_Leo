@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 6x\n- Kraul Betonung der Abschnitte: / 25‑m Zugphase – 25‑m Druckphase | RPE nach Vorgabe 50 meters\n- Serienpause 20s intensity=rest\n\nSerie 3 4x\n- 25‑m Faust + 10‑m Spurt offene Hände + / 15‑m Tempo rausnehmen | RPE 9-10/10 50 meters\n- Serienpause 20s intensity=rest\n\nSerie 4 2x\n- 35‑m GA1 + 15‑m Endbeschleunigung | RPE nach Vorgabe 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 5 3x\n- 5x100‑m + 100‑m locker als aktive Pause: / 1. Durchgang: / 50‑m Kraul GA1 + 25‑m HSA GA1 + 25‑m HSA GA1-2 / 2. Durchgang: / 50‑m Kraul GA1 + 25‑m HSA GA2 + 25‑m locker / 3. Durchgang: / 50‑m Kraul GA1 + 50‑m HSA GA2 | Intensität GA1/GA2 | RPE 4-8/10 | Pause à 600 meters\n\nSerie 6 4x\n- 50‑m Beine + 100‑m beliebig GA1 | RPE nach Vorgabe 150 meters\n- Serienpause 30s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3400,
+  "duration_minutes": null,
+  "generated_distance_m": 3400,
+  "goals": [],
+  "id": "docswim-068-25m",
+  "name": "#68: S-M-A-R-T-Strategie gegen die Ermüdung, Umfang: 3.400 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2018/11/19/trainingsplan-68-s-m-a-r-t-gegen-die-ermuedung-ankaempfen-3-400-meter/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

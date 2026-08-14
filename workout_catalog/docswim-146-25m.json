@@ -1,0 +1,21 @@
+{
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 4x\n- 50‑m Beine mit 15‑m Spurt + 35‑m GA1 / 50‑m Rhythmus- und Teil-Übungen / 50‑m: Abstoß + 10‑m Schnell + 40‑m locker | Intensität TÜ | RPE 9-10/10 150 meters\n- Serienpause 30s intensity=rest\n\nSerie 3 6x\n- 1.-3.: 15‑m Spurt ohne Abstoß + Rest lo. / 4.-6.: 15‑m Anschlagsprint + vorher GA1 | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 38s intensity=rest\n\nSerie 4 2x\n- STRESS-TEST á 2 DURCHGÄNGE | RPE nach Vorgabe 700 meters\n\nSerie 5 6x\n- WA “ bester Schnitt“ im Idealfall der Start / vom Startblock inkl. Zeitnahme! / Pause: | Intensität WA | RPE nach Vorgabe 50 meters\n- Serienpause 20s intensity=rest\n\n- Lockeres Schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 400 meters\n\nSerie 7 3x\n- 25‑m Spurt vom Startblock + 75‑m / Lockeres Schwimmen als aktive Pause | Intensität S | RPE 9-10/10 100 meters\n- Serienpause 40s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3200,
+  "duration_minutes": null,
+  "generated_distance_m": 3700,
+  "goals": [],
+  "id": "docswim-146-25m",
+  "name": "#146: der 6×50-Meter-Stress-Test, Umfang: 3.200 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 3700m, while the source declares 3200m; complex alternatives or implicit repeats may require manual normalization.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2023/03/06/trainingsplan-146-der-6x50-meter-stress-test-3-200m/",
+  "tags": [
+    "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

@@ -1,17 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2024/06/10/trainingsplan-159-tempo-und-effizienz-3-200m/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | Intensität GA1 | RPE 3-4/10 200 meters intensity=warmup\n\nSerie 2 2x\n- pro 50‑m: 15‑m Beine + 20‑m Technik / TÜ / + 15‑m ganze Lage auf Technik | Intensität TÜ | RPE 2-3/10 150 meters drill\n- Serienpause 30s intensity=rest\n\nSerie 3 6x\n- 25‑m Tempo-Erhöhung + 25‑m locker / HAUPTSERIE (1.200‑m) | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 4 5x\n- Wähle die Intensität so, dass du gerade / noch alle 5x50‑m in einem Tempo / schwimmen kannst | Intensität GA2 | RPE 7-8/10 50 meters\n- Serienpause 40s intensity=rest\n\n- Sehr lockeres Schwimmen + P: 60-90‑s. | Intensität ReKom | RPE 1-2/10 50 meters\n\nSerie 6 4x\n- Intensität wie oben | Intensität GA2 | RPE 7-8/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Sehr lockeres Schwimmen + P: 60‑s. | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 8 3x\n- Intensität wie oben | Intensität GA2/WSA | RPE 9-10/10 50 meters\n- Serienpause 20s intensity=rest\n\n- Sehr lockeres Schwimmen + P: 60-90‑s. | Intensität ReKom | RPE 1-2/10 50 meters\n\nSerie 10 2x\n- Intensität wie oben | Intensität GA2/WSA | RPE 9-10/10 50 meters\n- Serienpause 10s intensity=rest\n\n- Sehr lockeres Schwimmen + P: 60‑s. | RPE 1-2/10 100 meters\n\n- VOLL (im Idealfall vom Startblock) | Intensität WSA | RPE 9-10/10 50 meters\n\n- Sehr lockeres Schwimmen / COOL-DOWN: | Intensität ReKom | RPE 1-2/10 150 meters\n\n- Kraul mit Kurzflossen | Intensität GA1 | RPE 3-4/10 400 meters\n- Pause 35s intensity=rest\n\n- Kraul mit Pullbuoy leichter Atemmangel | Intensität GA1 | RPE 3-4/10 300 meters\n- Pause 35s intensity=rest\n\n- Technische Aufgaben / TÜ nach Wahl | Intensität GA1/ReKom | RPE 1-2/10 200 meters drill\n- Pause 35s intensity=rest\n\n- 25‑m Spurt + 75‑m locker | Intensität S | RPE 9-10/10 100 meters\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3200,
   "duration_minutes": null,
+  "generated_distance_m": 3200,
   "goals": [],
   "id": "docswim-159",
-  "name": "#159: Europarekord-Training von Noe Ponti – Tempo-Effizienz, 3.200m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#159: Mehr Effizienz mit dem Europarekord-Training, Umfang: 3.200 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2024/06/10/trainingsplan-159-tempo-und-effizienz-3-200m/",
   "tags": [
     "docswim",
-    "speed",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

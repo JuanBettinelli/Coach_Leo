@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\nSerie 1 4x\n- Achtung: pro Trainingseinheit nur 1 Hauptserie auswählen! / HAUPTSERIE 1 / (Option: 3-5 Durchgänge) / Supertechnik mit Widerstand | Intensität S | RPE 9-10/10 25 meters drill\n- Serienpause 40s intensity=rest\n\n- Lockeres Schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 50 meters\n- Pause 40s intensity=rest\n\n- 25‑m Spurt Supertechnik ohne Widerst. / + 25‑m locker schwimmen / HAUPTSERIE 2 | Intensität S | RPE 9-10/10 50 meters drill\n- Pause 40s intensity=rest\n\nSerie 4 6x\n- (Option: 2-3 Durchgänge) / Supertechnik mit Widerstand | Intensität S | RPE 9-10/10 25 meters drill\n- Serienpause 40s intensity=rest\n\nSerie 5 4x\n- Supertechnik ohne Widerstand | Intensität S | RPE 9-10/10 25 meters drill\n- Serienpause 40s intensity=rest\n\nSerie 6 2x\n- Supertechnik mit Kurzflossen | Intensität S | RPE 9-10/10 25 meters drill\n- Serienpause 40s intensity=rest\n\n- Lockeres Schwimmen als aktive Pause / HAUPTSERIE 3 | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 8 8x\n- (Option: 2-3 Durchgänge) / Supertechnik mit Widerstand | Intensität S | RPE 9-10/10 25 meters drill\n- Serienpause 40s intensity=rest\n\n- Lockeres Schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\n- „Voll“ mit Supertechnik | RPE 9-10/10 50 meters drill\n\n- Lockeres Schwimmen als aktive Pause | RPE 1-2/10 150 meters",
+  "distance_m": 1100,
+  "duration_minutes": null,
+  "generated_distance_m": 1100,
+  "goals": [],
+  "id": "docswim-169-25m",
+  "name": "#169: Technik-Training 2.0 Next-Level mit Overload, Umfang: 1.100 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2025/03/27/trainingsplan-169-technik-training-2-0-next-level-mit-overload/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

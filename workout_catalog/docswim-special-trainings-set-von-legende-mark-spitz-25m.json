@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 300 meters intensity=warmup\n\nSerie 2 3x\n- 50‑m TÜ + 50‑m ganze Lage auf Technik | RPE 2-3/10 100 meters drill\n- Serienpause 20s intensity=rest\n\nSerie 3 2x\n- wie 200‑m Lagen nur ohne 50‑m Delphin | Intensität GA1 | RPE 3-4/10 150 meters\n- Serienpause 30s intensity=rest\n\nSerie 4 6x\n- 25‑m HSA Schnell + 25‑m locker beliebig | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 20s intensity=rest\n\n- lockeres Schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\n- Jeweils die erste Hälfte in HSA GA2 + | Intensität GA2 | RPE 7-8/10 400 meters\n- Pause 40s intensity=rest\n\n- zweite Hälfte Kraul ReKom | RPE nach Vorgabe 300 meters\n- Pause 40s intensity=rest\n\n- Schwimmen nach Vorgabe | RPE nach Vorgabe 200 meters\n- Pause 40s intensity=rest\n\n- Schwimmen nach Vorgabe | RPE nach Vorgabe 100 meters\n- Pause 40s intensity=rest\n\nSerie 10 6x\n- 25‑m HSA Schnell + 25‑m locker beliebig | Intensität s | RPE 9-10/10 50 meters\n- Serienpause 20s intensity=rest\n\n- lockeres Schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\n- Kraul, ggf. Kr-Arme mit Pullbuoy | Intensität GA1 | RPE 3-4/10 400 meters\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3300,
+  "duration_minutes": null,
+  "generated_distance_m": 3300,
+  "goals": [],
+  "id": "docswim-special-trainings-set-von-legende-mark-spitz-25m",
+  "name": "Special: „Special“: Trainings-Set von Legende Mark Spitz, Umfang: 3.300 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2017/06/24/trainingsplan-special-trainings-set-von-legende-mark-spitz/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

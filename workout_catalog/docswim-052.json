@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2018/07/02/trainingsplan-52-pausen-diebe-und-zeitgeschenke-3-100-meter/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 8x\n- Im Wechsel: / 50‑m Arme – 35‑m GA1 + 15‑m beschleun. / 50‑m Beine – 35‑m GA1 + 15‑m beschleun. | RPE nach Vorgabe 50 meters\n\nSerie 3 4x\n- Tempovariationen: / 1.+ 2. 15‑m Spurt + 70‑m locker + 15‑m Spurt / 3.+4. 40‑m GA1 + 20‑m Wendenspurt + / 40‑m GA1 | RPE 9-10/10 100 meters\n\nSerie 4 6x\n- Hauptlage gleichmäßiges Tempo / Pause reduzieren nach jeweils 2x100‑m | Intensität GA1 | RPE 3-4/10 100 meters\n- Serienpause 30s intensity=rest\n\n- locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 6 10x\n- Hauptlage gleichmäßiges Tempo / Pause reduzieren nach jeweils 2x50‑m | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 40s intensity=rest\n\n- locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 8 6x\n- Kraul-Arme „bester Schnitt“ / Pause verlängern nach jeweils 2x100‑m | Intensität GA2 | RPE 7-8/10 100 meters\n- Serienpause 10s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3100,
   "duration_minutes": null,
+  "generated_distance_m": 3100,
   "goals": [],
   "id": "docswim-052",
-  "name": "#52: Die 2 Top-Effekte der Pausen-Variation, 3.100m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#52: Die 2 Top-Effekte der Pausen-Variation, Umfang: 3.100 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2018/07/02/trainingsplan-52-pausen-diebe-und-zeitgeschenke-3-100-meter/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

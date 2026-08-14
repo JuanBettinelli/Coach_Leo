@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2019/05/27/trainingsplan-92-der-anti-stagnations-plan-3-000-meter/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 6x\n- 25‑m Kraul-Abschlag progressiv beschl. + / 25‑m Kraul mit guter Technik!+ | Intensität GA1 | RPE 3-4/10 50 meters drill\n- Serienpause 30s intensity=rest\n\nSerie 3 3x\n- 15‑m Spurt + 70‑m locker + 15‑m Spurt / HAUPTSERIE 1 | Intensität S | RPE 9-10/10 100 meters\n- Serienpause 50s intensity=rest\n\nSerie 4 4x\n- 50‑m GA1 – 10‑s. Pause – 15‑m S + / 35‑m locker schwimmen | Intensität GA1+S | RPE 3-4/10 100 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause / HAUPTSERIE 2 | RPE 1-2/10 100 meters\n\nSerie 6 8x\n- 35‑m GA2 + 15‑m Locker schwimmen | Intensität GA2 | RPE 7-8/10 50 meters\n- Serienpause 15s intensity=rest\n\n- Locker schwimmen als aktive Pause / HAUPTSERIE 3 | RPE 1-2/10 100 meters\n\nSerie 8 8x\n- Jeweils 1.-3. und 5.-7. Negative Split, d.h. / die zweiten 25‑m beschleunigt und der / 4. und 8. „so schnell wie möglich“ / Zwischen 4. und 5. Extrapause: 60‑s. / HAUPTSERIE 4 | Intensität SA | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 9 4x\n- Kurzflossen + ggf. Paddles: Negative / Split, d.h. die zweiten 50‑m schneller | Intensität GA1-2 | RPE 5-7/10 100 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\n- Ausschwimmen | RPE 1-2/10 300 meters intensity=cooldown",
   "distance_m": 3000,
   "duration_minutes": null,
+  "generated_distance_m": 3000,
   "goals": [],
   "id": "docswim-092",
-  "name": "#92: Der ANTI-STAGNATIONS-Plan, 3.000m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#92: Der ANTI-STAGNATIONS-PLAN, Umfang: 3.000 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2019/05/27/trainingsplan-92-der-anti-stagnations-plan-3-000-meter/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

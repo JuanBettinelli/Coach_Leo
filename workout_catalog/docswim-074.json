@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2019/01/14/trainingsplan-74-dynamische-renngestaltung-verbessern-3-400-meter/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | Intensität GA1 | RPE 3-4/10 300 meters intensity=warmup\n\nSerie 2 8x\n- Je 2x50‑m: Kraul / alles außer Kraul / / TÜ beliebig / Wassergefühl-Übung | Intensität GA1 | RPE 3-4/10 50 meters drill\n- Serienpause 20s intensity=rest\n\nSerie 3 4x\n- 15‑m Delfin-Kicks in Rückenlage sehr / dynamisch + 35‑m beliebig | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 20s intensity=rest\n\nSerie 4 4x\n- 25‑m Beine-Sprint + 75‑m Arme locker / mit Brett zwischen den Beinen | Intensität S/GA1 | RPE 9-10/10 100 meters\n- Serienpause 20s intensity=rest\n\n- Locker schwimmen | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 6 8x\n- Dynamische Steigerungen á je 2x100‑m: / 1.+2. = 15‑m Spurt + 85‑m Locker / GA1 / 3.+4. = 25‑m Spurt + 75‑m Locker / GA1 / 5.+6. = 35‑m Spurt + 65‑m Locker / GA1 / 7.+8. = 50‑m Spurt + 50‑m Locker / GA1 | Intensität S+GA1 | RPE 9-10/10 100 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 8 8x\n- Dynamische Steigerungen á je 2x100‑m: / 1.+2. = 85‑m GA1 + 15‑m Spurt / 3.+4. = 75‑m GA1 + 25‑m Spurt / 5+6. = 65‑m GA1 + 35‑m Spurt / 7.+8. = 50‑m GA1 + 50‑m Spurt | Intensität GA1+S | RPE 9-10/10 100 meters\n- Serienpause 30s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 300 meters intensity=cooldown",
   "distance_m": 3400,
   "duration_minutes": null,
+  "generated_distance_m": 3400,
   "goals": [],
   "id": "docswim-074",
-  "name": "#74: Dynamische RENNGESTALTUNG, 3.400m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#74: Dynamische Renngestaltung verbessern, Umfang: 3.400 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2019/01/14/trainingsplan-74-dynamische-renngestaltung-verbessern-3-400-meter/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 6x\n- 25‑m Kraul-Abschlag Faust + 25‑m ganze / Lage auf Technik | Intensität TÜ | RPE 2-3/10 50 meters drill\n\nSerie 3 3x\n- Chaos-Lagen, Reihenfolge wechseln | Intensität GA1 | RPE 3-4/10 100 meters\n\nSerie 4 2x\n- 15‑m Beine-Spurt + 35‑m locker + / 15‑m ganze Lage „hochfrequent + 35‑m / locker + 15‑m HSA Spurt + 35‑m locker | Intensität S | RPE 9-10/10 150 meters\n\nSerie 5 2x\n- HAUPTSERIE 1 / 4x50‑m „Voll“, Pause: 10‑s / Start im Idealfall vom Startblock! / Locker schwimmen als aktive Pause | RPE 9-10/10 500 meters\n\nSerie 6 6x\n- HAUPTSERIE 2 / 25‑m Spurt + 75‑m locker schwimmen als / aktive Erholung | RPE 9-10/10 100 meters\n- Serienpause 75s intensity=rest\n\n- VOLL! | Intensität WSA | RPE 9-10/10 100 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 300 meters intensity=cooldown",
+  "distance_m": 3100,
+  "duration_minutes": null,
+  "generated_distance_m": 3100,
+  "goals": [],
+  "id": "docswim-122-25m",
+  "name": "#122: ANAEROBES Training + SCHNELLIGKEIT, Umfang: 3.100 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2020/08/17/trainingsplan-122-stehvermoegen-tempo-halten-3-100-meter/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

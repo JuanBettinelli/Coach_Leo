@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 4x\n- Kraul pro Bahn Züge reduzieren | Intensität GA1 | RPE 3-4/10 75 meters\n- Serienpause 30s intensity=rest\n\nSerie 3 4x\n- HSA: 25‑m Beine + 25‑m TÜ + 25‑m HSA | Intensität GA1 | RPE 3-4/10 75 meters drill\n- Serienpause 30s intensity=rest\n\nSerie 4 4x\n- Block á 500‑m-Intervall-Set + 100‑m locker / 1. Hauptschwimmart HSA / 2. Beinarbeit / 3. Kraul-Arme / 4. Haupt- oder Nebenschwimmart / 500‑m-Intervall-Set-Muster / 4x25‑m / 2x50‑m / 1x100‑m / 2x50‑m / 4x25‑m | Intensität GA2 | RPE 7-8/10 600 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3400,
+  "duration_minutes": null,
+  "generated_distance_m": 3400,
+  "goals": [],
+  "id": "docswim-076-25m",
+  "name": "#76: Power-Kurzbahn-Training, Umfang: 3.400 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2019/01/28/trainingsplan-76-power-kurzbahn-training-3-400-meter/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

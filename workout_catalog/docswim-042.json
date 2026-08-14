@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2018/04/23/trainingsplan-42-tuning-der-wasserlage-3-600-meter/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 6x\n- 25‑m TÜ + 25‑m ganze Lage auf Technik | Intensität GA1 | RPE 3-4/10 50 meters drill\n\nSerie 3 8x\n- 25‑m Rücken mit betont langsamer Über- / wasserphase + 25‑m Kraul + 25‑m Kraul mit / betont langsamer Überwasserphase + / 25‑m Rücken | Intensität GA 1-2 | RPE 5-7/10 100 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 5 5x\n- jeweils: 75-90‑m Kraul + 25-10‑m Delphin | Intensität GA 1-2 | RPE 5-7/10 200 meters\n- Serienpause 45s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 7 8x\n- Kurzflossen: Rücken- oder Delphin-Beine / + 25‑m Kraul mit Endbeschleunigung / auf den letzten 7-10 Metern | Intensität GA 1-2 | RPE 5-7/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 9 4x\n- 15-25‑m Delphin + 85-75‑m Kraul, optional / mit Endbeschleunigung, optional mit / Kurzflossen | Intensität GA1-2 | RPE 5-7/10 100 meters\n- Serienpause 30s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3600,
   "duration_minutes": null,
+  "generated_distance_m": 3600,
   "goals": [],
   "id": "docswim-042",
-  "name": "#42: Wasserlage verbessern!, 3.600m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#42: TUNING DER WASSERLAGE, Umfang: 3.600 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2018/04/23/trainingsplan-42-tuning-der-wasserlage-3-600-meter/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

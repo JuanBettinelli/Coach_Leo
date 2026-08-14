@@ -1,18 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2018/03/19/trainingsplan-37-16x-sprinten-zum-tempoaufbau-3-100-meter/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 6x\n- 25‑m Wassergefühl-Übungen (Faust, ge- / spreizte Finger o.ä.) + 25‑m auf Technik | RPE 2-3/10 50 meters drill\n\nSerie 3 2x\n- 50‑m Beine mit Beschleunigung auf den / letzten 5‑m + 100‑m Lagen ggf. Kr statt / Delfin | RPE nach Vorgabe 150 meters\n\nSerie 4 6x\n- Übergangs-Training: Abstoss + Beine + / Übergang in ganze Lsge bis 25‑m schnell / Rest auf 50‑m locker zu Ende | RPE 1-2/10 50 meters\n\nSerie 5 8x\n- Je 4×100‑m: / 15‑m Spurt + 85‑m locker / 25‑m Spurt + 75‑m locker | RPE 9-10/10 100 meters\n- Serienpause 60s intensity=rest\n\n- locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 7 8x\n- Je 4x 100‑m: / Je: 40‑m Kraul GA1 + 20‑m Spurt „um die / Wende“ + 40‑m Kraul GA1 / Je: 75‑m Kraul GA1 + Abtauchen und Ab- / stoss vom Beckenboden + 20‑m HSA mit / Endbeschleunigung | RPE 9-10/10 100 meters\n- Serienpause 60s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 300 meters intensity=cooldown",
   "distance_m": 3100,
   "duration_minutes": null,
+  "generated_distance_m": 3100,
   "goals": [],
   "id": "docswim-037",
-  "name": "#37: Tempoaufbau mit 16x Sprinten, 3.100m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#37: 16x SPRINTEN zum TEMPOAUFBAU, Umfang: 3.100 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2018/03/19/trainingsplan-37-16x-sprinten-zum-tempoaufbau-3-100-meter/",
   "tags": [
     "docswim",
-    "speed",
-    "sprint",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

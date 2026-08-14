@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2019/06/10/trainingsplan-94-schwimm-training-fuer-triathlon-freiwasser-3-100m/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 4x\n- 50‑m Kraul 1-armig mit Stützarm + 50‑m / Kraul 1-armig mit angelegtem Arm + / 50‑m Kraul leicht beschleunigt | Intensität GA1 | RPE 3-4/10 150 meters drill\n\nSerie 3 10x\n- 10‑m Beine-Sprint ohne Wandabstoß + / 25‑m Kraul-Sprint + 15‑m locker beliebig | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 50s intensity=rest\n\n- Locker schwimmen als aktive Pause / HAUPTSERIE | RPE 1-2/10 100 meters\n\nSerie 5 4x\n- Kraul GA1 + Serienpause: 60‑s | Intensität GA1 | RPE 3-4/10 100 meters\n- Serienpause 30s intensity=rest\n\nSerie 6 3x\n- Kraul GA1-2 + Serienpause: 60‑s. | Intensität GA1-2 | RPE 5-7/10 100 meters\n- Serienpause 40s intensity=rest\n\nSerie 7 2x\n- Kraul GA2 + Serienpause: 120‑s. (!) | Intensität GA2 | RPE 7-8/10 100 meters\n- Serienpause 50s intensity=rest\n\n- VOLL | Intensität WA | RPE 9-10/10 100 meters\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\n- Kraul GA1 ggf. Paddles/Fingerpaddles / Atemrhyhtmus: 3er-/5er-Zug oder 2er-/4er- / Zug in der Dauerabfolge zzgl. aus jeder / 50‑m-Wende heraus 6 Züge Spurt | Intensität GA1 | RPE 9-10/10 400 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3100,
   "duration_minutes": null,
+  "generated_distance_m": 3100,
   "goals": [],
   "id": "docswim-094",
-  "name": "#94: Der optimale Plan für TRIATHLETEN und ALLE ANDEREN!, 3.100m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#94: Renn-Spezifik für TRIATHLON & FREIWASSER, Umfang: 3.100 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2019/06/10/trainingsplan-94-schwimm-training-fuer-triathlon-freiwasser-3-100m/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

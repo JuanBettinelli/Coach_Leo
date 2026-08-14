@@ -1,16 +1,20 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2018/09/10/trainingsplan-60-anaerobes-training-mit-50er-serien-3-200-meter/",
-  "distance_m": 3000,
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 4x\n- 50‑m Beine mit leichter Endbeschleunig. + / 50‑m Kraul + 25‑m TÜ Hauptlage + 25‑m / Hauptlage mit leichter Endbeschleunig. / 3x HAUPTSERIE: | Intensität TÜ / S | RPE 2-3/10 150 meters drill\n- Serienpause 38s intensity=rest\n\nSerie 3 3x\n- Jeweils 5x100‑m wie unten + / 200‑m locker schwimmen als aktive Pause: / 1. Durchgang: Hauptlage / 2. Durchgang: Kraul-Arme oder Paddles / 3. Durchgang: Belieb. (Beine, Nebenl.) | RPE 1-2/10 700 meters\n\nSerie 4 5x\n- Jeweils 5x100‑m wie folgt: / 50‑m GA2/WA (Optional vom Startblock) / 50‑m locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n- Serienpause 75s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 200 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 300 meters intensity=cooldown",
+  "distance_m": 3200,
   "duration_minutes": null,
+  "generated_distance_m": 3900,
   "goals": [],
   "id": "docswim-060",
-  "name": "#60: Laktat Royal, das anaerobe Trainingsprogramm, 3.000m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#60: Anaerobes Training mit 15x50m, Umfang: 3.200 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 3900m, while the source declares 3200m; complex alternatives or implicit repeats may require manual normalization.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2018/09/10/trainingsplan-60-anaerobes-training-mit-50er-serien-3-200-meter/",
   "tags": [
     "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

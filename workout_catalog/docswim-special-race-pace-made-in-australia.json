@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 300 meters intensity=warmup\n\n- TÜ (max. 2 Übungen) | RPE 2-3/10 200 meters drill\n\n- Lagen ggf. ohne Del | RPE nach Vorgabe 100 meters\n\nSerie 4 4x\n- 1. 25 GA2 HSA + 175 Kraul GA1 / 2. 50 GA2 HSA + 150 Kraul GA1 / 3. 75 GA2 HSA + 125 Kraul GA1 / 4. 100 GA2 HSA + 100 Kraul GA1 | RPE nach Vorgabe 200 meters\n- Serienpause 40s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 6 12x\n- 1. 25‑m GA2 HSA + 75‑m Kraul GA1 / 2. 50‑m GA2 HSA + 50‑m Kraul GA1 / 3. 25‑m GA2 HSA + 25‑m Kraul GA1 + / 25‑m GA2 HSA + 25‑m Kraul GA1 / 4. ReKom Kraul | RPE nach Vorgabe 100 meters\n- Serienpause 40s intensity=rest\n\n- Locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 8 6x\n- Kraul lange Züge, / so wenig Atemzüge wie möglich | RPE nach Vorgabe 50 meters\n- Serienpause 60s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3300,
+  "duration_minutes": null,
+  "generated_distance_m": 3300,
+  "goals": [],
+  "id": "docswim-special-race-pace-made-in-australia",
+  "name": "Special: „Special“: Race Pace made in Australia, Umfang: 3.300 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2017/06/25/trainingsplan-special-race-pace-made-in-australia/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-50m",
+    "swim"
+  ],
+  "type": "Swim"
+}

@@ -1,18 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2017/09/04/trainingsplan-09-tempowechsel-training-3-500m/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\n- 50‑m Beine + 100‑m Lagen mit Kraul | RPE nach Vorgabe 300 meters\n\nSerie 3 4x\n- statt Delphin (2 Durchgänge) / Start-Training mit Übergang und 15‑m Sprint / + locker schwimmen + 10-Meter- / Anschlagsprint | RPE 9-10/10 100 meters\n- Serienpause 60s intensity=rest\n\nSerie 4 2x\n- 100‑m Kraul GA1 + 25‑m HSA GA2 | RPE nach Vorgabe 500 meters\n- Serienpause 60s intensity=rest\n\nSerie 5 2x\n- Kraul GA1 aus jeder 50‑m-Wende / 8 Züge schnell ohne Atmung | RPE nach Vorgabe 400 meters\n- Serienpause 60s intensity=rest\n\nSerie 6 2x\n- Je: 75‑m Kraul GA1 + 25‑m HSA Tempo- / aufbau mit 10‑m-Anschlagsprint | RPE nach Vorgabe 300 meters\n- Serienpause 60s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3500,
   "duration_minutes": null,
+  "generated_distance_m": 3500,
   "goals": [],
   "id": "docswim-009",
-  "name": "#09: Tempowechsel & Fahrtspiele (S, GA2), Umfang: 3.500 Meter",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#09: Tempowechsel-Training, Umfang: 3.500 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2017/09/04/trainingsplan-09-tempowechsel-training-3-500m/",
   "tags": [
     "docswim",
-    "ga2",
-    "speed",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

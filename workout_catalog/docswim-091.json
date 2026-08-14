@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2019/05/20/trainingsplan-91-accepted-delfin-challenge-800-meter-3-100-meter/",
-  "distance_m": null,
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | Intensität GA1 | RPE 3-4/10 200 meters intensity=warmup\n\nSerie 2 6x\n- Alles außer Delphin im 25er-Wechsel / HAUPTSERIE 1 | Intensität GA1 | RPE 3-4/10 50 meters\n\nSerie 3 4x\n- 15‑m Delphin + 35‑m locker | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 38s intensity=rest\n\nSerie 4 8x\n- 25‑m Delphin + 25‑m locker | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 38s intensity=rest\n\n- Locker schwimmen als aktive Pause / HAUPTSERIE 2 | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 6 5x\n- Lagen | Intensität GA1-2 | RPE 5-7/10 100 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause / HAUPTSERIE 3 | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 8 9x\n- 15-25-35‑m Delphin + Rest locker | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause / HAUPTSERIE 4 | Intensität ReKom | RPE 1-2/10 150 meters\n\n- 2 Durchgänge á jeweils 100‑m + 3x50‑m: / 100‑m: Lagen / 3x50‑m: 25‑m Delphin + locker | Intensität GA1/S | RPE 3-4/10 500 meters\n- Pause 30s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3100,
   "duration_minutes": null,
+  "generated_distance_m": 3100,
   "goals": [],
   "id": "docswim-091",
-  "name": "#91: CHALLENGE: 800 Meter Delfin in einer Trainingseinheit!",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#91: Accepted? DELFIN-CHALLENGE 800 Meter, Umfang: 3.100 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2019/05/20/trainingsplan-91-accepted-delfin-challenge-800-meter-3-100-meter/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

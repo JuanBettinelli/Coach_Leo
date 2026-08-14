@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 4x\n- 25‑m HSA-TÜ (viermal dieselbe Übung) + / 25‑m HSA | Intensität Ein | RPE 2-3/10 50 meters drill\n- Serienpause 30s intensity=rest\n\nSerie 3 2x\n- 25‑m Spurt Vmax + 75‑m lockeres schwimmen | Intensität S | RPE 9-10/10 100 meters\n- Serienpause 38s intensity=rest\n\nSerie 4 4x\n- 25‑m Delfin-TÜ + 25‑m Delfin | Intensität TÜ | RPE 2-3/10 50 meters drill\n- Serienpause 20s intensity=rest\n\nSerie 5 8x\n- HSA mit kleiner werdenden Pausen / nach jeweils 2x50‑m; / 1.-2. = 40‑s Pause / 3.-4. = 30‑s Pause / 5.-6. = 20‑s Pause / 7.-8. = 10‑s Pause | Intensität GA2 | RPE 7-8/10 50 meters\n\n- lockeres schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 7 8x\n- HSA mit größer werdenden Pausen / nach jeweils 2x50‑m: / 1.-2. = 10‑s Pause / 3.-4. = 20‑s Pause / 5.-6. = 30‑s Pause / 7.-8. = 40‑s Pause | Intensität GA2 | RPE 7-8/10 50 meters\n\n- lockeres schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\n- Spurt „all out“ – im Idealfall vom Startblock / mit Zeitmessung | Intensität SA | RPE 9-10/10 50 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 150 meters intensity=cooldown",
+  "distance_m": 2000,
+  "duration_minutes": null,
+  "generated_distance_m": 2000,
+  "goals": [],
+  "id": "docswim-030-25m",
+  "name": "#30: CLEVER & SMART trainieren, Umfang: 2.000 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2018/01/29/trainingsplan-30-pausenkiller-programm-2-000-meter/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

@@ -1,0 +1,21 @@
+{
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 4x\n- 15‑m Beine + 20‑m TÜ + 15‑m ganze Lage | Intensität TÜ | RPE 2-3/10 50 meters drill\n- Serienpause 20s intensity=rest\n\n- Technik beliebig mit Kurzflossen | Intensität TÜ | RPE 2-3/10 200 meters drill\n\nSerie 4 4x\n- 15‑m Beine Sprint + 20‑m locker + 15‑m / Anschlag-Sprint | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 5 4x\n- 25‑m Spurt + 75‑m locker | Intensität S | RPE 9-10/10 100 meters\n- Serienpause 30s intensity=rest\n\n- HAUPTSERIE 3 DURCHGÄNGE à / Kraul GA1 gleichmäßig inkl. leichter / Atemmangel vor jeder 50‑m-Wende | Intensität GA1 | RPE 3-4/10 300 meters\n- Pause 25s intensity=rest\n\n- Kraul GA1 mit Pullbuoy 3/5er oder 2/4er- / Zug ggf. auch mit Kurzflossen statt PB | Intensität GA1 | RPE 3-4/10 200 meters\n- Pause 25s intensity=rest\n\nSerie 8 2x\n- Strecke ohne Atmung steigern | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 45s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3200,
+  "duration_minutes": null,
+  "generated_distance_m": 2000,
+  "goals": [],
+  "id": "docswim-161-25m",
+  "name": "#161: Kompatibel effizient S + GA1 trainieren, Umfang: 3.200 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 2000m, while the source declares 3200m; complex alternatives or implicit repeats may require manual normalization.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2024/09/02/trainingsplan-161-kompatibel-effizient-s-ga1-trainieren-3-200m/",
+  "tags": [
+    "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

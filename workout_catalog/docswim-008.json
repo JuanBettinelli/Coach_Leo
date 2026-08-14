@@ -1,18 +1,20 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2017/08/28/trainingsplan-08-atemmangel-training-3-000m/",
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 300 meters intensity=warmup\n\n- 25‑m TÜ + 25‑m leichte Atemmangelübungen / + 25‑m ganze Lage + 25‑m leichte Atem- / übungen | RPE 2-3/10 400 meters drill\n\n- Je: 25‑m Beine mit wenig Atemzügen + 50‑m / Kraul-Arme (Brett zw. die Beine) im 4er / oder 5er-Zug | Intensität GA1 | RPE 3-4/10 300 meters\n\nSerie 4 4x\n- 25‑m Kraul möglichst ohne atmen + 25‑m / locker beleibig ReKom | RPE 1-2/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 5 8x\n- 15‑m tauchen + 10‑m beliebige Lage schnell + / 25‑m locker ReKom | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\n- locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 7 8x\n- Kraul GA1 jeweils 10‑m ohne Atmung nach / dem Abstoss + 5‑m vor/und 5‑m nach der / Wende ohne Atmung (= 10‑m) + die letzten / 5‑m vor dem Anschlag ohne Atmung | Intensität GA1 | RPE 3-4/10 100 meters\n- Serienpause 50s intensity=rest\n\n- locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\n- Kraul GA1 mit Pullbuoy, Atemrhythm. / 3/5/3/7er oder 2/4/2/6er-Zug hintereinan. | RPE nach Vorgabe 400 meters\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3000,
   "duration_minutes": null,
+  "generated_distance_m": 3200,
   "goals": [],
   "id": "docswim-008",
-  "name": "#08: Atemmangel-Training (GA1), Umfang: 3.000 Meter",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#08: Atemmangel-Training, Umfang: 3.000 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 3200m, while the source declares 3000m; complex alternatives or implicit repeats may require manual normalization.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2017/08/28/trainingsplan-08-atemmangel-training-3-000m/",
   "tags": [
-    "breathing",
     "docswim",
-    "ga1",
+    "needs-review",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

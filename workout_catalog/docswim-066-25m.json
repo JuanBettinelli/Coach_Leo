@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen / Wettkampf-Einschw. | Intensität GA1 | RPE 3-4/10 800 meters intensity=warmup\n\nSerie 2 2x\n- 25‑m Spurt + 75‑m locker schwimmen / Hauptserie 1 / Jeweils jede 200‑m in der Abfolge | Intensität S | RPE 9-10/10 100 meters\n- Serienpause 50s intensity=rest\n\nSerie 3 4x\n- 75‑m HSA voll + 40‑s Pause / 50‑m HSA voll + 30‑s Pause / 50‑m HSA voll + 20‑s Pause / 25‑m HSA voll | Intensität WA | RPE 9-10/10 200 meters\n- Serienpause 90s intensity=rest\n\n- Lockeres Schwimmen als aktive Pause / Hauptserie 2 | Intensität ReKom | RPE 1-2/10 200 meters\n\nSerie 5 4x\n- Jeweils jede 300‑m in der Abfolge / 75‑m WA + 40‑s Pause / 50‑m GA1 bis ReKom aktive Pause / 50‑m WA + 30‑s Pause / 50‑m GA1 bis ReKom aktive Pause / 25‑m WA + 20‑s Pause / 50‑m GA1 bis ReKom aktive Pause | RPE nach Vorgabe 300 meters\n- Serienpause 90s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3400,
+  "duration_minutes": null,
+  "generated_distance_m": 3400,
+  "goals": [],
+  "id": "docswim-066-25m",
+  "name": "#66: Weltklasse-Test-Serie, Umfang: 3.400 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2018/11/05/trainingsplan-66-weltklasse-test-serie-3-400-meter/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

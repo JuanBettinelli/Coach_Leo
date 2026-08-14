@@ -1,17 +1,20 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2024/11/04/trainingsplan-163-intensives-race-pace-training-3-000m/",
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 4x\n- Kurzflossen: 25‑m Beine schnell + 50‑m / TÜ + 50‑m ganze Lage + Wenden-Spurt | Intensität TÜ/S | RPE 9-10/10 125 meters drill\n- Serienpause 20s intensity=rest\n\n- 2 DURCHGÄNGE á 200‑m / Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 4 4x\n- 2 DURCHGÄNGE á 700‑m / Race Pace (100‑m Bestzeit :4 = Zielzeit/25‑m) | Intensität RacePace | RPE nach Vorgabe 25 meters\n- Serienpause 30s intensity=rest\n\n- „so schnell wie es geht“ | Intensität WSA | RPE 9-10/10 50 meters\n- Pause 45s intensity=rest\n\nSerie 6 3x\n- Schwimmen nach Vorgabe | Intensität RacePace | RPE nach Vorgabe 25 meters\n- Serienpause 30s intensity=rest\n\n- Schwimmen nach Vorgabe | Intensität WSA | RPE 9-10/10 50 meters\n- Pause 45s intensity=rest\n\nSerie 8 2x\n- Optional können die Durchgänge | Intensität RacePace | RPE nach Vorgabe 25 meters\n- Serienpause 30s intensity=rest\n\n- auch mit Kurzflossen als Hyperspeed | Intensität WSA | RPE 9-10/10 50 meters\n- Pause 45s intensity=rest\n\n- geschwommen werden. | Intensität RacePace | RPE nach Vorgabe 25 meters\n- Pause 30s intensity=rest\n\n- Schwimmen nach Vorgabe | Intensität WSA | RPE 9-10/10 50 meters\n- Pause 45s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 250 meters\n- Pause 30s intensity=rest\n\nSerie 13 6x\n- Atem-Reduktion 3/2/1(0)x atmen pro 25‑m | Intensität Atmung | RPE nach Vorgabe 25 meters\n- Serienpause 30s intensity=rest\n\n- „so schnell wie es geht“ | Intensität WSA | RPE 9-10/10 50 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 300 meters intensity=cooldown",
   "distance_m": 3000,
   "duration_minutes": null,
+  "generated_distance_m": 2000,
   "goals": [],
   "id": "docswim-163",
-  "name": "#163: RACE-PACE-TRAINING auf der Kurzbahn, 3.000m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#163: Intensives Race-Pace-Training, Umfang: 3.000 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 2000m, while the source declares 3000m; complex alternatives or implicit repeats may require manual normalization.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2024/11/04/trainingsplan-163-intensives-race-pace-training-3-000m/",
   "tags": [
     "docswim",
-    "race-preparation",
+    "needs-review",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

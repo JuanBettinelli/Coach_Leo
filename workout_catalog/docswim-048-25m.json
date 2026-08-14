@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 4x\n- 25‑m Beine + 25‑m ganze Lage + 25‑m / Technische Übung + 25‑m ganze Lage | Intensität GA1 | RPE 3-4/10 100 meters drill\n- Serienpause 30s intensity=rest\n\nSerie 3 6x\n- Mini-Max, bevorzugt in Kraul / Optimum aus Zeit + Zugzahl erzeugen / Schnelligkeits-Serie | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 4 6x\n- Tempospiele: 15‑m Wasserstart + 35‑m / locker schwimmen | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 40s intensity=rest\n\nSerie 5 4x\n- 25‑m Spurt mit Zeitnahme + 75‑m locker | Intensität S | RPE 9-10/10 100 meters\n- Serienpause 60s intensity=rest\n\nSerie 6 4x\n- Grundlagen-Ausdauer-Serie: / 1. Jeweils 75‑m Kraul + 25‑m andere Lage / 2. Lagen in beliebiger Aufteilung / 3. Kraul mit Schwimmerschnorchel / 4. 50‑m Kraul + 50‑m Hauptlage | Intensität GA1 | RPE 3-4/10 300 meters\n- Serienpause 50s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3000,
+  "duration_minutes": null,
+  "generated_distance_m": 3000,
+  "goals": [],
+  "id": "docswim-048-25m",
+  "name": "#48: SUPER-MIX Schnelligkeit + Ausdauer, Umfang: 3.000 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2018/06/04/trainingsplan-48-schnell-ausdauernd-kompatibel-trainieren-3-000-meter/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

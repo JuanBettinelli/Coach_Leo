@@ -1,17 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/2026/05/21/trainingsplan-182-speed-der-tempo-trainingsplan-3-000m/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen mit Kurzflossen / zum Ende hin leichte Beschleunigungen | RPE nach Vorgabe 400 meters intensity=warmup\n\nSerie 2 4x\n- 25‑m „easy Speed“ + 25‑m locker (Floss) | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 25s intensity=rest\n\nSerie 3 4x\n- Beliebige Übungen zum Wassergefühl / HAUPTSERIE 1 | Intensität T | RPE 2-3/10 50 meters\n- Serienpause 25s intensity=rest\n\nSerie 4 4x\n- 35‑m VOLL mit Kurzflossen + 65‑m locker | Intensität S | RPE 9-10/10 100 meters\n- Serienpause 50s intensity=rest\n\n- Locker schwimmen / HAUPTSERIE 2 (50er im Wechsel) | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 6 8x\n- 50‑m: 15‑m Spurt + 35‑m locker / 50‑m: 25‑m Spurt + 25‑m locker | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 60s intensity=rest\n\n- Locker schwimmen / HAUPTSERIE 3 | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 8 4x\n- 50‑m GA1 auf Technik + 10‑s. Pause + / 25‑m „VOLL“ + 25‑m locker / HAUPTSERIE 4 | Intensität GA1 | RPE 9-10/10 100 meters drill\n- Serienpause 50s intensity=rest\n\nSerie 9 4x\n- 25‑m Spurt „Overload“ + 50‑m locker / 25‑m Spurt „Overload“ Anschlagspurt | Intensität S | RPE 9-10/10 100 meters\n- Serienpause 60s intensity=rest\n\n- sehr lockeres Schwimmen als Pause | Intensität ReKom | RPE 1-2/10 50 meters\n\n- Spurt „Voll“ (Idealerweise vom Startblock) | Intensität S | RPE 9-10/10 25 meters\n\n- Ausschwimmen (Option: Kurzflossen) | Intensität ReKom | RPE 1-2/10 325 meters intensity=cooldown",
   "distance_m": 3000,
   "duration_minutes": null,
+  "generated_distance_m": 3000,
   "goals": [],
   "id": "docswim-182",
-  "name": "#182: SPEED- und TEMPO-TRAININGSPLAN, 3.000m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#182: SPEED – der TEMPO-Trainingsplan, Umfang: 3.000 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/2026/05/21/trainingsplan-182-speed-der-tempo-trainingsplan-3-000m/",
   "tags": [
     "docswim",
-    "speed",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

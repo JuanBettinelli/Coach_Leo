@@ -1,16 +1,20 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/2026/07/23/trainingsplan-185-das-pausen-biest-1-500-meter/",
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 6x\n- Aktivierungen, z.B. 15‑m- oder 25‑m-Sprints + locker schwimmen / HAUPTSERIE | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 3 4x\n- 2 DURCHGÄNGE à 500‑m / Gleichmäßig, 4x dieselbe Zeit + 30‑s Extrapause | Intensität GA1-2 | RPE 5-7/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 4 2x\n- Gleichmäßig, 2x dieselbe Zeit + 60‑s Extrapause | Intensität GA2 | RPE 7-8/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 5 2x\n- VOLL! So schnell wie es geht! | Intensität SA | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause bzw. Ausschwimmen nach Durchgang Nr. 2 / + Ausschwimmen ggf. verlängern | RPE 1-2/10 100 meters intensity=cooldown",
   "distance_m": 1500,
   "duration_minutes": null,
+  "generated_distance_m": 1000,
   "goals": [],
   "id": "docswim-185",
-  "name": "#185: Das 1.500-METER-PAUSEN-BIEST – kurz & hart, 1.500m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#185: Das ultimative PAUSEN-BIEST, Umfang: 1.500 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 1000m, while the source declares 1500m; complex alternatives or implicit repeats may require manual normalization.",
   "schema_version": 1,
   "source_url": "https://docswim.de/2026/07/23/trainingsplan-185-das-pausen-biest-1-500-meter/",
   "tags": [
     "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

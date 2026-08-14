@@ -1,18 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/2026/06/11/trainingsplan-183-ausdauer-tempo-widerstandskraft-entwickeln-3-300m/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 2x\n- 50‑m Beine + 50‑m TÜ + 50‑m progress. | Intensität GA1 | RPE 3-4/10 150 meters drill\n- Serienpause 35s intensity=rest\n\nSerie 3 3x\n- Lagen in beliebiger Reihenfolge | Intensität GA1 | RPE 3-4/10 100 meters\n- Serienpause 25s intensity=rest\n\nSerie 4 6x\n- Technik-/Tempo-Aufgaben beliebig / HAUPTSERIE (FREISTIL) | Intensität T/S | RPE 2-3/10 50 meters drill\n- Serienpause 25s intensity=rest\n\nSerie 5 4x\n- Gesteigerte Serie (pro 400‑m schneller) / Abgangszeit = 90‑s. über Bestzeit | Intensität GA1 | RPE 3-4/10 | Pause siehe 400 meters\n\n- Locker schwimmen | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 7 6x\n- Atemübungen / Strecke verlängern / ohne Atmung / Atemmangel u.ä. | Intensität Atmung | RPE nach Vorgabe 50 meters\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3300,
   "duration_minutes": null,
+  "generated_distance_m": 3300,
   "goals": [],
   "id": "docswim-183",
-  "name": "#183: AUSDAUER-PACING & Widerstandskraft verbessern, 3.300m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#183: AUSDAUER – Pacing & Widerstandskraft entwickeln, Umfang: 3.300 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/2026/06/11/trainingsplan-183-ausdauer-tempo-widerstandskraft-entwickeln-3-300m/",
   "tags": [
     "docswim",
-    "endurance",
-    "strength",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

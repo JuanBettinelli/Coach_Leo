@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2018/09/24/trainingsplan-62-athletik-plan-am-und-im-pool-3-000-meter/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 5x\n- Brust oder Rücken im beliebigen Wechsel | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 25s intensity=rest\n\nSerie 3 5x\n- Kraul Mini-Max / HAUPTSERIE 1 | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 25s intensity=rest\n\nSerie 4 6x\n- Vor dem Start am Beckenrand 8x aus / dem Ellenbogengelenk hochdrücken. / 25‑m GA2 HSA ohne Wandabstoss + / 25‑m locker beliebig + bei der 50‑m-Wende / 8x hochdrücken (s.o.) + 15‑m HSA Spurt / + 35‑m locker beliebig | Intensität GA2 | RPE 9-10/10 100 meters\n- Serienpause 35s intensity=rest\n\n- Lockeres Schwimmen als aktive Pause / HAUPTSERIE 2 | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 6 8x\n- 15‑m Brust-Arme mit Brett zwischen den / Beinen + 35‑m Beine progressiv | Intensität GA2 | RPE 7-8/10 50 meters\n- Serienpause 25s intensity=rest\n\n- Lockeres Schwimmen als aktive Pause / HAUPTSERIE 3 | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 8 8x\n- Im Wechsel jeweils + locker auf 50‑m / 15‑m Delphin mit Kraul-Beine + locker / 25‑m Delphin + locker | Intensität GA2 | RPE 7-8/10 50 meters\n- Serienpause 25s intensity=rest\n\n- Lockeres Schwimmen als aktive Pause / HAUPTSERIE 4 | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 10 16x\n- Intensität: bester Schnitt | Intensität Alternativ | RPE nach Vorgabe 25 meters\n- Serienpause 20s intensity=rest\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3000,
   "duration_minutes": null,
+  "generated_distance_m": 3000,
   "goals": [],
   "id": "docswim-062",
-  "name": "#62: Athletik im und am Pool, 3.000 Meter",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#62: Athletik am Pool und Routinen brechen, Umfang: 3.000 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2018/09/24/trainingsplan-62-athletik-plan-am-und-im-pool-3-000-meter/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2019/02/11/trainingsplan-78-polarized-training-der-trainingsplan-3-100-meter/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 4x\n- Lagen-Chaos, Lagen in falscher Reihenf. | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 3 4x\n- 25‑m Brust-Arme Kraul-Beine + 25‑m lock. | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 4 4x\n- 35‑m Kraul + 15‑m HSA Anschlagspurt | Intensität GA1/S | RPE 3-4/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 5 4x\n- 25‑m Spurt + 75‑m locker | Intensität S | RPE 9-10/10 100 meters\n- Serienpause 52s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 7 4x\n- HSA VOLL! Addition der Einzelzeiten! | Intensität WSA | RPE 9-10/10 50 meters\n- Serienpause 10s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 9 4x\n- 25‑m Spurt + 125‑m locker | Intensität S | RPE 9-10/10 150 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 11 4x\n- HSA VOLL! Addition der Einzelzeiten! | Intensität WSA | RPE 9-10/10 50 meters\n\n- Kraul mit Pullbuoy „easy going“ | Intensität GA1/ReKom | RPE 1-2/10 400 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3100,
   "duration_minutes": null,
+  "generated_distance_m": 3100,
   "goals": [],
   "id": "docswim-078",
-  "name": "#78: POLARIZED TRAINING SESSION, 3.100m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#78: Polarized Training, der Trainingsplan, Umfang: 3.100 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2019/02/11/trainingsplan-78-polarized-training-der-trainingsplan-3-100-meter/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

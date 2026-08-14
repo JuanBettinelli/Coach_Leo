@@ -1,17 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2023/01/16/trainingsplan-144-das-speed-training-von-adam-peaty-3-000m/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 6x\n- Kraul mit Schnorchel, Fokus: ruhige / Wasserlage! | Intensität GA1 / T | RPE 3-4/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 3 4x\n- 15‑m Spurt + 70‑m locker + 15‑m Spurt / HAUPTSERIE 1 | Intensität S | RPE 9-10/10 100 meters\n- Serienpause 50s intensity=rest\n\nSerie 4 16x\n- Jeweils im Wechsel: / a) 50‑m GA2 > WA / b) 50‑m locker schwimmen als aktive Pause | RPE 1-2/10 50 meters\n- Serienpause 60s intensity=rest\n\n- Locker schwimmen als aktive Pause / HAUPTSERIE 2 | Intensität ReKom | RPE 1-2/10 300 meters\n\nSerie 6 8x\n- Jeweils im Wechsel: / a) 75‑m GA2 > WA + 25‑m locker / b) 100‑m Locker schwimmen > aktive Pause | RPE 1-2/10 100 meters\n- Serienpause 60s intensity=rest\n\n- Ausschwimmen mit Kurzflossen | Intensität ReKom | RPE 1-2/10 400 meters intensity=cooldown",
   "distance_m": 3200,
   "duration_minutes": null,
+  "generated_distance_m": 3200,
   "goals": [],
   "id": "docswim-144",
-  "name": "#144: Das Olympiasieger-GA2-POWER-Set von ADAM PEATY, 3.200m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#144: Wettkampf-Training von Adam Peaty, Umfang: 3.200 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2023/01/16/trainingsplan-144-das-speed-training-von-adam-peaty-3-000m/",
   "tags": [
     "docswim",
-    "ga2",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

@@ -1,17 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/2026/04/29/trainingsplan-181/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 6x\n- jeweils 2x50‑m TÜ beliebig + 1x50‑m / 25‑m Transfer Supertechnik + 25‑m lock | Intensität T | RPE 2-3/10 50 meters drill\n\nSerie 3 6x\n- Tempospiele über jeweils 7 bis max. 15‑m / HAUPTSERIE 1 | Intensität S | RPE 9-10/10 50 meters\n\n- Negative Split, zweite 50‑m schneller | Intensität GA1-2 | RPE 5-7/10 100 meters\n- Pause 20s intensity=rest\n\n- Negative Split, zweite 100‑m schneller | Intensität GA1-2 | RPE 5-7/10 200 meters\n- Pause 30s intensity=rest\n\n- Negative Split, zweite 150‑m schneller | Intensität GA1-2 | RPE 5-7/10 300 meters\n- Pause 40s intensity=rest\n\n- Negative Split, zweite 200‑m schneller | Intensität GA1-2 | RPE 5-7/10 400 meters\n\n- Locker schwimmen als aktive Pause / HAUPTSERIE 2 | Intensität ReKom | RPE 1-2/10 200 meters\n\n- GA1 – 100‑m-Schnitt berechnen | Intensität GA1 | RPE 3-4/10 400 meters\n- Pause 40s intensity=rest\n\n- Schnitt aus 400‑m um 2‑s. steigern | Intensität GA1 | RPE 3-4/10 300 meters\n- Pause 30s intensity=rest\n\n- Schnitt aus 300‑m um 2‑s. steigern | Intensität GA1-2 | RPE 5-7/10 200 meters\n- Pause 20s intensity=rest\n\n- Schnitt aus 200‑m um 2‑s. steigern | Intensität GA1-2 | RPE 5-7/10 100 meters\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 3200,
   "duration_minutes": null,
+  "generated_distance_m": 3200,
   "goals": [],
   "id": "docswim-181",
-  "name": "#181: GA1-Training mit Zusatzeffekt , 3.200m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#181: GA1-Training mit wichtigem Zusatzeffekt, Umfang: 3.200 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/2026/04/29/trainingsplan-181/",
   "tags": [
     "docswim",
-    "ga1",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

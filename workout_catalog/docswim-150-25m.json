@@ -1,0 +1,21 @@
+{
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 25m\n\n- Einschwimmen / Mit Schwimmerschnorchel | RPE nach Vorgabe 200 meters intensity=warmup\n\n- Kraul ganz bewusst auf Technik | Intensität GA1/T | RPE 3-4/10 200 meters drill\n- Pause 30s intensity=rest\n\n- Kraul jeweils 35‑m Techn + 15‑m Tempo | Intensität T/S | RPE 2-3/10 150 meters drill\n- Pause 30s intensity=rest\n\n- Kraul Betonung Druckphase progressiv | Intensität T | RPE 2-3/10 100 meters\n- Pause 30s intensity=rest\n\n- „kontrolliert schnell“ mit optimaler Technik | Intensität GA1-2 | RPE 5-7/10 50 meters drill\n\nSerie 6 4x\n- 2 Durchgänge á 600‑m: / 25‑m Faust + 10‑m Tempo + 15‑m easy | Intensität T/S | RPE nach Vorgabe 50 meters\n\nSerie 7 2x\n- 25‑m Spurt + 25‑m locker | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 52s intensity=rest\n\nSerie 8 4x\n- HSA „bester Schnitt“ | Intensität GA2 | RPE 7-8/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\n- Je 50‑m Beine + 50‑m Tü + 50‑m ganze Lage / in „Supertechnk“ (siehe auch Video dazu) | Intensität T | RPE 2-3/10 300 meters drill\n\nSerie 11 8x\n- HSA GA2 Strecke steigern je 2x/4x50‑m) / 15‑m/25‑m/35‑m/50‑m + Rest auf 50‑m locker | Intensität GA2 | RPE 7-8/10 50 meters\n- Serienpause 30s intensity=rest\n\n- Je 50‑m Beine + 50‑m Tü + 50‑m ganze Lage / in „Supertechnk“ (siehe auch Video dazu) | Intensität T | RPE 2-3/10 300 meters drill\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3100,
+  "duration_minutes": null,
+  "generated_distance_m": 2500,
+  "goals": [],
+  "id": "docswim-150-25m",
+  "name": "#150: Sprint-Training und Technik-Transfer, Umfang: 3.100 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 2500m, while the source declares 3100m; complex alternatives or implicit repeats may require manual normalization.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2023/08/07/trainingsplan-150-sprint-training-und-technik-transfer-3-500m/",
+  "tags": [
+    "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

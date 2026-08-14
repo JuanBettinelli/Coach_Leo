@@ -1,16 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2022/07/07/trainingsplan-137-urlaubs-und-ferien-notfall-plan-1-800-meter/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 6x\n- 2x TÜ / 2x Kraul Distance-per-Stroke / / 2x 15‑m Spurt + 35‑m locker | Intensität TÜ | RPE 9-10/10 50 meters drill\n- Serienpause 30s intensity=rest\n\nSerie 3 4x\n- 1. 25‑m Spurt + 75‑m locker / 2. 50‑m Spurt / + 50‑m locker / 3. 75‑m schnell + 25‑m locker / 4. 100‑m „all out“ | Intensität S/SA | RPE 9-10/10 100 meters\n- Serienpause 45s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 5 12x\n- 2 Durchgänge jeweils á 6x50‑m: / 3x50‑m Tempo gesteigert von 1.-3. / 1x50‑m locker schwimmen / 1x50‑m „all out“ / 1x50‑m locker schwimmen | RPE 1-2/10 50 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 1800,
   "duration_minutes": null,
+  "generated_distance_m": 1800,
   "goals": [],
   "id": "docswim-137",
-  "name": "#137: Der URLAUBS- und NOTFALL-PLAN, 1.800m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#137: URLAUBS- und NOTFALL-Plan, Umfang: 1.800 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2022/07/07/trainingsplan-137-urlaubs-und-ferien-notfall-plan-1-800-meter/",
   "tags": [
     "docswim",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

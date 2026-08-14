@@ -1,16 +1,20 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/2026/03/16/trainingsplan-179/",
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 2x\n- 2 Durchgänge à 200‑m / Kr-Abschlag 25‑m Spurt + 25‑m Druckphase | Intensität T | RPE 9-10/10 50 meters\n- Serienpause 20s intensity=rest\n\n- Lang mit hoher Zuglänge (Druckvoll) / Aktivierung | Intensität T | RPE 2-3/10 100 meters\n- Pause 30s intensity=rest\n\nSerie 4 4x\n- 25‑m Schnell + 25‑m locker (Lagenfolge) | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\n- GA1 aus jeder Wende 6 Züge schnell | Intensität GA1/S | RPE 3-4/10 200 meters\n- Pause 35s intensity=rest\n\nSerie 6 4x\n- 15‑m Beine-Spurt + 20‑m locker + 15‑m / Anschlag-Spurt mit Beschleunigung / HAUPTSERIE / (Umfang: 1.000‑m) | Intensität S | RPE 9-10/10 50 meters\n- Serienpause 30s intensity=rest\n\nSerie 7 4x\n- Hauptschwimmart (HSA) | Intensität GA2 | RPE 7-8/10 50 meters\n- Serienpause 60s intensity=rest\n\nSerie 8 2x\n- Kraul gleichmäßig „langer Zug“ | Intensität GA1 | RPE 3-4/10 100 meters\n- Serienpause 30s intensity=rest\n\n- HSA mit negative Split | Intensität GA1-2 | RPE 5-7/10 200 meters\n- Pause 30s intensity=rest\n\nSerie 10 2x\n- wie oben | Intensität GA1 | RPE 3-4/10 100 meters\n- Serienpause 30s intensity=rest\n\nSerie 11 4x\n- wie oben | Intensität GA2 | RPE 7-8/10 50 meters\n- Serienpause 60s intensity=rest\n\n- Locker schwimmen als aktive Pause | Intensität ReKom | RPE 1-2/10 200 meters\n\n- Ausschwimmen (auch mit Flossen) | Intensität ReKom | RPE 1-2/10 400 meters intensity=cooldown",
   "distance_m": 3200,
   "duration_minutes": null,
+  "generated_distance_m": 2600,
   "goals": [],
   "id": "docswim-179",
-  "name": "#179: Grundlagen-Training mit punktuellen Spitzen, 3.200m",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#179: Grundlagentraining mit punktuellen Spitzen, Umfang: 3.200 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 2600m, while the source declares 3200m; complex alternatives or implicit repeats may require manual normalization.",
   "schema_version": 1,
   "source_url": "https://docswim.de/2026/03/16/trainingsplan-179/",
   "tags": [
     "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

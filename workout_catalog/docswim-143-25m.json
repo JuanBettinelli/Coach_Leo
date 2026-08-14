@@ -1,0 +1,21 @@
+{
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 8x\n- Hauptlage je 2x50‑m: Technik oder TÜ – / 1x50‑m: 15‑m Beine + 35‑m ganze Lage – / 1x50‑m: 25‑m SUPERTECHNIK + 25‑m lock. | Intensität TÜ | RPE 2-3/10 50 meters drill\n- Serienpause 30s intensity=rest\n\nSerie 3 2x\n- 25‑m Del + 50‑m Rü + 75‑m Br + 100‑m Kr / 2x HAUPTSERIE à 750‑m | Intensität Technik | RPE nach Vorgabe 250 meters\n- Serienpause 40s intensity=rest\n\n- 200‑m Lagen + 50‑m locker / aktive Pause | Intensität GA1-2 | RPE 5-7/10 250 meters\n- Pause 40s intensity=rest\n\n- 150‑m HSA + 50‑m locker / aktive Pause | Intensität GA2 | RPE 7-8/10 200 meters\n- Pause 40s intensity=rest\n\n- 100‑m Lagen + 50‑m locker / aktive Pause | Intensität GA1-2 | RPE 5-7/10 150 meters\n- Pause 40s intensity=rest\n\n- 50‑m HSA „voll“ | Intensität WA | RPE 9-10/10 50 meters\n- Pause 40s intensity=rest\n\n- Locker schwimmen als Serienpause | Intensität ReKom | RPE 1-2/10 100 meters\n\nSerie 9 4x\n- 100‑m Lagen + 10‑s Pause + / 25‑m HSA „voll“ + 25‑m locker / Ausschwimmen | Intensität GA1> | RPE 9-10/10 150 meters intensity=cooldown\n- Serienpause 40s intensity=rest",
+  "distance_m": 3400,
+  "duration_minutes": null,
+  "generated_distance_m": 2450,
+  "goals": [],
+  "id": "docswim-143-25m",
+  "name": "#143: Form-Entwicklung in der Hauptlage, Umfang: 3.400 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 2450m, while the source declares 3400m; complex alternatives or implicit repeats may require manual normalization.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2022/12/12/trainingsplan-143-form-entwicklung-in-der-hauptlage-3-200m/",
+  "tags": [
+    "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

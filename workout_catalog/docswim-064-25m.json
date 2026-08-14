@@ -1,0 +1,21 @@
+{
+  "content_status": "structured_owner_authorized_needs_review",
+  "description": "pool length: 25m\n\n- Einschwimmen | RPE nach Vorgabe 300 meters intensity=warmup\n\nSerie 2 8x\n- Lagen-Wechsel, alle 25‑m die Lage / wechseln, beliebige Reihenfolge | Intensität GA1 | RPE 3-4/10 50 meters\n- Serienpause 20s intensity=rest\n\nSerie 3 4x\n- 15‑m Spurt mit Freiwasser-Start + 70‑m / locker + 15‑m Anschlag-Sprint / HAUPTSERIE | Intensität S | RPE 9-10/10 100 meters\n- Serienpause 50s intensity=rest\n\nSerie 4 5x\n- Hauptlage / zwischen den Intervallen / locker schwimmen als aktive Pause / (= in der Summe ca. 300‑m locker) | Intensität WSA | RPE 9-10/10 200 meters\n- Serienpause 240s intensity=rest\n\nSerie 5 6x\n- Lockere Atem- oder Tauchübungen | RPE 1-2/10 | Pause beliebig 50 meters\n\n- Ausschwimmen | Intensität ReKom | RPE 1-2/10 300 meters intensity=cooldown",
+  "distance_m": 3000,
+  "duration_minutes": null,
+  "generated_distance_m": 2700,
+  "goals": [],
+  "id": "docswim-064-25m",
+  "name": "#64: Wettkampf-Spezifische Ausdauer 5x200m, Umfang: 3.000 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues. Review flag: visible table rows generate 2700m, while the source declares 3000m; complex alternatives or implicit repeats may require manual normalization.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2018/10/22/trainingsplan-64-wettkampf-spezifische-ausdauer-5x200m-3-000-meter/",
+  "tags": [
+    "docswim",
+    "needs-review",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}

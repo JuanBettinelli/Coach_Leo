@@ -1,17 +1,19 @@
 {
-  "content_status": "external_reference",
-  "description": "External DocSwim workout reference. Original plan: https://docswim.de/index.php/2017/08/07/trainingsplan-05-kurzprogramm-zur-formerhaltung-2-000m/",
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 50m\n\n- Einschwimmen | RPE nach Vorgabe 200 meters intensity=warmup\n\nSerie 2 4x\n- Technische Übung (nur eine Übung) | RPE 2-3/10 50 meters drill\n- Serienpause 25s intensity=rest\n\nSerie 3 6x\n- 2x (15/25/35‑m Sprint > Rest locker) | Intensität S/SA | RPE 9-10/10 50 meters\n- Serienpause 60s intensity=rest\n\nSerie 4 8x\n- HSA oder Kraul, Tempo 8x halten / 1.+2. = Pause 40‑s / 3.+4. = Pause 30‑s / 5.+6. = Pause 20‑s / 7.+8. = Pause 10‑s | Intensität GA1-2 | RPE 5-7/10 | Pause reduzier. 100 meters\n\n- locker schwimmen als aktive Pause | RPE 1-2/10 100 meters\n\nSerie 6 4x\n- 200‑m Lagen gebrochen / Gesamtzeit aus den 50ern addieren !!! | Intensität GA2 | RPE 7-8/10 50 meters\n- Serienpause 20s intensity=rest\n\n- Ausschwimmen | RPE 1-2/10 200 meters intensity=cooldown",
   "distance_m": 2000,
   "duration_minutes": null,
+  "generated_distance_m": 2000,
   "goals": [],
   "id": "docswim-005",
-  "name": "#05: Kurzprogramm zur Formerhaltung (S/GA2), Umfang: 2.000 Meter",
-  "notes": "Metadata only. Full workout steps remain with the original publisher.",
+  "name": "#05: Kurzprogramm zur Formerhaltung, Umfang: 2.000 Meter, 50m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 50m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
   "schema_version": 1,
   "source_url": "https://docswim.de/index.php/2017/08/07/trainingsplan-05-kurzprogramm-zur-formerhaltung-2-000m/",
   "tags": [
     "docswim",
-    "ga2",
+    "owner-authorized",
+    "pool-50m",
     "swim"
   ],
   "type": "Swim"

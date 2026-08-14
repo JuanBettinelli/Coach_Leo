@@ -1,0 +1,20 @@
+{
+  "content_status": "structured_owner_authorized",
+  "description": "pool length: 25m\n\n- Einschwimmen / 5x (40 Züge Kraul + 30 Züge Rücken oder 20 Züge Brust) | RPE nach Vorgabe 500 meters intensity=warmup\n\n- 8x (10 Züge Kraul aus dem Wasserstart beschleunigen / + 40 Züge sehr locker) | RPE 1-2/10 500 meters\n\n- 4x (10 Züge Delphin + 20 Züge Rücken + 10 Züge Brust + / 20 Züge Kraul) + 20 Züge lockeres / Kraulen/Rücken als aktive Pause | RPE 1-2/10 500 meters\n\n- 5x (35‑m HSA = 15D / 20 RÜ / 12 BR o. 30 KR) + jeweils 50 Züge / Kr oder Rücken sehr locker als / aktive Pause | RPE 1-2/10 500 meters\n\n- Fahrtspiel-Pyramide: 40 Züge Kr Warm-Up + jeweils: Locker/Schnell im Wechsel: 10+10+15+15+20+20+25+25+30+ 30+35+35+40+40 abschließend 40 Züge sehr locker als Cool-Down | RPE 1-2/10 500 meters\n\n- 4x 40 Züge Kraul all out, Pause: 30‑s + anschließend: / 150-300 Züge sehr lockeres Kraul als lockeres Ausschwimmen | RPE 1-2/10 500 meters intensity=cooldown",
+  "distance_m": 3000,
+  "duration_minutes": null,
+  "generated_distance_m": 3000,
+  "goals": [],
+  "id": "docswim-120-25m",
+  "name": "#120: Der effektive FREIWASSER-Trainingsplan, Umfang: 3.000 Meter, 25m",
+  "notes": "Authorized LaTeX catalog supplied by the DocSwim owner. 25m-pool variant. Rest ranges use their midpoint. Intensity labels are retained and supplemented with estimated RPE cues.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2020/06/22/trainingsplan-120-der-effektive-freiwasser-trainingsplan-3-000-meter/",
+  "tags": [
+    "docswim",
+    "owner-authorized",
+    "pool-25m",
+    "swim"
+  ],
+  "type": "Swim"
+}
