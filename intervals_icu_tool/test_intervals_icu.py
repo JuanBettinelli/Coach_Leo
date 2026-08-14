@@ -112,8 +112,9 @@ class PlanTests(unittest.TestCase):
         workout = intervals_icu.load_catalog(intervals_icu.DEFAULT_CATALOG_DIR)["docswim-001"]
         description = workout["description"]
         self.assertIn("pool length: 50m", description)
-        self.assertIn("- 300 meters Einschwimmen", description)
-        self.assertIn("- 25s intensity=rest", description)
+        self.assertIn("Einschwimmen locker | RPE 2-3/10 300 meters", description)
+        self.assertIn("Serienpause 25s intensity=rest", description)
+        self.assertIn("GA2 zügig-kontrolliert | RPE 7-8/10 50 meters", description)
         self.assertNotIn(" Pace", description)
         self.assertNotRegex(description, r"^- .*\b\d+m\b", msg="Bare m is parsed as minutes by Intervals.icu")
         self.assertNotIn("rest=", description)
