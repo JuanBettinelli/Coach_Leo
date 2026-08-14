@@ -95,22 +95,26 @@ class PlanTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temp:
             catalog = Path(temp)
             existing = {
-                "id": "docswim-001", "type": "Swim", "name": "#01: Plan, 3.000m",
+                "id": "docswim-001", "type": "Swim", "name": "#01: Plan, 3.000m, 50m",
                 "description": "Main\n- Supplied step 3000m", "tags": ["custom"],
                 "goals": ["User goal"], "content_status": "structured_user_provided",
-                "notes": "Provided by user",
+                "notes": "Provided by user", "distance_m": 3000,
             }
             (catalog / "docswim-001.json").write_text(json.dumps(existing))
             with patch.object(intervals_icu, "download_public_text", return_value=html):
                 intervals_icu.import_docswim_catalog(catalog, "https://example", True)
             refreshed = json.loads((catalog / "docswim-001.json").read_text())
             self.assertEqual("Main\n- Supplied step 3000m", refreshed["description"])
+            self.assertEqual("#01: Plan, 3.000m, 50m", refreshed["name"])
+            self.assertEqual(3000, refreshed["distance_m"])
             self.assertEqual("structured_user_provided", refreshed["content_status"])
             self.assertIn("custom", refreshed["tags"])
 
     def test_structured_docswim_workout_uses_unambiguous_swim_distance_and_rest_syntax(self):
-        workout = intervals_icu.load_catalog(intervals_icu.DEFAULT_CATALOG_DIR)["docswim-001"]
+        catalog = intervals_icu.load_catalog(intervals_icu.DEFAULT_CATALOG_DIR)
+        workout = catalog["docswim-001"]
         description = workout["description"]
+        self.assertEqual("#01: Grundlagen-Fundament (GA1), Umfang: 3.700 Meter, 50m", workout["name"])
         self.assertIn("pool length: 50m", description)
         self.assertIn("Einschwimmen locker | RPE 2-3/10 300 meters", description)
         self.assertIn("Serienpause 25s intensity=rest", description)
@@ -118,6 +122,11 @@ class PlanTests(unittest.TestCase):
         self.assertNotIn(" Pace", description)
         self.assertNotRegex(description, r"^- .*\b\d+m\b", msg="Bare m is parsed as minutes by Intervals.icu")
         self.assertNotIn("rest=", description)
+
+        short_course = catalog["docswim-001-25m"]
+        self.assertEqual("#01: Grundlagen-Fundament (GA1), Umfang: 3.700 Meter, 25m", short_course["name"])
+        self.assertIn("pool length: 25m", short_course["description"])
+        self.assertEqual(3700, short_course["distance_m"])
 
     def test_duplicate_external_id_is_rejected(self):
         event = {

@@ -1287,10 +1287,12 @@ def import_docswim_catalog(catalog_dir: Path, url: str, confirmed: bool) -> None
             existing_workout = normalize_catalog_workout(load_json(destination), destination)
             if existing_workout["content_status"].startswith("structured"):
                 # Refresh public metadata without replacing legitimately supplied steps.
+                workout["name"] = existing_workout["name"]
                 workout["description"] = existing_workout["description"]
                 workout["content_status"] = existing_workout["content_status"]
                 workout["notes"] = existing_workout["notes"]
                 workout["goals"] = existing_workout["goals"]
+                workout["distance_m"] = existing_workout["distance_m"]
                 workout["tags"] = sorted(set(workout["tags"]) | set(existing_workout["tags"]))
         stored = {key: value for key, value in workout.items() if key not in {"source_file", "warnings"}}
         atomic_write(destination, json_bytes(stored))

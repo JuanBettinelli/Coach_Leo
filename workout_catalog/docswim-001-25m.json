@@ -1,0 +1,24 @@
+{
+  "content_status": "structured_user_provided",
+  "description": "pool length: 25m\n\nWarmup\n- Einschwimmen locker | RPE 2-3/10 300 meters intensity=warmup\n\nTechnique 2x\n- Technikmix | TÜ, Beine und ganze Lage zu gleichen Teilen | RPE 2-3/10 150 meters drill\n- Serienpause 25s intensity=rest\n\nMini-Lagen 6x\n- Mini-Lagen | vier Lagen zu gleichen Teilen | sauber und kontrolliert | RPE 3/10 50 meters drill\n- Serienpause 20s intensity=rest\n\nGA1-2 Block Runde 1\n- GA1-2 moderat | RPE 5-6/10 50 meters\n- GA1 locker-aerob | RPE 3-4/10 150 meters\n- GA1-2 moderat | RPE 5-6/10 50 meters\n- GA1 locker-aerob | RPE 3-4/10 150 meters\n- GA1-2 moderat | RPE 5-6/10 50 meters\n- GA1 locker-aerob | RPE 3-4/10 150 meters\n- Blockpause 60s intensity=rest\n\nGA1-2 Block Runde 2\n- GA1-2 moderat | RPE 5-6/10 50 meters\n- GA1 locker-aerob | RPE 3-4/10 150 meters\n- GA1-2 moderat | RPE 5-6/10 50 meters\n- GA1 locker-aerob | RPE 3-4/10 150 meters\n- GA1-2 moderat | RPE 5-6/10 50 meters\n- GA1 locker-aerob | RPE 3-4/10 150 meters\n- Blockpause 60s intensity=rest\n\nGA1 Progression 2x\n- GA1 locker-aerob | RPE 3-4/10 200 meters\n- GA1-2 leicht steigern | RPE 4 bis 6/10 200 meters\n- Serienpause 45s intensity=rest\n\nGA1-GA2 Wechsel 2x\n- GA1 locker-aerob | RPE 3-4/10 100 meters\n- GA1-2 moderat | RPE 5-6/10 50 meters\n- GA2 zügig-kontrolliert | RPE 7-8/10 50 meters\n- Serienpause 45s intensity=rest\n\nFinish 2x\n- GA1 locker-aerob | RPE 3-4/10 75 meters\n- GA2 zügig | RPE 7-8/10 25 meters\n- Serienpause 30s intensity=rest\n\nCooldown\n- Ausschwimmen sehr locker | RPE 1-2/10 200 meters intensity=cooldown",
+  "distance_m": 3700,
+  "duration_minutes": null,
+  "goals": [
+    "Grundlagenausdauer GA1",
+    "Technik und Wassergefühl",
+    "Moderate Tempowechsel"
+  ],
+  "id": "docswim-001-25m",
+  "name": "#01: Grundlagen-Fundament (GA1), Umfang: 3.700 Meter, 25m",
+  "notes": "25m-pool variant. Workout table supplied directly by the user and converted to Intervals.icu structured swim syntax. Rest range 20–30s is represented as 25s. Pace targets are intentionally open because no valid swim-specific threshold pace was detected; GA1/GA2 remains in the step text. Original author and source: DOC SWIM.",
+  "schema_version": 1,
+  "source_url": "https://docswim.de/index.php/2017/07/10/trainingsplan-01-grundlagen-fundament-3-700m/",
+  "tags": [
+    "docswim",
+    "ga1",
+    "pool-25m",
+    "swim",
+    "technique"
+  ],
+  "type": "Swim"
+}
