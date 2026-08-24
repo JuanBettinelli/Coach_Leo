@@ -1,0 +1,164 @@
+{
+  "events": [
+    {
+      "date": "2026-08-24",
+      "start_time": "18:00",
+      "type": "Yoga",
+      "name": "Erholung nach Mitteldistanz – kein Vereinstraining",
+      "external_id": "coach-leo-2026-08-24-recovery",
+      "description": "Recovery day\n- Sanfte Mobility optional 20m freeride intensity=recovery\n\nKein Vereinslauf und kein Krafttraining. Spaziergang erlaubt. Nur lockern, Schlaf und vollstaendige Energiezufuhr priorisieren."
+    },
+    {
+      "date": "2026-08-25",
+      "start_time": "18:00",
+      "type": "Swim",
+      "name": "Aktive Erholung – Schwimmen oder Rad",
+      "external_id": "coach-leo-2026-08-25-active-recovery",
+      "description": "Recovery\n- Sehr locker schwimmen 35m freeride intensity=recovery\n\nAlternativ 45–60 Minuten Rad Z1, nicht beides. Nur beginnen, wenn sich die Beine im Alltag deutlich besser anfuehlen. Bei anhaltender Muedigkeit Ruhetag."
+    },
+    {
+      "date": "2026-08-26",
+      "start_time": "18:00",
+      "type": "Run",
+      "name": "Vereinslauf reduziert – keine Intervalle",
+      "external_id": "coach-leo-2026-08-26-run-recovery",
+      "description": "Recovery run\n- Sehr locker einlaufen 10m Z1 HR intensity=warmup\n- Locker und kontrolliert 30m Z2 HR\n- Sehr locker auslaufen 5m Z1 HR intensity=cooldown\n\nInsgesamt 6–8 km. Nicht am Intervallprogramm teilnehmen und nicht mit der Gruppe beschleunigen. Bei schweren Beinen nach 30–35 Minuten beenden."
+    },
+    {
+      "date": "2026-08-26",
+      "start_time": "19:00",
+      "type": "WeightTraining",
+      "name": "Core, Ruecken und Mobility – leicht",
+      "external_id": "coach-leo-2026-08-26-strength-light",
+      "description": "Taper strength\n- Core und Ruecken locker 15m freeride\n- Mobility und Yoga 10m freeride\n\nRPE maximal 3/10. Keine schweren Beinuebungen, keine Wadenbelastung und kein Muskelversagen. Bei Muedigkeit auslassen."
+    },
+    {
+      "date": "2026-08-27",
+      "start_time": "18:00",
+      "type": "Swim",
+      "name": "Reisetag – Freiwasser optional",
+      "external_id": "coach-leo-2026-08-27-travel-recovery",
+      "description": "Recovery swim\n- Sehr locker und ufernah schwimmen optional 25m freeride intensity=recovery\n\nReisetag und grundsaetzlich Ruhetag. Nur schwimmen, wenn es organisatorisch entspannt ist und du dich danach besser fuehlst. Nicht allein weit hinausschwimmen."
+    },
+    {
+      "date": "2026-08-28",
+      "start_time": "10:00",
+      "type": "Ride",
+      "name": "Rad-Reaktivierung in Aeroposition",
+      "external_id": "coach-leo-2026-08-28-bike-reactivation",
+      "description": "Warmup\n- Locker einrollen 20m 50-65% intensity=warmup\n\nMain 3x\n- Kontrollierte Mitteldistanzleistung 5m 76-80% 85-95rpm\n- Locker 5m 50-60%\n\nCooldown\n- Locker ausrollen 15m 45-60% intensity=cooldown\n\nZiel bei FTP 250 W: 190–200 W in den Bloecken. Gesamt 60–75 Minuten. Flache Strecke, Aeroposition pruefen, keine Anstiege hart fahren."
+    },
+    {
+      "date": "2026-08-29",
+      "start_time": "09:00",
+      "type": "Swim",
+      "name": "Freiwasser – Technik und Orientierung",
+      "external_id": "coach-leo-2026-08-29-open-water",
+      "description": "Warmup\n- Sehr locker einschwimmen 10m freeride intensity=warmup\n\nMain\n- Aerob und technisch sauber 20m freeride\n- Wettkampfrhythmus 5m freeride\n\nCooldown\n- Locker zum Ausstieg 5m freeride intensity=cooldown\n\nInsgesamt 30–45 Minuten. Orientierung und ruhigen Zug ueben; keine lange oder harte Freiwassereinheit."
+    },
+    {
+      "date": "2026-08-29",
+      "start_time": "17:00",
+      "type": "Run",
+      "name": "Lockerer Dauerlauf Z2",
+      "external_id": "coach-leo-2026-08-29-run-z2",
+      "description": "Aerobic run\n- Locker einlaufen 10m Z1 HR intensity=warmup\n- Ruhiger Dauerlauf 40m Z2 HR\n- Locker auslaufen 5m Z1 HR intensity=cooldown\n\nInsgesamt 8–10 km, ungefaehr 5:30–5:55/km nach Gelaende und Temperatur. Keine Endbeschleunigung."
+    },
+    {
+      "date": "2026-08-30",
+      "start_time": "09:00",
+      "type": "Ride",
+      "name": "Letzte MD-spezifische Radeinheit",
+      "external_id": "coach-leo-2026-08-30-bike-race-specific",
+      "description": "Warmup\n- Locker einrollen 30m 50-68% intensity=warmup\n\nMain 2x\n- Mitteldistanzleistung 25m 78-82% 85-95rpm\n- Locker 10m 50-60%\n\nEndurance\n- Aerob in Aeroposition 25m 60-70%\n\nCooldown\n- Locker zum Wechsel 10m 45-60% intensity=cooldown\n\nZiel 195–205 W in den Bloecken, ohne Leistungsspitzen. Gesamt 2:00–2:15 h. Wenn die Erholung noch nicht normal ist: 90 Minuten mit nur 2 x 15 Minuten Race Power."
+    },
+    {
+      "date": "2026-08-30",
+      "start_time": "11:15",
+      "type": "Run",
+      "name": "Kurzer spezifischer Koppellauf",
+      "external_id": "coach-leo-2026-08-30-run-brick",
+      "description": "Brick\n- Sehr locker anlaufen 10m Z1 HR\n- Geplantes Anfangstempo 10m 5:05-5:15 Pace\n- Locker auslaufen 5m Z1 HR intensity=cooldown\n\nDirekt nach dem Rad. Kontrolliert und ohne Endbeschleunigung. Bei schweren Beinen komplett locker laufen oder nach 15 Minuten beenden."
+    },
+    {
+      "date": "2026-08-31",
+      "start_time": "18:00",
+      "type": "Run",
+      "name": "Vereinslauf locker mit Steigerungen",
+      "external_id": "coach-leo-2026-08-31-run-easy-strides",
+      "description": "Warmup\n- Locker laufen 35m Z1-Z2 HR intensity=warmup\n\nActivation 4x\n- Entspannte Steigerung 20s Z5 Pace\n- Sehr locker 1m40s Z1 HR\n\nCooldown\n- Locker auslaufen 7m Z1 HR intensity=cooldown\n\nInsgesamt 7–9 km. Steigerungen technisch sauber, nicht sprinten. Kein zusaetzliches Laufvolumen."
+    },
+    {
+      "date": "2026-08-31",
+      "start_time": "19:00",
+      "type": "Yoga",
+      "name": "Mobility statt Krafttraining",
+      "external_id": "coach-leo-2026-08-31-mobility",
+      "description": "Taper mobility\n- Core-Aktivierung locker 8m freeride\n- Mobility und Yoga 12m freeride\n\nKein Krafttraining fuer die Beine. Nur lockern und mit frischem Gefuehl beenden."
+    },
+    {
+      "date": "2026-09-01",
+      "start_time": "18:00",
+      "type": "Swim",
+      "name": "Ruhetag – lockeres Schwimmen optional",
+      "external_id": "coach-leo-2026-09-01-rest-swim",
+      "description": "Recovery\n- Sehr locker schwimmen optional 25m freeride intensity=recovery\n\nRuhetag ist die Standardoption. Keine zusaetzliche Rad- oder Laufeinheit."
+    },
+    {
+      "date": "2026-09-02",
+      "start_time": "18:00",
+      "type": "Run",
+      "name": "Laufaktivierung – kein Vereinsschwellentraining",
+      "external_id": "coach-leo-2026-09-02-run-activation",
+      "description": "Warmup\n- Locker einlaufen 15m Z1-Z2 HR intensity=warmup\n\nMain 3x\n- Kontrolliertes MD-Lauftempo 5m 4:55-5:05 Pace\n- Locker traben 3m Z1 HR\n\nCooldown\n- Locker auslaufen 10m Z1 HR intensity=cooldown\n\nRPE maximal 6/10. Nicht schneller als 4:55/km und kein Krafttraining danach. Bei schweren Beinen nur 35 Minuten locker laufen."
+    },
+    {
+      "date": "2026-09-03",
+      "start_time": "10:00",
+      "type": "Ride",
+      "name": "Kurze Radaktivierung",
+      "external_id": "coach-leo-2026-09-03-bike-activation",
+      "description": "Warmup\n- Locker einrollen 15m 50-65% intensity=warmup\n\nMain 3x\n- Mitteldistanzleistung 3m 80-84% 85-95rpm\n- Locker 4m 45-60%\n\nCooldown\n- Locker ausrollen 15m 45-60% intensity=cooldown\n\nZiel 200–210 W in den Bloecken. Gesamt 50–60 Minuten, keine Ermuedung erzeugen. Wettkampfrad und Aeroposition kontrollieren."
+    },
+    {
+      "date": "2026-09-03",
+      "start_time": "11:00",
+      "type": "Run",
+      "name": "Optionaler Mini-Koppellauf",
+      "external_id": "coach-leo-2026-09-03-run-mini-brick",
+      "description": "Brick\n- Sehr locker laufen optional 8m Z1 HR\n- Mitteldistanztempo 2m 5:05-5:15 Pace\n\nNur bei guten Beinen direkt nach dem Rad. Nach 10 Minuten beenden."
+    },
+    {
+      "date": "2026-09-04",
+      "start_time": "15:00",
+      "type": "Swim",
+      "name": "Pre-Race Freiwasser-Aktivierung",
+      "external_id": "coach-leo-2026-09-04-swim-opener",
+      "description": "Activation\n- Locker einschwimmen 7m freeride intensity=warmup\n- Wettkampfrhythmus 30s freeride\n- Locker 2m freeride\n- Wettkampfrhythmus 30s freeride\n- Locker 2m freeride\n- Wettkampfrhythmus 30s freeride\n- Locker zum Ausstieg 3m freeride intensity=cooldown\n\nUfernah und sicher schwimmen. Brille und Anzug pruefen, keine Ermuedung erzeugen."
+    },
+    {
+      "date": "2026-09-04",
+      "start_time": "15:30",
+      "type": "Ride",
+      "name": "Pre-Race Rad- und Materialcheck",
+      "external_id": "coach-leo-2026-09-04-bike-opener",
+      "description": "Warmup\n- Sehr locker rollen 12m 45-60% intensity=warmup\n\nActivation 3x\n- Race Power 30s 80-85% 90-100rpm\n- Sehr locker 2m30s 40-55%\n\nCooldown\n- Locker ausrollen 5m 40-55% intensity=cooldown\n\nNur Funktion von Schaltung, Bremsen, Reifen und Powermeter pruefen. Keine zusaetzliche Strecke fahren."
+    },
+    {
+      "date": "2026-09-04",
+      "start_time": "16:00",
+      "type": "Run",
+      "name": "Pre-Race Laufaktivierung",
+      "external_id": "coach-leo-2026-09-04-run-opener",
+      "description": "Activation\n- Sehr locker anlaufen 6m Z1 HR\n- Steigerung 20s Z5 Pace\n- Locker 1m40s Z1 HR\n- Steigerung 20s Z5 Pace\n- Locker auslaufen 2m Z1 HR intensity=cooldown\n\nLocker und federnd, nicht sprinten. Nach etwa 10 Minuten beenden."
+    },
+    {
+      "date": "2026-09-05",
+      "start_time": "08:00",
+      "type": "Other",
+      "name": "BerlinWoMan – Mitteldistanz",
+      "external_id": "coach-leo-2026-09-05-berlinwoman-race",
+      "description": "Race day: 2 km Schwimmen, 80 km Radfahren, 20 km Laufen.\n\nSchwimmen erste 300–400 m kontrolliert. Rad erste 20 Minuten 190–195 W, danach 195–202 W; NP Ziel maximal 205–210 W. Anstiege moeglichst unter 235–240 W. Lauf erste 5 km 5:10–5:20/km, danach nur bei stabilem Gefuehl steigern. Radverpflegung wie in der Generalprobe; beim Lauf 55–65 g Kohlenhydrate pro Stunde."
+    }
+  ]
+}
