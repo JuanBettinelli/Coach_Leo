@@ -115,50 +115,34 @@
     {
       "date": "2026-09-03",
       "start_time": "10:00",
-      "type": "Ride",
-      "name": "Kurze Radaktivierung",
+      "type": "Other",
+      "name": "Fuß untersuchen lassen – kein Training",
       "external_id": "coach-leo-2026-09-03-bike-activation",
-      "description": "Warmup\n- Locker einrollen 15m 50-65% intensity=warmup\n\nMain 3x\n- Mitteldistanzleistung 3m 80-84% 85-95rpm\n- Locker 4m 45-60%\n\nCooldown\n- Locker ausrollen 15m 45-60% intensity=cooldown\n\nZiel 200–210 W in den Bloecken. Gesamt 50–60 Minuten, keine Ermuedung erzeugen. Wettkampfrad und Aeroposition kontrollieren."
-    },
-    {
-      "date": "2026-09-03",
-      "start_time": "11:00",
-      "type": "Run",
-      "name": "Optionaler Mini-Koppellauf",
-      "external_id": "coach-leo-2026-09-03-run-mini-brick",
-      "description": "Brick\n- Sehr locker laufen optional 8m Z1 HR\n- Mitteldistanztempo 2m 5:05-5:15 Pace\n\nNur bei guten Beinen direkt nach dem Rad. Nach 10 Minuten beenden."
+      "description": "Sportorthopaedische oder unfallchirurgische Untersuchung des linken lateralen Mittelfusses. Kein Laufen, kein Belastungstest und kein Radtraining. Bei Hinken weiter entlasten."
     },
     {
       "date": "2026-09-04",
       "start_time": "15:00",
       "type": "Swim",
-      "name": "Pre-Race Freiwasser-Aktivierung",
+      "name": "Schwimmaktivierung – nur nach ärztlicher Freigabe",
       "external_id": "coach-leo-2026-09-04-swim-opener",
-      "description": "Activation\n- Locker einschwimmen 7m freeride intensity=warmup\n- Wettkampfrhythmus 30s freeride\n- Locker 2m freeride\n- Wettkampfrhythmus 30s freeride\n- Locker 2m freeride\n- Wettkampfrhythmus 30s freeride\n- Locker zum Ausstieg 3m freeride intensity=cooldown\n\nUfernah und sicher schwimmen. Brille und Anzug pruefen, keine Ermuedung erzeugen."
+      "description": "Activation\n- Sehr locker einschwimmen 10m freeride intensity=warmup\n- Wettkampfrhythmus 30s freeride\n- Locker 2m freeride\n- Wettkampfrhythmus 30s freeride\n- Locker ausschwimmen 5m freeride intensity=cooldown\n\nNur nach aerztlicher Freigabe und wenn Gehen, Einstieg, Ausstieg und Abstossen vollstaendig schmerzfrei sind. Becken bevorzugen; kein schwieriger Freiwasserausstieg. Sofort abbrechen, wenn der Fuss reagiert."
     },
     {
       "date": "2026-09-04",
       "start_time": "15:30",
       "type": "Ride",
-      "name": "Pre-Race Rad- und Materialcheck",
+      "name": "Rad-Materialcheck – nur schmerzfrei und freigegeben",
       "external_id": "coach-leo-2026-09-04-bike-opener",
-      "description": "Warmup\n- Sehr locker rollen 12m 45-60% intensity=warmup\n\nActivation 3x\n- Race Power 30s 80-85% 90-100rpm\n- Sehr locker 2m30s 40-55%\n\nCooldown\n- Locker ausrollen 5m 40-55% intensity=cooldown\n\nNur Funktion von Schaltung, Bremsen, Reifen und Powermeter pruefen. Keine zusaetzliche Strecke fahren."
-    },
-    {
-      "date": "2026-09-04",
-      "start_time": "16:00",
-      "type": "Run",
-      "name": "Pre-Race Laufaktivierung",
-      "external_id": "coach-leo-2026-09-04-run-opener",
-      "description": "Activation\n- Sehr locker anlaufen 6m Z1 HR\n- Steigerung 20s Z5 Pace\n- Locker 1m40s Z1 HR\n- Steigerung 20s Z5 Pace\n- Locker auslaufen 2m Z1 HR intensity=cooldown\n\nLocker und federnd, nicht sprinten. Nach etwa 10 Minuten beenden."
+      "description": "Material check\n- Sehr locker rollen 15m 40-55% intensity=warmup\n- Race Power 30s 78-82% 90-100rpm\n- Sehr locker 2m30s 40-50%\n- Race Power 30s 78-82% 90-100rpm\n- Locker ausrollen 5m 40-50% intensity=cooldown\n\nNur nach aerztlicher Freigabe und wenn normales Gehen sowie Radschuhe vollstaendig schmerzfrei sind. Ausschliesslich Materialfunktion pruefen; kein Lauf danach."
     },
     {
       "date": "2026-09-05",
       "start_time": "08:00",
       "type": "Other",
-      "name": "BerlinWoMan – Mitteldistanz",
+      "name": "BerlinWoMan – Startentscheidung nach Fußbefund",
       "external_id": "coach-leo-2026-09-05-berlinwoman-race",
-      "description": "Race day: 2 km Schwimmen, 80 km Radfahren, 20 km Laufen.\n\nSchwimmen erste 300–400 m kontrolliert. Rad erste 20 Minuten 190–195 W, danach 195–202 W; NP Ziel maximal 205–210 W. Anstiege moeglichst unter 235–240 W. Lauf erste 5 km 5:10–5:20/km, danach nur bei stabilem Gefuehl steigern. Radverpflegung wie in der Generalprobe; beim Lauf 55–65 g Kohlenhydrate pro Stunde."
+      "description": "Start nur entsprechend aerztlichem Befund. Vollstaendige Mitteldistanz nur bei ausdruecklich ausgeschlossenem Knochen- oder relevantem Sehnenschaden und belastungsstabilem Fuss. Bei nicht sicherer Lauffreigabe Aquabike anfragen oder DNS. Keine Schmerzmittel verwenden, um den Start zu ermoeglichen."
     }
   ]
 }
