@@ -1,0 +1,60 @@
+{
+  "events": [
+    {
+      "date": "2026-09-07",
+      "start_time": "18:00",
+      "type": "Other",
+      "name": "Ruhetag und Zugreise",
+      "external_id": "coach-leo-2026-09-07-rest-travel",
+      "description": "Vollstaendiger Ruhetag nach dem BerlinMan. Im Zug gelegentlich aufstehen und den Fuss sanft bewegen, aber laengeres Gehen und Stehen vermeiden. Kein Lauf- oder Belastungstest."
+    },
+    {
+      "date": "2026-09-08",
+      "start_time": "18:00",
+      "type": "Yoga",
+      "name": "Reisetag – Mobility und Core optional",
+      "external_id": "coach-leo-2026-09-08-travel-mobility",
+      "description": "Recovery\n- Sanfte Mobility 10m freeride intensity=recovery\n- Core und Oberkoerper locker 10m freeride intensity=recovery\n\nOptional. Keine Spruenge, Ausfallschritte, Wadenuebungen oder einbeinige Belastung. Kein Laufen."
+    },
+    {
+      "date": "2026-09-09",
+      "start_time": "18:00",
+      "type": "Swim",
+      "name": "Lockeres Schwimmen – optional",
+      "external_id": "coach-leo-2026-09-09-swim-optional",
+      "description": "Recovery swim\n- Locker einschwimmen 10m freeride intensity=warmup\n- Ruhig und technisch sauber 20m freeride intensity=recovery\n- Locker ausschwimmen 10m freeride intensity=cooldown\n\nNur wenn ein Schwimmbad unkompliziert verfuegbar ist. Keine harten Abstosse und keine Flossen. Alternativ 25–35 Minuten Oberkoerper und Core ohne Fussbelastung. Kein Laufen."
+    },
+    {
+      "date": "2026-09-10",
+      "start_time": "18:00",
+      "type": "Other",
+      "name": "Ruhetag und späte Rückreise",
+      "external_id": "coach-leo-2026-09-10-rest-travel",
+      "description": "Vollstaendiger Ruhetag. Keine Trainingseinheit nach der spaeten Rueckreise. Fussreaktion nach Reise, Gehen und Stehen beobachten."
+    },
+    {
+      "date": "2026-09-11",
+      "start_time": "16:30",
+      "type": "Ride",
+      "name": "Kontrollierte Radausfahrt – keine schnelle Gruppe",
+      "external_id": "coach-leo-2026-09-11-bike-recovery",
+      "description": "Recovery ride\n- Sehr locker einrollen 15m 45-55% intensity=warmup\n- Ruhig und gleichmaessig 45m 55-70% 80-95rpm\n- Locker ausrollen 15m 45-55% intensity=cooldown\n\nGesamt 60–90 Minuten bei etwa 130–175 W. Keine Sprints, keine harten Anstiege und kein Dranbleiben um jeden Preis. Wenn die Vereinsgruppe nicht kontrolliert faehrt, alleine abkuerzen oder auslassen. Nur starten, wenn Gehen, Radschuh und Pedaldruck vollstaendig schmerzfrei sind; bei jeder Fussreaktion sofort beenden."
+    },
+    {
+      "date": "2026-09-12",
+      "start_time": "08:00",
+      "type": "Swim",
+      "name": "TUS Schwimmen – aerob und technisch",
+      "external_id": "coach-leo-2026-09-12-club-swim",
+      "description": "Aerobic swim\n- Locker einschwimmen und Technik 15m freeride intensity=warmup\n- Aerob und technisch sauber 35m freeride\n- Locker ausschwimmen 10m freeride intensity=cooldown\n\nEtwa 2,5–3,5 km. Keine maximalen Sprints und keine harten Abstosse bei Fussbeschwerden. Ziel ist Vorbereitung auf die lange Schwimmeinheit, nicht Erschoepfung."
+    },
+    {
+      "date": "2026-09-13",
+      "start_time": "08:00",
+      "type": "Swim",
+      "name": "Lange Schwimmeinheit – Starnberger-See-Vorbereitung",
+      "external_id": "coach-leo-2026-09-13-long-swim",
+      "description": "Warmup\n- Locker einschwimmen 20m freeride intensity=warmup\n\nEndurance\n- Gleichmaessiges Langstreckentempo 1h40m freeride\n\nOptional extension\n- Ruhig verlaengern 30m freeride\n\nCooldown\n- Locker ausschwimmen 10m freeride intensity=cooldown\n\nVereinsschwimmen als erste Stunde nutzen und nach Moeglichkeit auf insgesamt 2:00–2:45 h beziehungsweise etwa 6–8 km verlaengern. Nicht als Zeitfahren. Neo, Scheuerstellen und Verpflegung alle 20–30 Minuten testen. Freiwasser nur mit organisierter Begleitung, Sichtbarkeit, Kommunikations- und Abbruchplan."
+    }
+  ]
+}
