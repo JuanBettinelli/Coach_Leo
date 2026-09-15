@@ -1,0 +1,52 @@
+{
+  "events": [
+    {
+      "date": "2026-09-15",
+      "start_time": "18:00",
+      "type": "Yoga",
+      "name": "Erholung nach Lauf und HIIT",
+      "external_id": "coach-leo-2026-09-15-recovery",
+      "description": "Recovery\n- Sanfte Mobility optional 15m freeride intensity=recovery\n- Ruhige Core-Aktivierung optional 5m freeride intensity=recovery\n\nKein Ausdauertraining und kein HIIT. Ruhepuls und HRV zeigen trotz guten Schlafs noch Restbelastung. Fussreaktion ueber den gesamten Tag beobachten."
+    },
+    {
+      "date": "2026-09-16",
+      "start_time": "18:00",
+      "type": "Run",
+      "name": "Kontrollierter Lauf-Wiedereinstieg",
+      "external_id": "coach-leo-2026-09-16-run-return",
+      "description": "Return to run\n- Sehr locker anlaufen 10m Z1 HR intensity=warmup\n- Locker und flach 20m Z1-Z2 HR\n- Sehr locker auslaufen 5m Z1 HR intensity=cooldown\n\nMaximal 30–35 Minuten beziehungsweise etwa 5–6 km. Bewaehrte Schuhe und Einlagen verwenden, flache gleichmaessige Strecke, keine Steigerungen. Nur starten, wenn der Fuss seit Montag auch nach langem Stehen vollstaendig ruhig geblieben ist. Beim ersten Schmerzsignal sofort ins Gehen wechseln und beenden. Kein Krafttraining danach."
+    },
+    {
+      "date": "2026-09-17",
+      "start_time": "19:45",
+      "type": "Swim",
+      "name": "TUS Schwimmen – Langstreckenrhythmus",
+      "external_id": "coach-leo-2026-09-17-swim-endurance",
+      "description": "Warmup\n- Locker einschwimmen und Technik 15m freeride intensity=warmup\n\nEndurance\n- Ruhiges Langstreckentempo 40m freeride\n\nCooldown\n- Locker ausschwimmen 10m freeride intensity=cooldown\n\nGesamt 60–70 Minuten, kontrolliert und ohne maximale Sprints. Keine harten Paddles-Serien. Ziel ist Wassergefuehl und Rhythmus, nicht Trainingslast."
+    },
+    {
+      "date": "2026-09-18",
+      "start_time": "17:00",
+      "type": "Other",
+      "name": "Ruhetag und Vorbereitung Seequerung",
+      "external_id": "coach-leo-2026-09-18-rest-pre-crossing",
+      "description": "Vollstaendiger Ruhetag. Keine schnelle Gruppenausfahrt. Wetter, Wind, Gewitterrisiko und aktuelle Wassertemperatur pruefen; Neo, Anti-Chafing, Sichtbarkeit, Begleitboot, Kommunikation, Notausstiege, warme Kleidung und Verpflegung vorbereiten."
+    },
+    {
+      "date": "2026-09-19",
+      "start_time": "08:00",
+      "type": "Swim",
+      "name": "Starnberger-See-Querung 17 km – konditional",
+      "external_id": "coach-leo-2026-09-19-starnberger-crossing",
+      "description": "Long open-water swim\n- Kontrolliertes Dauertempo 5h freeride\n\nKein Rennen. Nur starten mit durchgehender Boots- oder Kajakbegleitung, klaren Kommunikations- und Abbruchsignalen, mehreren geplanten Notausstiegen und stabiler Wetterlage ohne Gewitter oder problematischen Wind. Neo und hohe Sichtbarkeit verwenden. Verpflegung ab Beginn alle 20–25 Minuten. Bei Frieren, Koordinationsverlust, Verwirrtheit, ungewoehnlicher Erschoepfung, Schulterproblemen oder Wetterverschlechterung sofort beenden. Wenn die Querung ausfaellt: alternativ nur 60–90 Minuten locker im Becken oder sicher ufernah schwimmen."
+    },
+    {
+      "date": "2026-09-20",
+      "start_time": "10:00",
+      "type": "Ride",
+      "name": "Erholung – nur falls Querung ausfällt",
+      "external_id": "coach-leo-2026-09-20-recovery-conditional",
+      "description": "Recovery\n- Sehr locker einrollen 15m 45-55% intensity=warmup\n- Ruhig rollen 30m 50-60%\n- Locker ausrollen 10m 40-50% intensity=cooldown\n\nNach absolvierter 17-km-Querung ist ein vollstaendiger Ruhetag vorgeschrieben. Diese Radeinheit nur durchfuehren, wenn die Querung ausgefallen oder auf maximal 60–90 Minuten Schwimmen gekuerzt wurde, der Fuss ruhig ist und die Gesamtenergie normal ist. Kein Lauftraining."
+    }
+  ]
+}
