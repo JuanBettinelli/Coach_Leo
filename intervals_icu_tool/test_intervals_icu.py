@@ -261,6 +261,21 @@ class PlanTests(unittest.TestCase):
             self.assertFalse(intervals_icu.wellness_record_incomplete(day, root, intervals_icu.dt.date(2026, 8, 13)))
             self.assertTrue(intervals_icu.wellness_record_incomplete(day, root, intervals_icu.dt.date(2026, 8, 12)))
 
+    def test_metadata_only_activity_is_complete_when_original_is_unavailable(self):
+        activity = {
+            "id": "i2",
+            "start_date_local": "2026-08-12T10:00:00",
+            "name": "Manual workout",
+        }
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            folder = intervals_icu.write_activity_bundle(
+                activity, [], b"", root, original_unavailable=True
+            )
+            marker = json.loads((folder / "no_original_file.json").read_text())
+            self.assertEqual("accepted_metadata_only", marker["status"])
+            self.assertTrue(intervals_icu.activity_bundle_complete(activity, root))
+
     def test_garmin_archive_records_are_grouped_and_latest_readiness_is_selected(self):
         with tempfile.TemporaryDirectory() as temp:
             archive = Path(temp) / "archive"

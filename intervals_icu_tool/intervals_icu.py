@@ -58,6 +58,12 @@ class ToolError(RuntimeError):
     pass
 
 
+class NoOriginalActivityFile(ToolError):
+    """Intervals.icu has activity metadata, but no downloadable source file."""
+
+    pass
+
+
 def load_json(path: Path) -> dict[str, Any]:
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
@@ -257,6 +263,8 @@ def api_request_raw(
             return response.read(), dict(response.headers.items())
     except urllib.error.HTTPError as exc:
         detail = exc.read().decode("utf-8", errors="replace")
+        if exc.code == 422 and path.endswith("/file") and "no original file" in detail.lower():
+            raise NoOriginalActivityFile(detail) from exc
         raise ToolError(f"Intervals.icu API returned HTTP {exc.code}: {detail}") from exc
     except urllib.error.URLError as exc:
         raise ToolError(f"Could not reach Intervals.icu: {exc.reason}") from exc
@@ -375,6 +383,7 @@ def write_activity_bundle(
     messages: list[dict[str, Any]],
     original_file: bytes,
     output_dir: Path,
+    original_unavailable: bool = False,
 ) -> Path:
     folder = activity_folder(output_dir, activity)
     folder.mkdir(parents=True, exist_ok=True)
@@ -392,7 +401,28 @@ def write_activity_bundle(
         raw_path = folder / f"original.{file_type}.gz"
         if not raw_path.exists():
             atomic_write(raw_path, original_file)
+    elif original_unavailable:
+        marker = folder / "no_original_file.json"
+        if not marker.exists():
+            atomic_write(
+                marker,
+                json_bytes(
+                    {
+                        "activity_id": activity.get("id"),
+                        "status": "accepted_metadata_only",
+                        "reason": "Intervals.icu reports that this activity has no original file",
+                    }
+                ),
+            )
     return folder
+
+
+def download_activity_original(activity_id: str) -> tuple[bytes, bool]:
+    try:
+        original_file, _headers = api_request_raw("GET", f"/activity/{activity_id}/file")
+        return original_file, False
+    except NoOriginalActivityFile:
+        return b"", True
 
 
 def parse_strava_date(value: str) -> dt.datetime:
@@ -563,8 +593,10 @@ def download_activities(
         messages = api_request("GET", f"/activity/{activity_id}/messages") or []
         if not isinstance(messages, list):
             messages = []
-        original_file, _headers = api_request_raw("GET", f"/activity/{activity_id}/file")
-        folder = write_activity_bundle(activity, messages, original_file, output_dir)
+        original_file, original_unavailable = download_activity_original(activity_id)
+        folder = write_activity_bundle(
+            activity, messages, original_file, output_dir, original_unavailable
+        )
         manifest_records.append(
             {
                 "id": activity_id,
@@ -736,7 +768,11 @@ def sync_start_date(output_dir: Path, explicit_since: str | None, today: dt.date
 def activity_bundle_complete(activity: dict[str, Any], output_dir: Path) -> bool:
     folder = activity_folder(output_dir, activity)
     required = (folder / "summary.json", folder / "messages.json", folder / "intervals_notes.md")
-    has_original = any(folder.glob("original.*")) or any(folder.glob("strava_original*"))
+    has_original = (
+        any(folder.glob("original.*"))
+        or any(folder.glob("strava_original*"))
+        or (folder / "no_original_file.json").exists()
+    )
     return all(path.exists() for path in required) and has_original
 
 
@@ -797,9 +833,16 @@ def sync_missing(
     for activity in missing_activities:
         activity_id = str(activity.get("id") or "")
         messages = api_request("GET", f"/activity/{activity_id}/messages") or []
-        original_file, _headers = api_request_raw("GET", f"/activity/{activity_id}/file")
-        folder = write_activity_bundle(activity, messages if isinstance(messages, list) else [], original_file, output_dir)
-        print(f"Downloaded activity: {folder}")
+        original_file, original_unavailable = download_activity_original(activity_id)
+        folder = write_activity_bundle(
+            activity,
+            messages if isinstance(messages, list) else [],
+            original_file,
+            output_dir,
+            original_unavailable,
+        )
+        suffix = " (metadata only; no original file)" if original_unavailable else ""
+        print(f"Downloaded activity: {folder}{suffix}")
     for day in missing_wellness:
         folder = write_wellness_day(day, output_dir)
         print(f"Downloaded wellness: {folder}")
