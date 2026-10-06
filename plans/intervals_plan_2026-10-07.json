@@ -1,0 +1,12 @@
+{
+  "events": [
+    {
+      "date": "2026-10-07",
+      "start_time": "18:00",
+      "type": "Run",
+      "name": "Kontrollierte Schwellenintervalle – 4 × 6 min",
+      "external_id": "coach-leo-2026-10-07-run-threshold-4x6",
+      "description": "Warmup\n- Locker einlaufen 15m Z1-Z2 HR intensity=warmup\n\nActivation 4x\n- Steigerung 20s Z5 Pace\n- Locker traben 1m10s Z1 HR\n\nReset\n- Sehr locker 3m Z1 HR\n\nMain set 4x\n- Kontrollierte Schwelle 6m Z4 Pace\n- Trabpause 2m Z1 HR\n\nCooldown\n- Locker auslaufen 10m Z1 HR intensity=cooldown\n\nZielbereich etwa 4:25-4:35 min/km auf flacher Strecke, aber nach Gefuehl und sauberer Technik steuern. RPE in den ersten beiden Wiederholungen 6-7/10, maximal 8/10 am Ende. Nicht schneller als 4:20 min/km anlaufen. Bei Fussbeschwerden, veraendertem Laufstil oder ungewoehnlich hoher Herzfrequenz den Hauptsatz abbrechen und locker auslaufen."
+    }
+  ]
+}
