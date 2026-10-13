@@ -89,6 +89,15 @@ The recommended sequence is always:
 
 Training plans use JSON with an `events` array. See [`intervals_icu_tool/example_week.json`](intervals_icu_tool/example_week.json).
 
+### Long-term season planning
+
+The active strategic plan is stored in two tracked files:
+
+- [`plans/MASTER_PLAN_2026_2027.md`](plans/MASTER_PLAN_2026_2027.md): human-readable goals, phases, constraints and adaptation rules.
+- [`plans/season_plan_2026_2027.json`](plans/season_plan_2026_2027.json): machine-readable source for future planning agents and tools.
+
+Read the machine-readable season plan before creating or extending a detailed calendar block. Reconcile it with the latest synchronized training, wellness, performance, health and work information. Keep only the next two to five weeks fully prescribed in Intervals.icu; do not treat missed sessions as training debt.
+
 Validate a plan locally:
 
 ```sh

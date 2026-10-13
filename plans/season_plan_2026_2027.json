@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "plan_id": "coach-leo-season-2026-2027",
+  "title": "Winter foundation and 2027 TUM Campus Run pathway",
+  "status": "active",
+  "last_reviewed": "2026-10-13",
+  "horizon": {
+    "start": "2026-10-13",
+    "end": "2027-10-10"
+  },
+  "canonical_human_document": "plans/MASTER_PLAN_2026_2027.md",
+  "priorities": [
+    {
+      "rank": 1,
+      "category": "life",
+      "goal": "Submit PhD thesis by June 2027",
+      "rule": "Training must support rather than compromise work, sleep and recovery"
+    },
+    {
+      "rank": 2,
+      "category": "sport",
+      "goal": "TUM Campus Run 11 km under 40 minutes",
+      "target_window": "late September or early October 2027",
+      "priority": "A"
+    },
+    {
+      "rank": 3,
+      "category": "sport",
+      "goal": "Maintain and gradually improve general triathlon capacity"
+    }
+  ],
+  "fixed_constraints": {
+    "work": {
+      "type": "full-time PhD office work",
+      "flexitime": true,
+      "friday_home_office_usual": true,
+      "weekend_work_preferred": false
+    },
+    "club_sessions": [
+      {"day": "Monday", "time": "18:00-20:00", "content": "endurance run then strength"},
+      {"day": "Wednesday", "time": "18:00-20:00", "content": "running intervals then strength/stability"},
+      {"day": "Tuesday", "time": "19:30-21:00", "content": "swimming", "priority": "optional-first-to-remove"},
+      {"day": "Thursday", "time": "19:30-21:00", "content": "swimming"},
+      {"day": "Saturday", "time": "08:00-09:00", "content": "swimming"}
+    ],
+    "protected_rest_day": "Sunday",
+    "planned_indoor_bike_mornings": ["Tuesday", "Thursday"]
+  },
+  "default_week": [
+    {"day": "Monday", "sessions": ["easy run 50-65 min", "main strength session"]},
+    {"day": "Tuesday", "sessions": ["indoor bike 30-60 min", "optional technique swim"]},
+    {"day": "Wednesday", "sessions": ["one weekly quality run", "reduced strength/stability"]},
+    {"day": "Thursday", "sessions": ["easy indoor bike 30-60 min", "club swim"]},
+    {"day": "Friday", "sessions": ["easy or long run 50-95 min"]},
+    {"day": "Saturday", "sessions": ["club swim", "endurance bike 90-180 min", "optional short brick every second week"]},
+    {"day": "Sunday", "sessions": ["full rest"]}
+  ],
+  "adaptation_rules": {
+    "hard_runs_per_normal_week": 1,
+    "race_replaces_hard_run": true,
+    "minimum_hours_between_demanding_runs": 48,
+    "running_increment_km_per_build_week": [2, 4],
+    "recovery_week_frequency_weeks": [3, 4],
+    "recovery_week_volume_reduction_percent": [25, 30],
+    "change_one_major_load_variable_at_a_time": true,
+    "do_not_combine_running_increase_with_shoe_or_insole_change": true,
+    "session_removal_order_under_stress": [
+      "Tuesday evening optional swim",
+      "optional brick run",
+      "Thursday morning bike",
+      "Saturday bike duration"
+    ],
+    "never_remove": ["Sunday rest to compensate for missed training"],
+    "illness_rule": "No intensity while systemic, chest, fever or worsening symptoms are present; resume only after normal daily function and an easy warm-up",
+    "pain_rule": "Stop provoking activity for recurrent lateral left-foot pain, altered gait or worsening postoperative shoulder symptoms and seek appropriate assessment"
+  },
+  "phases": [
+    {"id": "recovery-health-check", "start": "2026-10-13", "end": "2026-10-18", "focus": "resolve possible illness and restore readiness", "hours_range": [4, 6], "intensity": "easy only"},
+    {"id": "winter-foundation-1", "start": "2026-10-19", "end": "2026-11-01", "focus": "bike routine and reliable running frequency", "hours_range": [7, 8.5], "run_km_range": [25, 32]},
+    {"id": "winter-race-block-1", "start": "2026-11-02", "end": "2026-11-15", "focus": "two cross races as quality sessions", "hours_range": [8, 9], "run_km_range": [28, 36]},
+    {"id": "winter-foundation-2", "start": "2026-11-16", "end": "2026-12-06", "focus": "aerobic volume, strength and third cross race", "hours_range": [8.5, 10], "run_km_range": [32, 40]},
+    {"id": "winter-consolidation", "start": "2026-12-07", "end": "2026-12-20", "focus": "absorb load and complete Christmas race", "hours_range": [8, 9.5], "run_km_range": [30, 38]},
+    {"id": "holiday-transition", "start": "2026-12-21", "end": "2027-01-03", "focus": "skiing, unstructured aerobic work and recovery", "hours_range": [5, 8]},
+    {"id": "winter-foundation-3", "start": "2027-01-04", "end": "2027-01-31", "focus": "durable running and bike aerobic power", "hours_range": [9, 11], "run_km_range": [35, 45]},
+    {"id": "aerobic-build", "start": "2027-02-01", "end": "2027-03-07", "focus": "longer run, bike quality and maintained strength", "hours_range": [10, 12], "run_km_range": [40, 50], "condition": "upper range only while symptom-free"},
+    {"id": "benchmark-recovery", "start": "2027-03-08", "end": "2027-03-28", "focus": "run benchmark, zone review and recovery", "hours_range": [8, 10]},
+    {"id": "spring-build", "start": "2027-03-29", "end": "2027-05-09", "focus": "threshold and triathlon endurance", "adaptive": true},
+    {"id": "phd-priority-maintenance", "start": "2027-05-10", "end": "2027-06-30", "focus": "minimum effective training without avoidable fatigue", "hours_range": [6, 9]},
+    {"id": "optional-triathlon", "start": "2027-07-01", "end": "2027-07-31", "focus": "Karlsfeld and Munich only if work and health permit", "adaptive": true},
+    {"id": "tum-11k-specific", "start": "2027-08-01", "end": "2027-10-10", "focus": "11 km pace, threshold, economy and taper", "priority": "A"}
+  ],
+  "events": [
+    {"date": "2026-11-07", "name": "Augsburger Winterlaufserie Südring", "distance_km": 9.0, "priority": "C", "rule": "race replaces weekly hard run"},
+    {"date": "2026-11-14", "name": "Augsburger Winterlaufserie Nord-/Südring", "distance_km": 9.9, "priority": "C", "rule": "no hard run between consecutive races"},
+    {"date": "2026-12-05", "name": "Augsburger Winterlaufserie Viktoria-Cross", "distance_km": 9.6, "priority": "C"},
+    {"start": "2026-12-09", "end": "2026-12-11", "name": "Short holiday at home", "type": "availability"},
+    {"date": "2026-12-20", "name": "Augsburger Weihnachtslauf", "distance_km": 9.3, "priority": "C", "rule": "end-of-block benchmark"},
+    {"window": "Christmas 2026 to New Year 2027", "name": "Ski holiday", "type": "training-substitution"},
+    {"date": "2027-01-15", "name": "Decide whether Munich Breweries Ultra becomes a real goal", "type": "decision"},
+    {"window": "February or March 2027", "name": "Possible Nordic-ski holiday", "type": "training-substitution"},
+    {"date": "2027-05-29/30", "name": "Possible Munich Breweries Ultra 80 km", "priority": "not-planned"},
+    {"date": "2027-06-30", "name": "PhD submission target", "priority": "A-life"},
+    {"window": "July 2027", "name": "Karlsfeld short-distance triathlon", "priority": "B-optional", "date_status": "unconfirmed"},
+    {"date": "2027-07-25", "name": "Munich Triathlon", "priority": "B-optional", "status": "entered"},
+    {"window": "late September or early October 2027", "name": "TUM Campus Run 11 km", "priority": "A", "goal_seconds": 2400, "date_status": "unconfirmed"}
+  ],
+  "review_schedule": [
+    "after each mesocycle",
+    "after each winter race",
+    "after injury or illness interruption",
+    "after a material PhD schedule change",
+    "when race priority changes"
+  ],
+  "testing": [
+    {"window": "December 2026", "test": "review run zones using winter race data"},
+    {"window": "January 2027", "test": "indoor bike FTP/eFTP review under repeatable conditions"},
+    {"window": "March 2027", "test": "repeat bike FTP/eFTP and controlled 10 km run benchmark"}
+  ],
+  "caution_flags": [
+    "previous recurrent lateral left-midfoot pain associated with insole changes",
+    "right shoulder can react to strength, desk work and paddle-heavy swimming",
+    "high-density training and short sleep have caused disproportionate fatigue",
+    "possible mild illness after unusually difficult run on 2026-10-12"
+  ],
+  "detailed_calendar_policy": {
+    "prescription_horizon_weeks": [2, 5],
+    "sync_before_extension": true,
+    "inputs_required": ["activities", "training comments", "wellness", "performance profile", "work constraints", "health status"],
+    "stable_external_ids_required": true,
+    "missed_sessions_are_not_training_debt": true
+  }
+}

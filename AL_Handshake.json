@@ -55,6 +55,8 @@
     "cli_docs": "intervals_icu_tool/README.md",
     "plan_example": "intervals_icu_tool/example_week.json",
     "plans": "plans/",
+    "long_term_plan_human": "plans/MASTER_PLAN_2026_2027.md",
+    "long_term_plan_machine": "plans/season_plan_2026_2027.json",
     "catalog": "workout_catalog/",
     "catalog_docs": "workout_catalog/README.md",
     "catalog_example": "workout_catalog/example_workout.json.example",
@@ -113,6 +115,7 @@
     "llm_read_order": [
       "AL_Handshake.json",
       "README.md",
+      "plans/season_plan_2026_2027.json when creating or revising athlete training plans",
       "relevant subsystem README",
       "performance_profile/current.json when athlete-specific prescription is needed"
     ],
@@ -124,6 +127,7 @@
       "Preserve training_diary.md during all refreshes and imports.",
       "Preserve performance_profile/entries as append-only history; corrections are new entries.",
       "Use stable external_id values so changed workouts update instead of duplicate.",
+      "Read and honor the active long-term season plan before creating or revising detailed calendar blocks; reconcile it with current health, recovery, work constraints, and completed training.",
       "Validate plans locally, preview remote changes, then confirm.",
       "Do not schedule catalog workouts tagged needs-review without explicitly warning the user that source distance arithmetic is unresolved.",
       "Do not infer athlete thresholds when current.json lacks sufficient evidence; record estimates with source, method, conditions, and confidence."
