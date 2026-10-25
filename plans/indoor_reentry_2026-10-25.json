@@ -1,0 +1,13 @@
+{
+  "reason": "Controlled aerobic return after additional rest during upper respiratory illness",
+  "events": [
+    {
+      "date": "2026-10-25",
+      "start_time": "18:30",
+      "type": "Ride",
+      "name": "Indoor Wiedereinstieg – 45 min locker aerob",
+      "external_id": "coach-leo-2026-10-25-bike-aerobic-return",
+      "description": "Aerobic return check\n- Sehr locker einrollen 10m 45-50% intensity=warmup\n- Locker aerob fahren 10m 52-57% intensity=recovery\n- Ruhige Grundlage 15m 57-62% intensity=active\n- Locker reduzieren 5m 50-55% intensity=recovery\n- Sehr locker ausrollen 5m 45% intensity=cooldown\n\nRPE 2-3/10, bevorzugt 85-95 rpm und gute Ventilation. Die Leistung ist eine Obergrenze, kein zu erreichendes Ziel. Kein Wiegetritt und keine Intervalle. Wenn sich der Puls ungewoehnlich hoch verhaelt oder das Allgemeingefuehl schlechter wird, sofort auf 45-50% FTP reduzieren oder beenden. Auch die Reaktion am Abend und am Montagmorgen dokumentieren."
+    }
+  ]
+}
