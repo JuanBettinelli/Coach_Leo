@@ -1,0 +1,54 @@
+{
+  "supersedes": "Relevant sessions in plans/winter_block_2026-10-14_bis_2026-11-15.json",
+  "reason": "Recovery after acute gastrointestinal upset, hilly race and physically demanding moving weekend",
+  "events": [
+    {
+      "date": "2026-11-10",
+      "start_time": "18:00",
+      "type": "Ride",
+      "name": "Indoor Recovery – optional 30 min",
+      "external_id": "coach-leo-2026-11-10-bike-easy",
+      "description": "Recovery check\n- Sehr locker einrollen 5m 45-50% intensity=warmup\n- Locker bewegen 20m 50-55% intensity=recovery\n- Sehr locker ausrollen 5m 45% intensity=cooldown\n\nNur fahren, wenn du dich nach dem Arbeitstag klar besser fuehlst. RPE maximal 2/10. Sonst kompletter Ruhetag. Kein zusaetzliches Schwimmen."
+    },
+    {
+      "date": "2026-11-11",
+      "start_time": "18:00",
+      "type": "Run",
+      "name": "Lockerer Dauerlauf – 40 min",
+      "external_id": "coach-leo-2026-11-11-run-easy",
+      "description": "Easy run\n- Sehr locker einlaufen 10m Z1 HR intensity=warmup\n- Lockerer Dauerlauf 25m Z1-Z2 HR intensity=recovery\n- Locker auslaufen 5m Z1 HR intensity=cooldown\n\nKeine Gruppenbeschleunigungen und keine Intervalle. Flache Strecke. Bei Magen-Darm-Symptomen, ungewoehnlicher Schwaeche oder auffaellig hoher Herzfrequenz abbrechen."
+    },
+    {
+      "date": "2026-11-11",
+      "start_time": "19:00",
+      "type": "WeightTraining",
+      "name": "Mobility, Oberkoerper und Core – optional",
+      "external_id": "coach-leo-2026-11-11-strength-light",
+      "description": "Recovery strength\n- Mobility 10m freeride intensity=recovery\n- Oberkoerper und Core 20m freeride intensity=recovery\n\nOptional. Keine schwere Beinkraft, keine Saetze bis zur Erschoepfung und RPE maximal 4/10."
+    },
+    {
+      "date": "2026-11-12",
+      "start_time": "19:30",
+      "type": "Swim",
+      "name": "Vereinsschwimmen – locker maximal 60 min",
+      "external_id": "coach-leo-2026-11-12-swim-easy",
+      "description": "Easy swim\n- Lockeres Technik- und Grundlagenschwimmen 1h freeride intensity=recovery\n\nKeine harten Sprints und keine grossen Paddles. Nach 45 Minuten beenden, falls die Arme schwer werden oder die Gesamtmuedigkeit zunimmt."
+    },
+    {
+      "date": "2026-11-13",
+      "start_time": "16:30",
+      "type": "Run",
+      "name": "Kurzer Shakeout – optional 20 min",
+      "external_id": "coach-leo-2026-11-13-run-shakeout",
+      "description": "Optional shakeout\n- Sehr locker laufen 15m Z1 HR intensity=recovery\n\nSteigerungen 4x\n- Locker und technisch sauber 15s Z4 Pace\n- Gehen oder traben 45s Z1 HR\n\nCooldown\n- Locker auslaufen 1m Z1 HR intensity=cooldown\n\nNur durchfuehren, wenn du dich dadurch voraussichtlich frischer fuehlst. Sonst vollstaendiger Ruhetag."
+    },
+    {
+      "date": "2026-11-14",
+      "start_time": "13:45",
+      "type": "Run",
+      "name": "Winterlaufserie 2 – kontrollierter Wettkampf",
+      "external_id": "coach-leo-2026-11-14-race-nord-suedring",
+      "description": "Warmup\n- Locker einlaufen 15m Z1-Z2 HR intensity=warmup\n\nSteigerungen 3x\n- Locker und technisch sauber 20s Z4 Pace\n- Gehen oder traben 1m Z1 HR\n\nRace\n- Nord-/Suedring 9.9km freeride\n\nCooldown\n- Locker auslaufen oder gehen 10m Z1 HR intensity=cooldown\n\nStart nur bei vollstaendiger Beschwerdefreiheit, normalem Essen und Trinken sowie deutlich gebesserter Muedigkeit. Erste 3 km kontrolliert nach Aufwand; erst danach steigern. Bei erneutem Seitenstechen Tempo deutlich reduzieren und ruhig ausatmen."
+    }
+  ]
+}
