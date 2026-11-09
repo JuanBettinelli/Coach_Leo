@@ -4,11 +4,11 @@
   "events": [
     {
       "date": "2026-11-10",
-      "start_time": "18:00",
-      "type": "Ride",
-      "name": "Indoor Recovery – optional 30 min",
-      "external_id": "coach-leo-2026-11-10-bike-easy",
-      "description": "Recovery check\n- Sehr locker einrollen 5m 45-50% intensity=warmup\n- Locker bewegen 20m 50-55% intensity=recovery\n- Sehr locker ausrollen 5m 45% intensity=cooldown\n\nNur fahren, wenn du dich nach dem Arbeitstag klar besser fuehlst. RPE maximal 2/10. Sonst kompletter Ruhetag. Kein zusaetzliches Schwimmen."
+      "start_time": "19:30",
+      "type": "Swim",
+      "name": "Vereinsschwimmen – locker bis maximal 90 min",
+      "external_id": "coach-leo-2026-11-10-swim-optional",
+      "description": "Recovery swim\n- Lockeres Technik- und Grundlagenschwimmen 1h30m freeride intensity=recovery\n\nDie vollen 90 Minuten sind erlaubt, wenn du tagsueber normal essen und trinken kannst, keine Magen-Darm-Beschwerden hast und die Muedigkeit klar besser ist. Hinten oder in einer ruhigeren Bahn schwimmen, harte Sprints kontrollieren und keine grossen Paddles verwenden. Nach 45-60 Minuten beenden, falls Leistung oder Technik abfallen, die Arme ungewoehnlich schwer werden oder das Allgemeingefuehl schlechter wird. Ziel-RPE 3/10, kurzfristig maximal 5/10."
     },
     {
       "date": "2026-11-11",
