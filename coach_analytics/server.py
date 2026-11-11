@@ -17,7 +17,7 @@ from .trainer_portal import TrainerPortal
 
 
 class CoachServer(ThreadingHTTPServer):
-    def __init__(self, address, handler, root: Path):
+    def __init__(self, address, handler, root: Path, auto_sync: bool = True):
         super().__init__(address, handler)
         self.root = root
         self.static = Path(__file__).parent / "static"
@@ -26,14 +26,23 @@ class CoachServer(ThreadingHTTPServer):
         self.sync_state = {"running": False, "ok": None, "output": "", "error": ""}
         self.dataset = build_dataset(root)
         self.trainer = TrainerPortal(root)
+        if auto_sync:
+            self.start_sync()
 
     def rebuild(self):
         write_cache(self.root)
         self.dataset = build_dataset(self.root)
 
+    def start_sync(self) -> bool:
+        """Start one background sync, returning False when one is already active."""
+        if self.sync_state["running"]:
+            return False
+        self.sync_state = {"running": True, "ok": None, "output": "", "error": ""}
+        threading.Thread(target=self.run_sync, daemon=True, name="coach-leo-sync").start()
+        return True
+
     def run_sync(self):
         with self.sync_lock:
-            self.sync_state = {"running": True, "ok": None, "output": "", "error": ""}
             upload_command = [sys.executable, str(self.root / "Indoor_Trainer_Game_Controlles" / "pending_activity_uploads.py"), "--confirm"]
             sync_command = [sys.executable, str(self.root / "intervals_icu_tool" / "intervals_icu.py"), "sync", "--confirm"]
             try:
@@ -150,9 +159,8 @@ class Handler(SimpleHTTPRequestHandler):
                 return self.json_response(self.server.trainer.stop_workout(), HTTPStatus.ACCEPTED)
             except RuntimeError as exc:
                 return self.json_response({"error": str(exc)}, HTTPStatus.CONFLICT)
-        if self.server.sync_state["running"]:
+        if not self.server.start_sync():
             return self.json_response(self.server.sync_state, HTTPStatus.CONFLICT)
-        threading.Thread(target=self.server.run_sync, daemon=True).start()
         return self.json_response({"running": True}, HTTPStatus.ACCEPTED)
 
     def translate_path(self, path):

@@ -32,7 +32,7 @@
     <section id="overview" class="view active">
       <div id="totals" class="cards"></div>
       <div class="panel wide"><div class="panel-title"><h2>Fitness, fatigue and form</h2><select id="trend-range"><option value="30" selected>1 month</option><option value="90">3 months</option><option value="180">6 months</option><option value="365">1 year</option><option value="1095">3 years</option><option value="0">All history</option></select></div><div class="trend-kpis"><div><small>Date</small><strong id="trend-date">—</strong></div><div><small>Fitness</small><strong id="trend-fitness">—</strong></div><div><small>Fatigue</small><strong id="trend-fatigue">—</strong></div><div><small>Form</small><strong id="trend-form">—</strong></div><div id="trend-state-card"><small>State</small><strong id="trend-state">—</strong></div></div><div id="trend-chart" class="chart trend-chart"></div><p id="trend-period" class="muted"></p></div>
-      <div class="grid"><div class="panel"><h2>Weekly training time</h2><div id="weekly-chart" class="chart"></div></div><div class="panel"><h2>Sport distribution</h2><div id="sport-summary"></div></div></div>
+      <div class="grid"><div class="panel"><h2>Weekly training time</h2><div id="weekly-chart" class="chart"></div></div><div class="panel"><div class="panel-title"><h2>Sport distribution</h2><select id="sport-distribution-year" aria-label="Sport distribution period"><option value="">All</option></select></div><div id="sport-summary"></div></div></div>
       <div class="grid"><div class="panel"><h2>Weekly time in zones</h2><p class="muted">Uses power zones for rides, pace zones for running and swimming, then heart-rate zones as fallback. Activities without stored zone data are shown as unclassified.</p><div id="weekly-zone-chart" class="chart"></div></div><div class="panel"><h2>Load focus</h2><p class="muted">Rolling 28-day Coach Leo estimate. Dotted boxes show recommended ranges.</p><div id="load-focus-chart" class="load-focus-chart"></div><p id="load-focus-method" class="muted"></p></div></div>
     </section>
     <section id="yearly" class="view">
@@ -97,6 +97,6 @@
   <dialog id="calendar-dialog"><h2 id="calendar-dialog-title">Planned workout</h2><p id="calendar-dialog-meta" class="muted"></p><div id="calendar-dialog-description" class="diary-analysis"></div><button id="calendar-dialog-close">Close</button></dialog>
   <script src="/vendor/leaflet/leaflet.js"></script>
   <script src="/trainer.js"></script>
-  <script src="/app.js?v=20261111-sync2"></script>
+  <script src="/app.js?v=20261111-sport-year"></script>
 </body>
 </html>

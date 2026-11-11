@@ -164,7 +164,7 @@ See [`workout_catalog/README.md`](workout_catalog/README.md) for catalog schemas
 
 ## Downloading training and recovery data
 
-Coach Leo downloads data only when requested. Preview an incremental synchronization:
+Coach Leo synchronizes automatically once whenever the local dashboard starts. It uses the last successful incremental synchronization as its starting point and reuses unchanged local activity bundles. Preview the same incremental synchronization manually with:
 
 ```sh
 python3 intervals_icu_tool/intervals_icu.py sync
@@ -216,7 +216,7 @@ python3 intervals_icu_tool/intervals_icu.py sync --confirm
 
 Before downloading Intervals.icu changes, the dashboard also processes the local indoor-trainer upload queue. New FIT files in `Indoor_Trainer_Game_Controlles/recordings/` are uploaded, verified through the returned Intervals.icu activity ID, and marked with a matching `.upload.json` receipt. Files with a receipt are never uploaded again. On first activation, automatic uploads start with recordings from the previous two days so that older untracked files are not duplicated accidentally.
 
-After a successful download, the dashboard rebuilds its local analytics dataset and reloads. It does not create unattended background synchronization.
+After a successful download, the dashboard rebuilds its local analytics dataset and reloads. The startup synchronization runs once in the background for each dashboard process; **Sync data** remains available for an additional manual refresh. Older unchanged activity bundles are served from the local cache, while new activities, changed metadata and the latest two days are refreshed.
 
 Rebuild the private analytics cache without opening the dashboard:
 
