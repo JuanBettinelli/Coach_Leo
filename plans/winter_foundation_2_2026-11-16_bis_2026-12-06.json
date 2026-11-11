@@ -1,0 +1,255 @@
+{
+  "block_id": "winter-foundation-2-2026",
+  "date_range": "2026-11-16 to 2026-12-06",
+  "focus": "Progressive aerobic volume, durable running, maintained swim frequency and strength, with Viktoria-Cross as the final quality session",
+  "events": [
+    {
+      "date": "2026-11-16",
+      "start_time": "18:00",
+      "type": "Run",
+      "name": "Vereins-Dauerlauf – 55 min locker",
+      "external_id": "coach-leo-wf2-2026-11-16-run-easy",
+      "description": "Aerobic run\n- Sehr locker einlaufen 10m Z1 HR intensity=warmup\n- Ruhiger Dauerlauf 40m Z2 HR intensity=active\n- Locker auslaufen 5m Z1 HR intensity=cooldown\n\nGleichmaessig laufen und keine Gruppenbeschleunigung am Ende."
+    },
+    {
+      "date": "2026-11-16",
+      "start_time": "19:00",
+      "type": "WeightTraining",
+      "name": "Vereins-Kraft – Hauptsession",
+      "external_id": "coach-leo-wf2-2026-11-16-strength-main",
+      "description": "Strength\n- Mobility und Aktivierung 10m freeride\n- Ganzkoerper-Kraft 30m freeride\n- Core und Ruecken 5m freeride\n\nGrunduebungen kontrolliert, RPE 6-7/10 und mindestens zwei Wiederholungen im Tank. Kein Muskelversagen."
+    },
+    {
+      "date": "2026-11-17",
+      "start_time": "07:00",
+      "type": "Ride",
+      "name": "Indoor Grundlage – 40 min",
+      "external_id": "coach-leo-wf2-2026-11-17-bike-aerobic",
+      "description": "Aerobic ride\n- Locker einrollen 10m 50-60% intensity=warmup\n- Ruhige Grundlage 25m 60-68% intensity=active\n- Locker ausrollen 5m 50% intensity=cooldown\n\nGleichmaessige Kadenz 85-95 rpm, gute Ventilation und keine Leistungsspitzen. Bei weniger als sechs Stunden Schlaf auslassen."
+    },
+    {
+      "date": "2026-11-17",
+      "start_time": "19:30",
+      "type": "Swim",
+      "name": "Vereinsschwimmen – normal",
+      "external_id": "coach-leo-wf2-2026-11-17-swim",
+      "description": "Club swim\n- Vereinsschwimmen 1h15m freeride\n\nNormales Vereinsprogramm. Bei Schulterbeschwerden Rotation und Paddles reduzieren."
+    },
+    {
+      "date": "2026-11-18",
+      "start_time": "18:00",
+      "type": "Run",
+      "name": "Schwellenintervalle – 5 × 6 min",
+      "external_id": "coach-leo-wf2-2026-11-18-run-threshold",
+      "description": "Warmup\n- Locker einlaufen 15m Z1-Z2 HR intensity=warmup\n\nMain set 5x\n- Kontrollierte Schwelle 6m Z4 Pace\n- Locker traben 2m Z1 HR\n\nCooldown\n- Locker auslaufen 5m Z1 HR intensity=cooldown\n\nRPE in den Intervallen 7/10. Der erste Block muss kontrolliert wirken; keine Gruppendynamik oberhalb der Schwelle."
+    },
+    {
+      "date": "2026-11-18",
+      "start_time": "19:10",
+      "type": "WeightTraining",
+      "name": "Stabi nach Intervallen – reduziert",
+      "external_id": "coach-leo-wf2-2026-11-18-strength-light",
+      "description": "Stability\n- Mobility 5m freeride\n- Core, Ruecken und Schulterblattkontrolle 25m freeride\n- Locker dehnen 5m freeride\n\nKeine schwere Beinkraft nach den Intervallen."
+    },
+    {
+      "date": "2026-11-19",
+      "start_time": "07:00",
+      "type": "Ride",
+      "name": "Indoor Recovery – 30 min",
+      "external_id": "coach-leo-wf2-2026-11-19-bike-recovery",
+      "description": "Recovery ride\n- Sehr locker fahren 25m 50-57% intensity=recovery\n- Locker ausrollen 5m 45% intensity=cooldown\n\nNur Beine bewegen, RPE maximal 2/10. Bei Schlafmangel auslassen."
+    },
+    {
+      "date": "2026-11-19",
+      "start_time": "19:30",
+      "type": "Swim",
+      "name": "Vereinsschwimmen – normal",
+      "external_id": "coach-leo-wf2-2026-11-19-swim",
+      "description": "Club swim\n- Vereinsschwimmen 1h15m freeride\n\nNormales Vereinsprogramm, Intensitaet nach Trainerplan."
+    },
+    {
+      "date": "2026-11-20",
+      "start_time": "16:30",
+      "type": "Run",
+      "name": "Langer aerober Lauf – 65 min",
+      "external_id": "coach-leo-wf2-2026-11-20-run-long",
+      "description": "Long aerobic run\n- Sehr locker einlaufen 10m Z1 HR intensity=warmup\n- Ruhiger Dauerlauf 50m Z2 HR intensity=active\n- Locker auslaufen 5m Z1 HR intensity=cooldown\n\nFlache bis leicht wellige Strecke, keine Endbeschleunigung. Trinken nur nach Bedarf."
+    },
+    {
+      "date": "2026-11-21",
+      "start_time": "08:00",
+      "type": "Swim",
+      "name": "Vereinsschwimmen – normal",
+      "external_id": "coach-leo-wf2-2026-11-21-swim",
+      "description": "Club swim\n- Vereinsschwimmen 1h freeride\n\nNormales Vereinsprogramm. Vor der Radausfahrt direkt Kohlenhydrate und Fluessigkeit zufuehren."
+    },
+    {
+      "date": "2026-11-21",
+      "start_time": "09:30",
+      "type": "Ride",
+      "name": "Grundlagenausfahrt – 1 h 30 min",
+      "external_id": "coach-leo-wf2-2026-11-21-bike-endurance",
+      "description": "Endurance ride\n- Locker einrollen 15m 50-60% intensity=warmup\n- Ruhige Grundlage 1h05m 60-70% intensity=active\n- Locker ausrollen 10m 50% intensity=cooldown\n\nDraussen nach RPE 3/10 beziehungsweise Z2-Herzfrequenz, indoor nach Leistung. Flache bis wellige Strecke, keine harten Antritte."
+    },
+    {
+      "date": "2026-11-23",
+      "start_time": "18:00",
+      "type": "Run",
+      "name": "Vereins-Dauerlauf – 60 min locker",
+      "external_id": "coach-leo-wf2-2026-11-23-run-easy",
+      "description": "Aerobic run\n- Sehr locker einlaufen 10m Z1 HR intensity=warmup\n- Ruhiger Dauerlauf 45m Z2 HR intensity=active\n- Locker auslaufen 5m Z1 HR intensity=cooldown\n\nLocker mit der Gruppe, keine Endbeschleunigung."
+    },
+    {
+      "date": "2026-11-23",
+      "start_time": "19:05",
+      "type": "WeightTraining",
+      "name": "Vereins-Kraft – Hauptsession",
+      "external_id": "coach-leo-wf2-2026-11-23-strength-main",
+      "description": "Strength\n- Mobility und Aktivierung 10m freeride\n- Ganzkoerper-Kraft 30m freeride\n- Core und Ruecken 5m freeride\n\nGleiche Hauptuebungen wie in der Vorwoche. Nur Gewicht oder Wiederholungen leicht steigern, nicht beides. RPE maximal 7/10."
+    },
+    {
+      "date": "2026-11-24",
+      "start_time": "07:00",
+      "type": "Ride",
+      "name": "Indoor Grundlage – 45 min",
+      "external_id": "coach-leo-wf2-2026-11-24-bike-aerobic",
+      "description": "Aerobic ride\n- Locker einrollen 10m 50-60% intensity=warmup\n- Ruhige Grundlage 30m 62-70% intensity=active\n- Locker ausrollen 5m 50% intensity=cooldown\n\nKadenz 85-95 rpm, kontrollierte Atmung und keine Tempoabschnitte. Bei Schlafmangel auslassen."
+    },
+    {
+      "date": "2026-11-24",
+      "start_time": "19:30",
+      "type": "Swim",
+      "name": "Vereinsschwimmen – normal",
+      "external_id": "coach-leo-wf2-2026-11-24-swim",
+      "description": "Club swim\n- Vereinsschwimmen 1h15m freeride\n\nNormales Vereinsprogramm. CSS aus dem Test als Orientierung verwenden, sobald ausgewertet."
+    },
+    {
+      "date": "2026-11-25",
+      "start_time": "18:00",
+      "type": "Run",
+      "name": "Schwellenintervalle – 3 × 10 min",
+      "external_id": "coach-leo-wf2-2026-11-25-run-threshold",
+      "description": "Warmup\n- Locker einlaufen 15m Z1-Z2 HR intensity=warmup\n\nMain set 3x\n- Gleichmaessige Schwelle 10m Z4 Pace\n- Locker traben 3m Z1 HR\n\nCooldown\n- Locker auslaufen 10m Z1 HR intensity=cooldown\n\nRPE 7-8/10. Alle drei Abschnitte gleichmaessig; kein schneller erster Block. Bei schlechtem Untergrund nach Aufwand statt Pace laufen."
+    },
+    {
+      "date": "2026-11-25",
+      "start_time": "19:10",
+      "type": "WeightTraining",
+      "name": "Stabi nach Intervallen – reduziert",
+      "external_id": "coach-leo-wf2-2026-11-25-strength-light",
+      "description": "Stability\n- Mobility 5m freeride\n- Core, Ruecken und Schulterblattkontrolle 25m freeride\n- Locker dehnen 5m freeride\n\nKeine schweren Kniebeugen oder einbeinigen Belastungen nach den langen Intervallen."
+    },
+    {
+      "date": "2026-11-26",
+      "start_time": "07:00",
+      "type": "Ride",
+      "name": "Indoor Recovery – 30 min",
+      "external_id": "coach-leo-wf2-2026-11-26-bike-recovery",
+      "description": "Recovery ride\n- Sehr locker fahren 25m 50-57% intensity=recovery\n- Locker ausrollen 5m 45% intensity=cooldown\n\nNur bei normaler Erholung. Sonst Schlaf priorisieren."
+    },
+    {
+      "date": "2026-11-26",
+      "start_time": "19:30",
+      "type": "Swim",
+      "name": "Vereinsschwimmen – normal",
+      "external_id": "coach-leo-wf2-2026-11-26-swim",
+      "description": "Club swim\n- Vereinsschwimmen 1h15m freeride\n\nNormales Vereinsprogramm."
+    },
+    {
+      "date": "2026-11-27",
+      "start_time": "16:00",
+      "type": "Run",
+      "name": "Langer aerober Lauf – 75 min",
+      "external_id": "coach-leo-wf2-2026-11-27-run-long",
+      "description": "Long aerobic run\n- Sehr locker einlaufen 10m Z1 HR intensity=warmup\n- Ruhiger Dauerlauf 60m Z2 HR intensity=active\n- Locker auslaufen 5m Z1 HR intensity=cooldown\n\nLockere, vertraute Strecke. Kein Tempofinish. Bei wiederkehrenden Fussschmerzen sofort kuerzen."
+    },
+    {
+      "date": "2026-11-28",
+      "start_time": "08:00",
+      "type": "Swim",
+      "name": "Vereinsschwimmen – normal",
+      "external_id": "coach-leo-wf2-2026-11-28-swim",
+      "description": "Club swim\n- Vereinsschwimmen 1h freeride\n\nNormales Vereinsprogramm. Direkt danach essen und trinken."
+    },
+    {
+      "date": "2026-11-28",
+      "start_time": "09:30",
+      "type": "Ride",
+      "name": "Lange Grundlagenausfahrt – 2 h",
+      "external_id": "coach-leo-wf2-2026-11-28-bike-endurance",
+      "description": "Long endurance ride\n- Locker einrollen 15m 50-60% intensity=warmup\n- Ruhige Grundlage 1h35m 60-70% intensity=active\n- Locker ausrollen 10m 50% intensity=cooldown\n\nDraussen nach RPE 3/10 und Z2-Herzfrequenz, indoor nach Leistung. Ab 60 Minuten 40-60 g Kohlenhydrate pro Stunde zufuehren. Keine zusaetzliche Laufeinheit."
+    },
+    {
+      "date": "2026-11-30",
+      "start_time": "18:00",
+      "type": "Run",
+      "name": "Vereins-Dauerlauf – Rennwoche 50 min",
+      "external_id": "coach-leo-wf2-2026-11-30-run-easy",
+      "description": "Easy run\n- Sehr locker einlaufen 10m Z1 HR intensity=warmup\n- Lockerer Dauerlauf 35m Z2 HR intensity=recovery\n- Locker auslaufen 5m Z1 HR intensity=cooldown\n\nLocker bleiben und keine Zusatzkilometer sammeln."
+    },
+    {
+      "date": "2026-11-30",
+      "start_time": "19:00",
+      "type": "WeightTraining",
+      "name": "Kraft in der Rennwoche – reduziert",
+      "external_id": "coach-leo-wf2-2026-11-30-strength-reduced",
+      "description": "Reduced strength\n- Mobility und Aktivierung 10m freeride\n- Ganzkoerper-Kraft leicht 20m freeride\n- Core 10m freeride\n\nRPE maximal 5/10, keine Saetze bis zur Erschoepfung und kein Muskelkater provozieren."
+    },
+    {
+      "date": "2026-12-01",
+      "start_time": "07:00",
+      "type": "Ride",
+      "name": "Indoor Grundlage – 35 min locker",
+      "external_id": "coach-leo-wf2-2026-12-01-bike-easy",
+      "description": "Easy aerobic ride\n- Locker einrollen 5m 50% intensity=warmup\n- Ruhige Grundlage 25m 55-65% intensity=recovery\n- Locker ausrollen 5m 45-50% intensity=cooldown\n\nLocker und ohne Belastungsspitzen."
+    },
+    {
+      "date": "2026-12-01",
+      "start_time": "19:30",
+      "type": "Swim",
+      "name": "Vereinsschwimmen – normal",
+      "external_id": "coach-leo-wf2-2026-12-01-swim",
+      "description": "Club swim\n- Vereinsschwimmen 1h15m freeride\n\nNormales Programm, aber keine zusaetzlichen harten Wiederholungen."
+    },
+    {
+      "date": "2026-12-02",
+      "start_time": "18:00",
+      "type": "Run",
+      "name": "Laufaktivierung – 6 × 1 min",
+      "external_id": "coach-leo-wf2-2026-12-02-run-activation",
+      "description": "Warmup\n- Locker einlaufen 15m Z1-Z2 HR intensity=warmup\n\nActivation 6x\n- Zuegig und technisch sauber 1m Z4-Z5 Pace\n- Locker traben 1m30s Z1 HR\n\nCooldown\n- Locker auslaufen 15m Z1 HR intensity=cooldown\n\nSchnell, aber nicht maximal. Die Einheit soll die Beine aktivieren, nicht ermueden."
+    },
+    {
+      "date": "2026-12-02",
+      "start_time": "19:00",
+      "type": "WeightTraining",
+      "name": "Stabi vor dem Crosslauf – leicht",
+      "external_id": "coach-leo-wf2-2026-12-02-strength-light",
+      "description": "Light stability\n- Mobility 10m freeride\n- Oberkoerper, Core und Schulterblattkontrolle 20m freeride\n\nKeine schwere Beinkraft und keine Plyometrie."
+    },
+    {
+      "date": "2026-12-03",
+      "start_time": "07:00",
+      "type": "Ride",
+      "name": "Indoor Recovery – 25 min optional",
+      "external_id": "coach-leo-wf2-2026-12-03-bike-recovery",
+      "description": "Optional recovery ride\n- Sehr locker fahren 20m 45-55% intensity=recovery\n- Locker ausrollen 5m 45% intensity=cooldown\n\nNur fahren, wenn du dich danach frischer fuehlst. Sonst Schlaf priorisieren."
+    },
+    {
+      "date": "2026-12-03",
+      "start_time": "19:30",
+      "type": "Swim",
+      "name": "Vereinsschwimmen – locker vor Rennen",
+      "external_id": "coach-leo-wf2-2026-12-03-swim-easy",
+      "description": "Easy swim\n- Lockeres Vereinsschwimmen 1h freeride intensity=recovery\n\nKeine maximalen Sprints und keine grossen Paddles. Bei schweren Armen nach 45 Minuten beenden."
+    },
+    {
+      "date": "2026-12-05",
+      "start_time": "13:45",
+      "type": "Run",
+      "name": "Winterlaufserie 3 – Viktoria-Cross 9,6 km",
+      "external_id": "coach-leo-wf2-2026-12-05-race-viktoria-cross",
+      "description": "Warmup\n- Sehr locker einlaufen 10m Z1 HR intensity=warmup\n- Progressiv steigern 5m ramp Z1-Z2 HR intensity=warmup\n\nActivation 4x\n- Locker schnell und technisch sauber 20s Z4-Z5 Pace\n- Sehr locker traben 1m Z1 HR\n\nRace\n- Viktoria-Cross 9.6km freeride\n\nCooldown\n- Erst gehen dann locker auslaufen 10m Z1 HR intensity=cooldown\n\nHarte Laufeinheit der Woche. Nach Aufwand statt Pace steuern und die erste Runde kontrollieren."
+    }
+  ]
+}
