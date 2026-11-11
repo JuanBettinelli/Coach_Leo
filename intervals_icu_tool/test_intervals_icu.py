@@ -178,6 +178,24 @@ class PlanTests(unittest.TestCase):
             self.assertIn("Updated note", (folder / "intervals_notes.md").read_text())
             self.assertEqual(b"raw-one", (folder / "original.fit.gz").read_bytes())
 
+    def test_activity_folder_is_reused_after_remote_name_change(self):
+        original = {
+            "id": "i-renamed",
+            "start_date_local": "2026-08-05T19:00:00",
+            "type": "Run",
+            "name": "Original name",
+        }
+        changed = {**original, "name": "Edited in Intervals"}
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            folder = intervals_icu.write_activity_bundle(original, [], b"raw", root)
+            self.assertEqual(folder, intervals_icu.activity_folder(root, changed))
+            updated = intervals_icu.write_activity_bundle(changed, [{"content": "New note"}], b"", root)
+            self.assertEqual(folder, updated)
+            self.assertEqual("Edited in Intervals", json.loads((folder / "summary.json").read_text())["name"])
+            self.assertIn("New note", (folder / "intervals_notes.md").read_text())
+            self.assertEqual(1, len(list((root / "2026").iterdir())))
+
     def test_invalid_date_range_is_rejected(self):
         with self.assertRaises(intervals_icu.ToolError):
             intervals_icu.validate_date_range("2026-08-10", "2026-08-01")
@@ -244,6 +262,22 @@ class PlanTests(unittest.TestCase):
             (root / "last_wellness_download.json").write_text(json.dumps({"newest": "2026-08-10"}))
             start = intervals_icu.sync_start_date(root, None, intervals_icu.dt.date(2026, 8, 13), 14)
             self.assertEqual(intervals_icu.dt.date(2026, 7, 27), start)
+
+    def test_sync_start_prefers_last_successful_incremental_sync(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "last_download.json").write_text(json.dumps({"newest": "2026-08-12"}))
+            (root / "last_incremental_sync.json").write_text(json.dumps({"newest": "2026-11-11"}))
+            start = intervals_icu.sync_start_date(root, None, intervals_icu.dt.date(2026, 11, 12), 14)
+            self.assertEqual(intervals_icu.dt.date(2026, 10, 28), start)
+
+    def test_activity_metadata_cache_detects_remote_changes(self):
+        activity = {"id": "i1", "start_date_local": "2026-11-01T10:00:00", "type": "Run", "name": "Original", "description": "Easy"}
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            intervals_icu.write_activity_bundle(activity, [], b"raw", root)
+            self.assertFalse(intervals_icu.activity_metadata_changed(activity, root))
+            self.assertTrue(intervals_icu.activity_metadata_changed({**activity, "description": "Updated"}, root))
 
     def test_activity_and_wellness_completeness_detection(self):
         activity = {"id": "i1", "start_date_local": "2026-08-12T10:00:00", "name": "Run"}

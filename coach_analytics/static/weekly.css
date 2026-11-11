@@ -1,0 +1,49 @@
+.weekly-area-chart,
+#weekly-chart {
+  position: relative;
+  overflow: visible;
+}
+#weekly-zone-chart { position: relative; overflow: visible; }
+.load-focus-chart { display: grid; gap: 18px; margin: 24px 0 18px; }
+.focus-label { display: flex; justify-content: space-between; margin-bottom: 6px; }
+.focus-label span { font-size: 18px; font-weight: 700; }
+.focus-track { height: 30px; position: relative; border-radius: 6px; background: #eceae3; overflow: visible; }
+.focus-value { position: absolute; left: 0; top: 5px; height: 20px; border-radius: 4px; }
+.focus-recommended { position: absolute; top: 0; height: 30px; border: 2px dashed #777f7b; border-radius: 5px; z-index: 2; }
+.focus-row small { color: var(--muted); display: block; margin-top: 4px; }
+.trainer-heading-actions { display: flex; gap: 10px; align-items: center; }
+.weekly-legend {
+  flex-wrap: wrap;
+  margin-bottom: 4px;
+}
+.weekly-legend span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.weekly-legend i,
+.weekly-tooltip-rows i {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+}
+.weekly-tooltip-rows {
+  display: grid;
+  gap: 3px;
+  margin-top: 7px;
+}
+.weekly-tooltip-rows span {
+  display: grid;
+  grid-template-columns: 10px 1fr auto;
+  gap: 6px;
+  align-items: center;
+}
+.weekly-tooltip-rows b { font-weight: 650; }
+.weekly-tooltip strong,
+.weekly-tooltip em { display: block; }
+.weekly-tooltip em {
+  font-style: normal;
+  color: #c8d7d1;
+  margin-top: 2px;
+}

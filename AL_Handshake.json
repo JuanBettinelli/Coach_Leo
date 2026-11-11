@@ -17,7 +17,9 @@
       "manual activity and wellness synchronization",
       "Garmin and Strava archive ingestion",
       "append-only performance-profile history",
-      "searchable reusable workout catalog"
+      "searchable reusable workout catalog",
+      "native offline training and wellness analytics",
+      "local structured indoor-trainer execution and recording"
     ],
     "non_goals": [
       "medical diagnosis",
@@ -46,7 +48,7 @@
       },
       "strava": {
         "direct_api": false,
-        "integration": "optional local Strava bulk archive"
+        "integration": "optional local Strava bulk archive; live API synchronization disabled"
       }
     }
   },
@@ -67,6 +69,11 @@
     "performance_current": "performance_profile/current.json",
     "performance_history": "performance_profile/history.csv",
     "performance_entries": "performance_profile/entries/",
+    "analytics_cli": "coach_dashboard.py",
+    "analytics_module": "coach_analytics/",
+    "indoor_trainer_module": "Indoor_Trainer_Game_Controlles/",
+    "indoor_trainer_worker": "Indoor_Trainer_Game_Controlles/trainer_worker.py",
+    "analytics_cache_private": "3_Intervals_Download/.coach_analytics/dataset.json",
     "strava_archive_private": "1_Strava_Bulk_Download/",
     "garmin_archive_private": "2_Garmin_Bulk_Download/",
     "local_downloads_private": "3_Intervals_Download/"
@@ -134,6 +141,14 @@
     ]
   },
   "capabilities": {
+    "indoor_trainer": {
+      "interface": "python3 coach_dashboard.py dashboard -> Indoor trainer",
+      "supported": "normal time-based structured Ride workouts stored in plans/",
+      "runtime": "shared with 9_MarioKart_Intervals_Workout.py",
+      "start_stop": "browser start plus safe Finish and save; one active session maximum",
+      "outputs": "recordings/YYYY-MM-DD/*.fit plus matching *.raw.jsonl",
+      "excluded_from_browser": "legacy presets, controller-only, cadence-only and other special modes"
+    },
     "calendar": {
       "validate_plan": "python3 intervals_icu_tool/intervals_icu.py validate PLAN.json",
       "preview_upload": "python3 intervals_icu_tool/intervals_icu.py upload PLAN.json",
@@ -175,6 +190,13 @@
       "rebuild": "python3 performance_profile/performance_profile.py rebuild",
       "garmin_history_preview": "python3 performance_profile/performance_profile.py import-garmin",
       "garmin_history_confirm": "python3 performance_profile/performance_profile.py import-garmin --confirm"
+    },
+    "analytics": {
+      "dashboard": "python3 coach_dashboard.py dashboard",
+      "rebuild_cache": "python3 coach_dashboard.py rebuild",
+      "local_url": "http://127.0.0.1:8765",
+      "sync_button_action": "python3 intervals_icu_tool/intervals_icu.py sync --confirm followed by analytics cache rebuild",
+      "privacy": "localhost only; cache is stored under the ignored private download directory"
     }
   },
   "data_contracts": {

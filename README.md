@@ -18,6 +18,10 @@ LLMs and coding assistants should read [`AL_Handshake.json`](AL_Handshake.json) 
 - Detect missing or incomplete recent data without entering a date range.
 - Maintain FTP, LTHR, pace, CSS, zones, and other performance metrics as a dated history.
 - Preserve manually written training diaries when downloaded data is refreshed.
+- Analyze the complete offline archive in a local interactive dashboard.
+- Calculate fitness, fatigue, form, weekly volume, sport distribution, activity peaks, FIT streams, and recovery relationships.
+- Browse completed activities and locally stored Coach Leo plans together in a monthly calendar, with direct links to activity analysis.
+- Trigger the existing manual Intervals.icu synchronization from the dashboard and rebuild analytics afterward.
 
 ## Requirements
 
@@ -27,6 +31,8 @@ LLMs and coding assistants should read [`AL_Handshake.json`](AL_Handshake.json) 
 - An Intervals.icu account and API key for remote operations
 
 The core Coach Leo tools use the Python standard library and do not require a package installation.
+
+Detailed FIT-stream analysis is enabled automatically when the optional `fit-tool` package is available. The dashboard remains usable without it; activity summaries, load, volume, zones, wellness and diary analysis use the locally downloaded JSON data.
 
 ## Installation
 
@@ -183,6 +189,73 @@ Add `--confirm` after reviewing the preview.
 
 Each activity bundle can contain Intervals.icu metadata, messages, a readable notes file, the original activity file, and `training_diary.md`. The diary is never overwritten during later synchronization.
 
+## Offline analytics dashboard
+
+Open the local Coach Leo dashboard:
+
+```sh
+python3 coach_dashboard.py dashboard
+```
+
+The dashboard is served only on `127.0.0.1` and normally opens at [http://127.0.0.1:8765](http://127.0.0.1:8765). It provides:
+
+- Fitness/CTL, fatigue/ATL and form/TSB using 42-day and 7-day exponential models.
+- Weekly duration, distance, load, elevation and sport distribution.
+- Searchable activity history with training-diary context.
+- Activity metrics, zones, decoupling, efficiency and variability.
+- Interactive GPS routes on an OpenStreetMap basemap, with a local trace-only fallback when map tiles are unavailable.
+- FIT-stream inspection and duration-specific power, heart-rate and speed peaks.
+- Current threshold and performance-profile context.
+- Sleep, HRV, resting-heart-rate, readiness and descriptive load relationships.
+
+The download portion of **Sync data** performs the same confirmed manual operation as:
+
+```sh
+python3 intervals_icu_tool/intervals_icu.py sync --confirm
+```
+
+Before downloading Intervals.icu changes, the dashboard also processes the local indoor-trainer upload queue. New FIT files in `Indoor_Trainer_Game_Controlles/recordings/` are uploaded, verified through the returned Intervals.icu activity ID, and marked with a matching `.upload.json` receipt. Files with a receipt are never uploaded again. On first activation, automatic uploads start with recordings from the previous two days so that older untracked files are not duplicated accidentally.
+
+After a successful download, the dashboard rebuilds its local analytics dataset and reloads. It does not create unattended background synchronization.
+
+Rebuild the private analytics cache without opening the dashboard:
+
+```sh
+python3 coach_dashboard.py rebuild
+```
+
+The cache is stored inside `3_Intervals_Download/.coach_analytics/`, so it remains private and excluded from Git together with the source dataset.
+
+### Reconstruct historical time in zones
+
+Preview how many archived activities have an original FIT file but no native zone-time data:
+
+```sh
+python3 -m coach_analytics.reconstruct_zones
+```
+
+Run the resumable reconstruction:
+
+```sh
+python3 -m coach_analytics.reconstruct_zones --confirm
+```
+
+The migration uses the FTP or sport-specific LTHR that was valid on each activity date. Cycling prefers recorded power and falls back to cycling heart rate; running uses running heart rate. It never applies a future threshold to an older activity. At least five minutes and 25% sensor coverage are required. Activities without a matching threshold or sufficient sensor data remain unclassified.
+
+Results are checkpointed after every activity in `3_Intervals_Download/.coach_analytics/reconstructed_zones.json`. Pressing `Ctrl+C` requests a clean stop after the current FIT file; running the same command later resumes the remaining activities. Native Intervals.icu zone times always take priority over reconstructed values. Use `--force` only when threshold history or the reconstruction model has changed and all cached results should be recalculated.
+
+## Running structured indoor workouts
+
+The dashboard's **Indoor trainer** page runs normal structured cycling workouts stored in `plans/`. Select a workout, confirm the FTP used to resolve percentage targets, and choose **Start workout**. Coach Leo then:
+
+- connects to the configured trainer and sensors;
+- applies the structured ERG targets through the shared workout runtime;
+- displays the complete future power profile, current step, remaining time, target power, measured power, cadence, and heart rate;
+- records raw sensor data and a FIT activity locally;
+- safely releases trainer control when the workout completes or **Finish and save** is selected.
+
+Only one workout can run at a time. Closing the dashboard server also requests a safe finish. Legacy game presets and sensor-only modes are intentionally not exposed in the browser; the integrated path is limited to ordinary structured workouts.
+
 ## Importing historical archives
 
 Place extracted archives in the corresponding private directories:
@@ -240,6 +313,9 @@ See [`performance_profile/README.md`](performance_profile/README.md) for the met
 | `plans/` | Versioned planned-workout JSON files | Tracked |
 | `workout_catalog/` | Searchable reusable workout templates | Tracked |
 | `performance_profile/` | Append-only measurements and generated current/history views | Tracked |
+| `coach_analytics/` | Native offline analysis engine, local server, dashboard and tests | Tracked |
+| `coach_dashboard.py` | Dashboard and cache-rebuild command | Tracked |
+| `Indoor_Trainer_Game_Controlles/` | Smart-trainer, sensor, controller and ERG workout runtime integrated with Coach Leo | Code tracked; device identities and recordings private |
 | `4_DocSwim/` | Authorized DocSwim source material and related import resources | Source-dependent |
 | `1_Strava_Bulk_Download/` | Raw Strava archive | Private, ignored |
 | `2_Garmin_Bulk_Download/` | Raw Garmin archive | Private, ignored |

@@ -1,0 +1,25 @@
+.activity-map.leaflet-container {
+  display: block;
+  background: #dce4e4;
+  font-family: inherit;
+}
+.activity-map .leaflet-control-attribution {
+  font-size: 10px;
+}
+.activity-map .leaflet-attribution-flag {
+  display: none !important;
+}
+.activity-map .leaflet-control-zoom a {
+  color: var(--green);
+}
+.map-offline-note {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  padding: 4px 7px;
+  border-radius: 5px;
+  background: rgba(255,255,255,.88);
+  color: var(--muted);
+  font-size: 10px;
+}
+#activity-map { position: relative; }

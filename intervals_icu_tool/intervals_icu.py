@@ -298,6 +298,20 @@ def activity_folder(output_dir: Path, activity: dict[str, Any]) -> Path:
     local_start = str(activity.get("start_date_local") or activity.get("start_date") or "")
     year = local_start[:4] if len(local_start) >= 4 else "unknown-year"
     year_dir = output_dir / year
+    activity_id = str(activity.get("id") or "")
+    if activity_id and year_dir.exists():
+        # Names and dates can be edited in Intervals.icu. Resolve an existing
+        # bundle by its stable activity ID before constructing a new folder,
+        # otherwise a renamed activity would be duplicated locally.
+        for candidate in year_dir.iterdir():
+            summary = candidate / "summary.json"
+            if not candidate.is_dir() or not summary.exists():
+                continue
+            try:
+                if str(json.loads(summary.read_text(encoding="utf-8")).get("id") or "") == activity_id:
+                    return candidate
+            except (OSError, json.JSONDecodeError):
+                continue
     strava_id = activity.get("strava_id")
     if strava_id and year_dir.exists():
         matches = sorted(year_dir.glob(f"????-??-??_strava-{strava_id}_*"))
@@ -755,6 +769,9 @@ def sync_start_date(output_dir: Path, explicit_since: str | None, today: dt.date
             return dt.date.fromisoformat(explicit_since)
         except ValueError as exc:
             raise ToolError("--since must use YYYY-MM-DD") from exc
+    incremental = _manifest_newest(output_dir / "last_incremental_sync.json")
+    if incremental is not None:
+        return incremental - dt.timedelta(days=lookback_days)
     newest_dates = [
         value for value in (
             _manifest_newest(output_dir / "last_download.json"),
@@ -763,6 +780,17 @@ def sync_start_date(output_dir: Path, explicit_since: str | None, today: dt.date
     ]
     anchor = min(newest_dates) if newest_dates else today
     return anchor - dt.timedelta(days=lookback_days)
+
+
+def activity_metadata_changed(activity: dict[str, Any], output_dir: Path) -> bool:
+    """Compare fields present in the activity-list response with the local summary."""
+    summary = activity_folder(output_dir, activity) / "summary.json"
+    try:
+        local = json.loads(summary.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return True
+    fields = ("name", "description", "icu_rpe", "feel", "type", "start_date_local")
+    return any(key in activity and activity.get(key) != local.get(key) for key in fields)
 
 
 def activity_bundle_complete(activity: dict[str, Any], output_dir: Path) -> bool:
@@ -805,6 +833,18 @@ def sync_missing(
     newest = today
     activities = get_activities(oldest.isoformat(), newest.isoformat())
     missing_activities = [item for item in activities if not activity_bundle_complete(item, output_dir)]
+    recent_refresh_date = today - dt.timedelta(days=1)
+    refresh_activities = []
+    for item in activities:
+        if item in missing_activities:
+            continue
+        try:
+            item_date = dt.date.fromisoformat(str(item.get("start_date_local") or "")[:10])
+        except ValueError:
+            item_date = today
+        if item_date >= recent_refresh_date or activity_metadata_changed(item, output_dir):
+            refresh_activities.append(item)
+    skipped_activities = [item for item in activities if item not in missing_activities and item not in refresh_activities]
     wellness_days = get_wellness(oldest.isoformat(), newest.isoformat())
     missing_wellness = [item for item in wellness_days if wellness_record_incomplete(item, output_dir, today)]
 
@@ -813,6 +853,9 @@ def sync_missing(
     print(f"Missing/incomplete activity bundles: {len(missing_activities)}")
     for activity in missing_activities:
         print(f"  {str(activity.get('start_date_local') or '')[:10]}  {activity.get('type', ''):<12} {activity.get('name', '')} [{activity.get('id', '')}]")
+    print(f"Existing activity bundles to refresh: {len(refresh_activities)}")
+    print(f"Unchanged activity bundles served from local cache: {len(skipped_activities)}")
+    print("  New or changed metadata and the latest two days are refreshed; unchanged older bundles use the local cache.")
     print(f"Remote wellness days checked: {len(wellness_days)}")
     print(f"Missing/incomplete wellness days: {len(missing_wellness)}")
     for day in missing_wellness:
@@ -830,19 +873,38 @@ def sync_missing(
         print("\nPreview only. Re-run with --confirm to download missing data and import new Garmin profile values.")
         return
 
-    for activity in missing_activities:
+    refreshed_ids = []
+    downloaded_ids = []
+    missing_ids = {str(item.get("id") or "") for item in missing_activities}
+    process_activities = [item for item in activities if item in missing_activities or item in refresh_activities]
+    for activity in process_activities:
         activity_id = str(activity.get("id") or "")
+        if not activity_id:
+            continue
+        detail = api_request("GET", f"/activity/{activity_id}") or {}
+        if not isinstance(detail, dict):
+            detail = {}
+        current = {**activity, **detail}
         messages = api_request("GET", f"/activity/{activity_id}/messages") or []
-        original_file, original_unavailable = download_activity_original(activity_id)
+        incomplete = activity_id in missing_ids
+        if incomplete:
+            original_file, original_unavailable = download_activity_original(activity_id)
+        else:
+            original_file, original_unavailable = b"", False
         folder = write_activity_bundle(
-            activity,
+            current,
             messages if isinstance(messages, list) else [],
             original_file,
             output_dir,
             original_unavailable,
         )
-        suffix = " (metadata only; no original file)" if original_unavailable else ""
-        print(f"Downloaded activity: {folder}{suffix}")
+        if incomplete:
+            downloaded_ids.append(activity_id)
+            suffix = " (metadata only; no original file)" if original_unavailable else ""
+            print(f"Downloaded activity: {folder}{suffix}")
+        else:
+            refreshed_ids.append(activity_id)
+            print(f"Refreshed activity metadata and notes: {folder}")
     for day in missing_wellness:
         folder = write_wellness_day(day, output_dir)
         print(f"Downloaded wellness: {folder}")
@@ -851,7 +913,9 @@ def sync_missing(
         "synced_at": dt.datetime.now(dt.timezone.utc).isoformat(),
         "oldest": oldest.isoformat(), "newest": newest.isoformat(),
         "activities_checked": len(activities),
-        "activities_downloaded": [item.get("id") for item in missing_activities],
+        "activities_downloaded": downloaded_ids,
+        "activities_refreshed": refreshed_ids,
+        "activities_cached": [str(item.get("id") or "") for item in skipped_activities],
         "wellness_checked": len(wellness_days),
         "wellness_downloaded": [item.get("id") for item in missing_wellness],
     }

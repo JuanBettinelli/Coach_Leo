@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Coach Leo Analytics</title>
+  <link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/analysis.css">
+  <link rel="stylesheet" href="/calendar.css">
+  <link rel="stylesheet" href="/weekly.css">
+  <link rel="stylesheet" href="/map.css">
+  <link rel="stylesheet" href="/trainer.css">
+</head>
+<body>
+  <header>
+    <div><span class="eyebrow">COACH LEO</span><h1>Training analytics</h1></div>
+    <div class="actions"><span id="updated"></span><button id="sync">Sync data</button><button id="stop-coach" class="danger">Stop Coach Leo</button></div>
+  </header>
+  <nav>
+    <button class="tab active" data-view="overview">Overview</button>
+    <button class="tab" data-view="yearly">Yearly progression</button>
+    <button class="tab" data-view="calendar">Calendar</button>
+    <button class="tab" data-view="zones">Zones</button>
+    <button class="tab" data-view="activities">Activities</button>
+    <button class="tab" data-view="performance">Performance</button>
+    <button class="tab" data-view="recovery">Recovery</button>
+    <button class="tab" data-view="trainer">Indoor trainer</button>
+    <button class="tab" data-view="trainer-live">Workout display</button>
+  </nav>
+  <main>
+    <section id="overview" class="view active">
+      <div id="totals" class="cards"></div>
+      <div class="panel wide"><div class="panel-title"><h2>Fitness, fatigue and form</h2><select id="trend-range"><option value="30" selected>1 month</option><option value="90">3 months</option><option value="180">6 months</option><option value="365">1 year</option><option value="1095">3 years</option><option value="0">All history</option></select></div><div class="trend-kpis"><div><small>Date</small><strong id="trend-date">—</strong></div><div><small>Fitness</small><strong id="trend-fitness">—</strong></div><div><small>Fatigue</small><strong id="trend-fatigue">—</strong></div><div><small>Form</small><strong id="trend-form">—</strong></div><div id="trend-state-card"><small>State</small><strong id="trend-state">—</strong></div></div><div id="trend-chart" class="chart trend-chart"></div><p id="trend-period" class="muted"></p></div>
+      <div class="grid"><div class="panel"><h2>Weekly training time</h2><div id="weekly-chart" class="chart"></div></div><div class="panel"><h2>Sport distribution</h2><div id="sport-summary"></div></div></div>
+      <div class="grid"><div class="panel"><h2>Weekly time in zones</h2><p class="muted">Uses power zones for rides, pace zones for running and swimming, then heart-rate zones as fallback. Activities without stored zone data are shown as unclassified.</p><div id="weekly-zone-chart" class="chart"></div></div><div class="panel"><h2>Load focus</h2><p class="muted">Rolling 28-day Coach Leo estimate. Dotted boxes show recommended ranges.</p><div id="load-focus-chart" class="load-focus-chart"></div><p id="load-focus-method" class="muted"></p></div></div>
+    </section>
+    <section id="yearly" class="view">
+      <div class="panel wide">
+        <div class="panel-title"><div><h2>Yearly progression</h2><p class="muted">Cumulative comparison at the same calendar date</p></div><div class="year-controls"><select id="year-sport"><option value="">All disciplines</option></select><div class="segmented"><button class="active" data-year-metric="distance">Distance</button><button data-year-metric="time">Time</button></div></div></div>
+        <div class="year-focus"><small>Position in year</small><strong id="year-date">—</strong></div>
+        <div id="year-chart" class="chart year-chart"></div>
+        <p id="year-period" class="muted"></p>
+      </div>
+      <div class="panel table-wrap year-table-wrap"><table><thead><tr><th>Year</th><th id="year-value-heading">Distance at selected date</th><th>Change vs previous year</th><th>Full-year total</th></tr></thead><tbody id="year-table"></tbody></table></div>
+    </section>
+    <section id="calendar" class="view">
+      <div class="panel calendar-panel">
+        <div class="calendar-toolbar"><div><h2>Training calendar</h2><p class="muted">Completed activities and locally stored Coach Leo plans</p></div><div class="calendar-navigation"><button id="calendar-prev" aria-label="Previous month">←</button><button id="calendar-today">Today</button><strong id="calendar-title">—</strong><button id="calendar-next" aria-label="Next month">→</button></div></div>
+        <div class="calendar-legend"><span><i class="calendar-dot completed"></i>Completed activity</span><span><i class="calendar-dot planned"></i>Planned workout</span><span><i class="calendar-dot milestone"></i>Season milestone</span></div>
+        <div class="calendar-weekdays"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+        <div id="calendar-grid" class="calendar-grid"></div>
+      </div>
+      <div id="season-roadmap" class="panel season-roadmap">
+        <div class="season-header"><div><h2 id="season-title">Season roadmap</h2><p id="season-meta" class="muted"></p></div><button id="season-current">Current phase</button></div>
+        <div id="season-priorities" class="season-priorities"></div>
+        <div id="season-phases" class="season-phases"></div>
+        <div class="season-milestone-header"><h3>Milestones</h3><span class="muted">Races, decisions and availability</span></div>
+        <div id="season-milestones" class="season-milestones"></div>
+      </div>
+    </section>
+    <section id="zones" class="view">
+      <div class="panel wide"><div class="panel-title"><div><h2>Zone progression</h2><p class="muted">Historical boundaries from the append-only performance profile</p></div><div class="zone-controls"><select id="zone-discipline"></select><select id="zone-system"></select></div></div><div class="zone-kpis"><div><small>Effective date</small><strong id="zone-date">—</strong></div><div><small>System</small><strong id="zone-name">—</strong></div><div><small>Source</small><strong id="zone-source">—</strong></div></div><div id="zone-chart" class="chart zone-chart"></div></div>
+      <div class="panel table-wrap zone-table-wrap"><table><thead><tr><th>Zone</th><th>Low</th><th>High</th><th>Confidence</th><th>Method</th></tr></thead><tbody id="zone-table"></tbody></table></div>
+      <div class="panel table-wrap zone-history-wrap"><table><thead><tr><th>Date</th><th>System</th><th>Boundaries</th><th>Source</th></tr></thead><tbody id="zone-history-table"></tbody></table></div>
+    </section>
+    <section id="activities" class="view">
+      <div id="activity-browser"><div class="toolbar"><input id="activity-search" placeholder="Search name or diary"><select id="sport-filter"><option value="">All sports</option></select></div><div class="panel table-wrap activity-list"><table><thead><tr><th>Date</th><th>Activity</th><th>Sport</th><th>Duration</th><th>Distance</th><th>Load</th></tr></thead><tbody id="activity-table"></tbody></table></div></div>
+      <div id="activity-workspace" hidden><div class="panel activity-header"><button id="activity-back">← All activities</button><div><h2 id="activity-title">Activity analysis</h2><p id="activity-subtitle" class="muted"></p></div></div><div id="activity-summary" class="cards activity-summary"></div><div class="activity-top-grid"><div class="panel"><h2>Analysis graph</h2><div id="activity-stream-graphs"></div></div><div class="panel"><h2>Route</h2><div id="activity-map" class="activity-map"></div></div></div><div class="panel activity-analysis"><div class="analysis-tabs"><button class="active" data-analysis-tab="stats">Stats</button><button data-analysis-tab="peaks">Peaks</button><button data-analysis-tab="time-zones">Time in zones</button><button data-analysis-tab="intervals">Intervals</button><button data-analysis-tab="splits">Best splits</button><button data-analysis-tab="dynamics">Dynamics</button><button data-analysis-tab="diary">Diary</button></div><div id="analysis-content"></div></div></div>
+    </section>
+    <section id="performance" class="view">
+      <div class="panel wide"><div class="panel-title"><div><h2>Threshold history</h2><p class="muted">Append-only measurements from the Coach Leo performance profile</p></div><div class="performance-controls"><select id="performance-discipline"></select><select id="performance-metric"></select></div></div><div class="performance-kpis"><div><small>Latest value</small><strong id="performance-value">—</strong></div><div><small>Measured</small><strong id="performance-date">—</strong></div><div><small>Confidence</small><strong id="performance-confidence">—</strong></div><div><small>Source</small><strong id="performance-source">—</strong></div></div><div id="performance-chart" class="chart performance-chart"></div></div>
+      <div class="panel table-wrap performance-table-wrap"><table><thead><tr><th>Date</th><th>Value</th><th>Confidence</th><th>Source</th><th>Method</th></tr></thead><tbody id="performance-table"></tbody></table></div>
+      <div class="panel"><h2>Best efforts</h2><p class="muted">Select an activity containing an original FIT file in the Activities view. Coach Leo calculates duration-specific power, heart-rate and speed peaks locally.</p><div id="best-efforts"></div></div>
+      <div class="panel wide"><h2>Activity stream</h2><div id="stream-chart" class="chart"></div></div>
+    </section>
+    <section id="recovery" class="view">
+      <div class="cards" id="recovery-cards"></div>
+      <div class="panel wide"><h2>Sleep, HRV and resting heart rate</h2><div id="wellness-chart" class="chart"></div></div>
+      <div class="grid"><div class="panel"><h2>Load relationships</h2><div id="correlations"></div></div><div class="panel"><h2>Interpretation</h2><p class="muted">Correlations are descriptive, not causal. Same-day training load is partly a coaching decision, so a positive or negative relationship does not by itself show readiness or adaptation.</p></div></div>
+    </section>
+    <section id="trainer" class="view trainer-view">
+      <div class="trainer-heading"><div><h2>Indoor trainer control</h2><p class="muted">Devices, workouts, controls and live session</p></div><div class="trainer-heading-actions"><button id="trainer-mario-kart">Mario Kart</button><button id="trainer-refresh">Refresh devices</button></div></div>
+      <div class="trainer-layout"><div class="panel"><div class="panel-title"><h2>Saved devices</h2><button id="trainer-bluetooth">Turn Bluetooth on</button></div><div id="trainer-devices"></div><div class="trainer-preflight"><span>Power <b id="preflight-power">—</b></span><span>Cadence <b id="preflight-cadence">—</b></span><span>Heart rate <b id="preflight-hr">—</b></span></div><button id="trainer-scan">Scan for new devices</button><div id="trainer-scan-results"></div></div><div class="panel"><h2>Workout</h2><input id="trainer-program-search" placeholder="Search structured workouts"><select id="trainer-program"></select><label>FTP <input id="trainer-ftp" type="number" value="280" min="50" max="600"></label><div class="trainer-actions"><button id="trainer-start">Start workout</button><button id="trainer-stop" class="danger" disabled>Finish and save</button></div><p id="trainer-session-state" class="muted">Ready</p><div id="workout-preview" class="workout-preview"><canvas id="workout-preview-chart" height="150"></canvas><div id="workout-preview-features"></div></div></div></div>
+      <div class="panel game-profile-toolbar"><div><h2>Game control profile</h2><p class="muted">Controller buttons and sensor rules are loaded, saved and activated together.</p></div><div class="control-profile-actions"><select id="control-profile-select"></select><button id="control-profile-add">New profile</button><button id="control-profile-save">Save and activate complete profile</button></div></div>
+      <div class="panel"><h2>Controller mapping</h2><p class="muted">These button mappings belong to the selected game-control profile below.</p><div id="trainer-mapping"></div></div>
+      <div class="panel control-profile-panel"><h2>Sensor control rules</h2><div class="control-rule-grid"><label>Power<textarea id="control-rules-power" rows="7" placeholder="power > 300: a"></textarea></label><label>Cadence<textarea id="control-rules-cadence" rows="7" placeholder="cadence > 65 and cadence <= 100: a"></textarea></label><label>Heart rate<textarea id="control-rules-heart-rate" rows="7" placeholder="heart_rate >= 170: up"></textarea></label></div><p class="muted">One rule per line: condition: key + key. Supported comparisons: &lt;, &lt;=, =, ==, &gt;=, &gt;, != and &lt;&gt;; combine conditions with and, or and not.</p></div>
+    </section>
+    <section id="trainer-live" class="view trainer-live-page">
+      <div class="trainer-live-toolbar"><div><span class="eyebrow">INDOOR WORKOUT</span><h2 id="trainer-live-title">Workout display</h2><p id="trainer-live-state" class="muted">No workout running</p></div><div><button id="trainer-live-back">Trainer settings</button><button id="trainer-fullscreen">Full screen</button><button id="trainer-live-stop" class="danger" disabled>Finish and save</button></div></div>
+      <div class="trainer-live"><div class="trainer-number time"><div><small>Next section</small><strong id="live-countdown">—</strong></div><div><small>Session time</small><strong id="live-elapsed">0:00</strong></div></div><div id="power-card" class="trainer-number metric"><div><small>Current power</small><strong id="live-power">—</strong></div><div><small>Target</small><strong id="live-power-target">—</strong></div></div><div id="cadence-card" class="trainer-number metric"><div><small>Current cadence</small><strong id="live-cadence">—</strong></div><div><small>Target</small><strong id="live-cadence-target">—</strong></div></div><div id="hr-card" class="trainer-number metric"><div><small>Current heart rate</small><strong id="live-hr">—</strong></div><div><small>Target</small><strong id="live-hr-target">—</strong></div></div><div class="trainer-number step"><small>Current step</small><strong id="live-next">—</strong><small id="live-step-time"></small></div></div>
+      <div class="panel trainer-chart-panel"><div class="trainer-zone-legend"><span style="--zone:#8a9691">Z1</span><span style="--zone:#3f82b5">Z2</span><span style="--zone:#54a36b">Z3</span><span style="--zone:#d6ad35">Z4</span><span style="--zone:#df7c32">Z5</span><span style="--zone:#c94f48">Z6</span><span style="--zone:#8b5aa5">Z7</span><span class="actual">Power</span><span class="heart">Heart rate</span><span class="cadence">Cadence</span></div><canvas id="trainer-live-chart" height="520"></canvas></div>
+      <div id="trainer-toast" class="trainer-toast" hidden></div>
+    </section>
+  </main>
+  <dialog id="sync-dialog"><h2>Synchronizing</h2><p id="sync-message">Coach Leo is uploading local trainer activities and checking Intervals.icu for activity, wellness and performance changes.</p><pre id="sync-output"></pre><button id="sync-close">Close</button></dialog>
+  <dialog id="calendar-dialog"><h2 id="calendar-dialog-title">Planned workout</h2><p id="calendar-dialog-meta" class="muted"></p><div id="calendar-dialog-description" class="diary-analysis"></div><button id="calendar-dialog-close">Close</button></dialog>
+  <script src="/vendor/leaflet/leaflet.js"></script>
+  <script src="/trainer.js"></script>
+  <script src="/app.js?v=20261111-sync2"></script>
+</body>
+</html>
