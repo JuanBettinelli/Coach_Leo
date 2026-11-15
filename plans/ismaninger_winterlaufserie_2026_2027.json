@@ -1,0 +1,28 @@
+{
+  "events": [
+    {
+      "date": "2026-12-13",
+      "start_time": "10:00",
+      "type": "Run",
+      "name": "Ismaninger Winterlaufserie – 13 km Trainingslauf",
+      "external_id": "coach-leo-2026-12-13-ismaning-13k",
+      "description": "C-Trainingsveranstaltung ohne Taper\n- Ruhig anlaufen 3km Z2 HR intensity=warmup\n- Kontrollierter langer Dauerlauf 7km Z2 HR intensity=active\n- Optional moderat steigern 3km Z2-Z3 HR intensity=active\n\nDer Lauf ersetzt den langen Lauf der Woche und wird nicht zusaetzlich absolviert. Kein maximaler Zieleinlauf. Die letzten 3 km nur steigern, wenn Atmung, Beine und Magen unauffaellig sind. Startzeit 10:00 Uhr nach derzeitiger Ausschreibung; vor der Veranstaltung nochmals pruefen."
+    },
+    {
+      "date": "2027-01-17",
+      "start_time": "10:00",
+      "type": "Run",
+      "name": "Ismaninger Winterlaufserie – 17 km progressiver Trainingslauf",
+      "external_id": "coach-leo-2027-01-17-ismaning-17k",
+      "description": "C-Trainingsveranstaltung ohne Taper\n- Lockerer langer Dauerlauf 10km Z2 HR intensity=warmup\n- Kontrolliert weiterlaufen 2km Z2 HR intensity=active\n- Moderat progressiv 5km Z2-Z3 HR intensity=active\n\nDer Lauf ersetzt den langen Lauf der Woche. Keine maximale Schlussphase. Die Progression entfaellt bei schwerer Ermuedung, Schmerzen oder ungewoehnlich hoher Herzfrequenz. Startzeit 10:00 Uhr nach derzeitiger Ausschreibung; vor der Veranstaltung nochmals pruefen."
+    },
+    {
+      "date": "2027-02-21",
+      "start_time": "10:00",
+      "type": "Run",
+      "name": "Ismaninger Winterlaufserie – Halbmarathon aerober Trainingslauf",
+      "external_id": "coach-leo-2027-02-21-ismaning-halfmarathon",
+      "description": "C-Trainingsveranstaltung ohne Taper\n- Locker und gleichmaessig 5km Z2 HR intensity=warmup\n- Aerober langer Lauf 11km Z2 HR intensity=active\n- Optional moderat steigern 5.1km Z2-Z3 HR intensity=active\n\nDer Halbmarathon ersetzt den langen Lauf der Woche und bleibt ueberwiegend aerob. Keine Jagd auf eine Bestzeit. Die Schlussprogression nur bei stabiler Technik und normaler Belastungsreaktion. Startzeit 10:00 Uhr nach derzeitiger Ausschreibung; vor der Veranstaltung nochmals pruefen."
+    }
+  ]
+}
