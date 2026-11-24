@@ -54,6 +54,7 @@ This document is the strategic reference for future detailed training blocks. It
 - If work pressure rises, remove sessions in this order: optional Tuesday swim, optional brick, Thursday-morning bike, Saturday bike duration. Preserve Sunday rest.
 - When illness is suspected, replace intensity with rest or easy movement until normal daily function and an easy warm-up are symptom-free.
 - Recurrent lateral left-foot pain, altered gait, chest symptoms, fever or worsening postoperative shoulder pain require stopping the provoking activity and appropriate clinical assessment.
+- Structured indoor-bike sessions should include cadence guidance: normally 85–95 rpm aerobically and 85–90 rpm for recovery. Short 100–110 rpm coordination blocks or controlled 60–70 rpm muscular-endurance blocks may be included when they serve the session objective; cadence changes do not justify exceeding the prescribed power.
 
 ## Macrocycle
 

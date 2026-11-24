@@ -46,6 +46,18 @@
     "protected_rest_day": "Sunday",
     "planned_indoor_bike_mornings": ["Tuesday", "Thursday"]
   },
+  "indoor_bike_cadence_guidance": {
+    "recovery_rpm": [85, 90],
+    "aerobic_rpm": [85, 95],
+    "high_cadence_rpm": [100, 110],
+    "low_cadence_rpm": [60, 70],
+    "rules": [
+      "Include a cadence target in structured indoor cycling workouts.",
+      "Use cadence variation only when it supports the session objective.",
+      "Keep recovery rides smooth and avoid forced low-cadence work.",
+      "Use short high-cadence blocks for coordination and controlled low-cadence blocks for muscular endurance, without increasing prescribed power."
+    ]
+  },
   "default_week": [
     {"day": "Monday", "sessions": ["easy run 50-65 min", "main strength session"]},
     {"day": "Tuesday", "sessions": ["indoor bike 30-60 min", "optional technique swim"]},
