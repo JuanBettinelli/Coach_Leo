@@ -83,7 +83,7 @@ This document is the strategic reference for future detailed training blocks. It
 | 2026-12-05 | Winterlaufserie, Viktoria-Cross 9.6 km | C | Hard training session. |
 | 2026-12-09 to 2026-12-11 | Short holiday at home | — | Flexible recovery or useful daytime training; no forced overload. |
 | 2026-12-09 | ESM Christmas party and 14:00–16:00 ice skating | — | Ice skating counts as training load; no club run or additional demanding session. |
-| 2026-12-12 | Evening sauna visit | — | Keep morning swim easy, hydrate adequately and avoid forced extreme heat exposure before Ismaning. |
+| 2026-12-11 | Evening sauna visit | — | Keep the preceding run easy, hydrate adequately and avoid forced extreme heat exposure before Ismaning. |
 | 2026-12-13 | Ismaninger Winterlaufserie 13 km | C/training | Replaces the long run: controlled upper Z2, optionally moderate final 3–5 km; no taper and no maximal finish. |
 | 2026-12-14 | Work Christmas party | — | No evening club run; recovery after Ismaning. |
 | 2026-12-20 | Augsburger Weihnachtslauf 9.3 km | C | End-of-block benchmark. |

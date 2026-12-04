@@ -107,7 +107,7 @@
     {"date": "2026-12-05", "name": "Augsburger Winterlaufserie Viktoria-Cross", "distance_km": 9.6, "priority": "C"},
     {"start": "2026-12-09", "end": "2026-12-11", "name": "Short holiday at home", "type": "availability"},
     {"date": "2026-12-09", "name": "ESM Christmas party and 14:00-16:00 recreational ice skating", "type": "availability"},
-    {"date": "2026-12-12", "name": "Evening sauna visit", "type": "availability"},
+    {"date": "2026-12-11", "name": "Evening sauna visit", "type": "availability"},
     {"date": "2026-12-13", "name": "Ismaninger Winterlaufserie 13 km", "distance_km": 13.0, "priority": "C-training", "rule": "replaces the weekly long run; controlled upper-Z2 effort with an optional moderate final 3-5 km; no taper and no maximal finish"},
     {"date": "2026-12-14", "name": "Work Christmas party; no evening club training", "type": "availability"},
     {"date": "2026-12-20", "name": "Augsburger Weihnachtslauf", "distance_km": 9.3, "priority": "C", "rule": "end-of-block benchmark"},
