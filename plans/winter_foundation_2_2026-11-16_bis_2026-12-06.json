@@ -245,11 +245,19 @@
     },
     {
       "date": "2026-12-05",
-      "start_time": "13:45",
-      "type": "Run",
-      "name": "Winterlaufserie 3 – Viktoria-Cross 9,6 km",
-      "external_id": "coach-leo-wf2-2026-12-05-race-viktoria-cross",
-      "description": "Warmup\n- Sehr locker einlaufen 10m Z1 HR intensity=warmup\n- Progressiv steigern 5m ramp Z1-Z2 HR intensity=warmup\n\nActivation 4x\n- Locker schnell und technisch sauber 20s Z4-Z5 Pace\n- Sehr locker traben 1m Z1 HR\n\nRace\n- Viktoria-Cross 9.6km freeride\n\nCooldown\n- Erst gehen dann locker auslaufen 10m Z1 HR intensity=cooldown\n\nHarte Laufeinheit der Woche. Nach Aufwand statt Pace steuern und die erste Runde kontrollieren."
+      "start_time": "08:00",
+      "type": "Swim",
+      "name": "Wiedereinstieg Schwimmen – 30 min sehr locker",
+      "external_id": "coach-leo-wf2-2026-12-05-swim-return",
+      "description": "Return to training\n- Sehr locker einschwimmen 10m freeride intensity=warmup\n- Locker Technik und Grundlagenschwimmen 15m freeride intensity=recovery\n- Locker ausschwimmen 5m freeride intensity=cooldown\n\nNur beginnen, wenn die Beschwerden seit mindestens 24 Stunden klar besser sind und keine ausgepraegte Muedigkeit mehr besteht. Keine Sprints, keine Paddles und RPE maximal 2/10."
+    },
+    {
+      "date": "2026-12-05",
+      "start_time": "09:00",
+      "type": "Ride",
+      "name": "Indoor Wiedereinstieg – 30 min optional",
+      "external_id": "coach-leo-wf2-2026-12-05-bike-return",
+      "description": "Optional return ride\n- Sehr locker einrollen 10m 45-55% cadence 85-90rpm intensity=warmup\n- Locker aerob fahren 15m 55-60% cadence 85-92rpm intensity=recovery\n- Locker ausrollen 5m 45-50% cadence 85-90rpm intensity=cooldown\n\nNur nach normal vertragenem Schwimmen absolvieren. RPE maximal 2/10. Bei ungewoehnlicher Muedigkeit, auffaelligem Puls oder zunehmenden Symptomen auslassen."
     }
   ]
 }
