@@ -1,6 +1,6 @@
 {
   "mario_kart": {
     "application": "Dolphin",
-    "rom_path": "/Users/juanbettinelli/RetroPie/roms/wii/Mario Kart Wii (Europe, Australia) (En,Fr,De,Es,It).rvz"
+    "rom_path": "${HOME}/RetroPie/roms/wii/Mario Kart Wii (Europe, Australia) (En,Fr,De,Es,It).rvz"
   }
 }

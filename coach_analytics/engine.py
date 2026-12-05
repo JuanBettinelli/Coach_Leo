@@ -202,6 +202,22 @@ def load_activities(data_dir: Path) -> list[dict[str, Any]]:
     return sorted(by_key.values(), key=lambda item: (item["date"], item.get("start") or ""))
 
 
+def ensure_runtime_layout(root: Path) -> dict[str, Path]:
+    """Create clone-local runtime folders that are intentionally absent from Git."""
+    paths = {
+        "strava_archive": root / "1_Strava_Bulk_Download",
+        "garmin_archive": root / "2_Garmin_Bulk_Download",
+        "dataset": root / "3_Intervals_Download",
+        "recordings": root / "Indoor_Trainer_Game_Controlles" / "recordings",
+        "plans": root / "plans",
+        "catalog": root / "workout_catalog",
+        "performance_entries": root / "performance_profile" / "entries",
+    }
+    for path in paths.values():
+        path.mkdir(parents=True, exist_ok=True)
+    return paths
+
+
 def load_wellness(data_dir: Path) -> list[dict[str, Any]]:
     days = []
     for path in sorted((data_dir / "Wellness").rglob("wellness.json")):
@@ -320,11 +336,17 @@ def preferred_activity_zones(activity: dict[str, Any]) -> list[float]:
     return []
 
 
-def load_focus(activities: list[dict[str, Any]], window_days: int = 28) -> dict[str, Any]:
+def load_focus(
+    activities: list[dict[str, Any]],
+    window_days: int = 28,
+    as_of: dt.date | None = None,
+) -> dict[str, Any]:
     """Estimate load focus from local load, training effect and zone distribution."""
     if not activities:
         return {"window_days": window_days, "as_of": None, "total": 0, "categories": [], "method": "Coach Leo estimate"}
-    as_of = max(dt.date.fromisoformat(activity["date"]) for activity in activities)
+    # The rolling window must continue to age on rest days. Callers rebuilding
+    # historical snapshots can still supply their own reference date.
+    as_of = as_of or max(dt.date.fromisoformat(activity["date"]) for activity in activities)
     start = as_of - dt.timedelta(days=window_days - 1)
     totals = {"low_aerobic": 0.0, "high_aerobic": 0.0, "anaerobic": 0.0}
     for activity in activities:
@@ -337,9 +359,17 @@ def load_focus(activities: list[dict[str, Any]], window_days: int = 28) -> dict[
         zones = preferred_activity_zones(activity)
         high_fraction = sum(zones[3:5]) / sum(zones) if sum(zones) else 0.0
         anaerobic_fraction = sum(zones[5:]) / sum(zones) if sum(zones) else 0.0
-        if (anaerobic is not None and anaerobic >= 2.5 and anaerobic >= (aerobic or 0)) or anaerobic_fraction >= 0.03:
+        has_training_effect = aerobic is not None or anaerobic is not None
+        if anaerobic is not None and anaerobic >= 2.5 and anaerobic >= (aerobic or 0):
             category = "anaerobic"
-        elif (aerobic is not None and aerobic >= 3.0) or high_fraction >= 0.18:
+        elif aerobic is not None and aerobic >= 3.0:
+            category = "high_aerobic"
+        elif not has_training_effect and anaerobic_fraction >= 0.12 and anaerobic_fraction > high_fraction:
+            # A few seconds above a zone boundary do not make an entire session
+            # anaerobic. Without Garmin Training Effect, require a substantial,
+            # dominant Z6/Z7 contribution before assigning all load here.
+            category = "anaerobic"
+        elif not has_training_effect and (high_fraction >= 0.18 or anaerobic_fraction >= 0.03):
             category = "high_aerobic"
         else:
             category = "low_aerobic"
@@ -347,7 +377,7 @@ def load_focus(activities: list[dict[str, Any]], window_days: int = 28) -> dict[
     total = sum(totals.values())
     fractions = {"low_aerobic": (0.30, 0.50), "high_aerobic": (0.35, 0.55), "anaerobic": (0.10, 0.25)}
     labels = {"low_aerobic": "Low aerobic", "high_aerobic": "High aerobic", "anaerobic": "Anaerobic"}
-    return {"window_days": window_days, "as_of": as_of.isoformat(), "total": round(total, 1), "categories": [{"id": key, "label": labels[key], "load": round(value, 1), "recommended_min": round(total * fractions[key][0], 1), "recommended_max": round(total * fractions[key][1], 1)} for key, value in totals.items()], "method": "Coach Leo estimate from 28-day training load, training effect and time in zones"}
+    return {"window_days": window_days, "as_of": as_of.isoformat(), "total": round(total, 1), "categories": [{"id": key, "label": labels[key], "load": round(value, 1), "recommended_min": round(total * fractions[key][0], 1), "recommended_max": round(total * fractions[key][1], 1)} for key, value in totals.items()], "method": "Coach Leo estimate from 28-day training load; Garmin Training Effect when available, otherwise conservative time-in-zone classification"}
 
 
 def pearson(pairs: Iterable[tuple[float | None, float | None]]) -> dict[str, Any]:
@@ -537,7 +567,7 @@ def load_season_plan(root: Path) -> dict[str, Any] | None:
 
 
 def build_dataset(root: Path) -> dict[str, Any]:
-    data_dir = root / "3_Intervals_Download"
+    data_dir = ensure_runtime_layout(root)["dataset"]
     activities = load_activities(data_dir)
     wellness = load_wellness(data_dir)
     trend = ewma_load(activities)
@@ -557,7 +587,7 @@ def build_dataset(root: Path) -> dict[str, Any]:
         "wellness": wellness,
         "trend": trend,
         "weekly": weekly(activities),
-        "load_focus": load_focus(activities),
+        "load_focus": load_focus(activities, as_of=dt.datetime.now().astimezone().date()),
         "correlations": correlations(wellness, trend),
         "performance_profile": load_profile(root),
         "performance_history": load_profile_history(root),

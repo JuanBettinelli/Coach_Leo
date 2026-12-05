@@ -1,11 +1,22 @@
+import datetime as dt
 import tempfile
 import unittest
 from pathlib import Path
 
-from coach_analytics.engine import ewma_load, load_focus, load_planned_events, load_season_plan, normalize_activity, pearson, rolling_best, weekly
+from coach_analytics.engine import build_dataset, ensure_runtime_layout, ewma_load, load_focus, load_planned_events, load_season_plan, normalize_activity, pearson, rolling_best, weekly
 
 
 class EngineTests(unittest.TestCase):
+    def test_fresh_clone_builds_empty_dataset_and_runtime_layout(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            layout = ensure_runtime_layout(root)
+            self.assertTrue(all(path.is_dir() for path in layout.values()))
+            dataset = build_dataset(root)
+            self.assertEqual(dataset["activities"], [])
+            self.assertEqual(dataset["wellness"], [])
+            self.assertEqual(dataset["totals"]["activities"], 0)
+
     def test_normalize_activity(self):
         with tempfile.TemporaryDirectory() as tmp:
             folder = Path(tmp) / "2026" / "2026-01-01_example"
@@ -51,6 +62,20 @@ class EngineTests(unittest.TestCase):
             {"date": "2026-01-03", "sport": "Ride", "load": 30, "duration_s": 1800, "aerobic_training_effect": 2.0, "anaerobic_training_effect": 3.0},
         ]
         self.assertEqual([row["load"] for row in load_focus(activities)["categories"]], [40.0, 60.0, 30.0])
+
+    def test_load_focus_treats_small_upper_zone_share_as_high_aerobic(self):
+        activities = [{
+            "date": "2026-01-01", "sport": "Run", "load": 80, "duration_s": 3600,
+            "pace_zones": [600, 300, 600, 1080, 720, 180, 120],
+        }]
+        result = load_focus(activities, as_of=dt.date(2026, 1, 1))
+        self.assertEqual([row["load"] for row in result["categories"]], [0.0, 80.0, 0.0])
+
+    def test_load_focus_window_ages_on_rest_days(self):
+        activities = [{"date": "2026-01-01", "sport": "Ride", "load": 50, "duration_s": 3600}]
+        result = load_focus(activities, window_days=28, as_of=dt.date(2026, 1, 29))
+        self.assertEqual(result["total"], 0.0)
+        self.assertEqual(result["as_of"], "2026-01-29")
 
     def test_statistics(self):
         result = pearson([(1, 2), (2, 4), (3, 6), (4, 8), (5, 10)])

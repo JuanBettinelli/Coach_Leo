@@ -1,7 +1,9 @@
 from __future__ import annotations
 
 import json
+import os
 import secrets
+import shutil
 import subprocess
 import sys
 import threading
@@ -12,22 +14,46 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
-from .engine import activity_detail, build_dataset, load_planned_events, load_season_plan, write_cache
+from .engine import activity_detail, build_dataset, ensure_runtime_layout, load_planned_events, load_season_plan, write_cache
 from .trainer_portal import TrainerPortal
+
+
+def intervals_credentials_available() -> bool:
+    if os.environ.get("INTERVALS_ICU_API_KEY"):
+        return True
+    security = shutil.which("security")
+    if sys.platform != "darwin" or not security:
+        return False
+    result = subprocess.run(
+        [security, "find-generic-password", "-s", "codex.intervals.icu", "-a", "api-key", "-w"],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    return result.returncode == 0 and bool(result.stdout.strip())
 
 
 class CoachServer(ThreadingHTTPServer):
     def __init__(self, address, handler, root: Path, auto_sync: bool = True):
         super().__init__(address, handler)
         self.root = root
+        ensure_runtime_layout(root)
         self.static = Path(__file__).parent / "static"
         self.token = secrets.token_urlsafe(24)
         self.sync_lock = threading.Lock()
         self.sync_state = {"running": False, "ok": None, "output": "", "error": ""}
         self.dataset = build_dataset(root)
         self.trainer = TrainerPortal(root)
-        if auto_sync:
+        if auto_sync and intervals_credentials_available():
             self.start_sync()
+        elif auto_sync:
+            self.sync_state = {
+                "running": False,
+                "ok": None,
+                "skipped": True,
+                "output": "",
+                "error": "Intervals.icu is not configured yet. Coach Leo is running with local data only.",
+            }
 
     def rebuild(self):
         write_cache(self.root)
@@ -36,6 +62,15 @@ class CoachServer(ThreadingHTTPServer):
     def start_sync(self) -> bool:
         """Start one background sync, returning False when one is already active."""
         if self.sync_state["running"]:
+            return False
+        if not intervals_credentials_available():
+            self.sync_state = {
+                "running": False,
+                "ok": None,
+                "skipped": True,
+                "output": "",
+                "error": "Intervals.icu is not configured. Run intervals_icu_tool/intervals_icu.py setup-key first.",
+            }
             return False
         self.sync_state = {"running": True, "ok": None, "output": "", "error": ""}
         threading.Thread(target=self.run_sync, daemon=True, name="coach-leo-sync").start()

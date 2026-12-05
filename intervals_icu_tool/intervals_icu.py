@@ -28,15 +28,12 @@ from zoneinfo import ZoneInfo
 API_BASE = "https://intervals.icu/api/v1"
 KEYCHAIN_SERVICE = "codex.intervals.icu"
 KEYCHAIN_ACCOUNT = "api-key"
-DEFAULT_DOWNLOAD_DIR = Path("/Users/juanbettinelli/Documents/AI_Coach/3_Intervals_Download")
-DEFAULT_STRAVA_ARCHIVE = Path(
-    "/Users/juanbettinelli/Documents/AI_Coach/1_Strava_Bulk_Download/export_6406341"
-)
-DEFAULT_GARMIN_ARCHIVE = Path(
-    "/Users/juanbettinelli/Documents/AI_Coach/2_Garmin_Bulk_Download"
-)
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+DEFAULT_DOWNLOAD_DIR = PROJECT_ROOT / "3_Intervals_Download"
+DEFAULT_STRAVA_ARCHIVE_ROOT = PROJECT_ROOT / "1_Strava_Bulk_Download"
+DEFAULT_GARMIN_ARCHIVE = PROJECT_ROOT / "2_Garmin_Bulk_Download"
 DEFAULT_SYNC_LOOKBACK_DAYS = 14
-DEFAULT_CATALOG_DIR = Path(__file__).resolve().parents[1] / "workout_catalog"
+DEFAULT_CATALOG_DIR = PROJECT_ROOT / "workout_catalog"
 DOCSWIM_CATALOG_URL = "https://docswim.de/trainingsplaene/"
 LOCAL_TIMEZONE = ZoneInfo("Europe/Berlin")
 ALLOWED_TYPES = {
@@ -62,6 +59,21 @@ class NoOriginalActivityFile(ToolError):
     """Intervals.icu has activity metadata, but no downloadable source file."""
 
     pass
+
+
+def default_strava_archive(root: Path = DEFAULT_STRAVA_ARCHIVE_ROOT) -> Path:
+    """Locate a Strava export without depending on its account-specific folder name."""
+    if (root / "activities.csv").is_file():
+        return root
+    matches = sorted(root.rglob("activities.csv")) if root.is_dir() else []
+    return matches[0].parent if matches else root
+
+
+def archive_has_files(path: Path) -> bool:
+    try:
+        return path.is_dir() and next(path.iterdir(), None) is not None
+    except OSError:
+        return False
 
 
 def load_json(path: Path) -> dict[str, Any]:
@@ -863,10 +875,13 @@ def sync_missing(
         print(f"  {day.get('id', '')}{suffix}")
     profile_script = Path(__file__).resolve().parents[1] / "performance_profile" / "performance_profile.py"
     print("\nPerformance profile preview:")
-    if profile_script.exists():
+    garmin_archive_available = archive_has_files(DEFAULT_GARMIN_ARCHIVE)
+    if profile_script.exists() and garmin_archive_available:
         preview = subprocess.run([sys.executable, str(profile_script), "import-garmin", str(DEFAULT_GARMIN_ARCHIVE)], check=False)
         if preview.returncode != 0:
             raise ToolError("Could not preview Garmin performance-profile changes")
+    elif not garmin_archive_available:
+        print("  No Garmin bulk archive found; optional historical profile import skipped.")
     else:
         print("  Performance-profile tool not found; skipped.")
     if not confirmed:
@@ -921,7 +936,7 @@ def sync_missing(
     }
     atomic_write(output_dir / "last_incremental_sync.json", json_bytes(manifest))
 
-    if profile_script.exists():
+    if profile_script.exists() and garmin_archive_available:
         result = subprocess.run([sys.executable, str(profile_script), "import-garmin", str(DEFAULT_GARMIN_ARCHIVE), "--confirm"], check=False)
         if result.returncode != 0:
             raise ToolError("Activity and wellness sync completed, but Garmin performance-profile import failed")
@@ -1151,6 +1166,9 @@ def import_garmin_wellness(
 ) -> None:
     days = garmin_wellness_days(archive_dir)
     dates = sorted(days)
+    if not dates:
+        print(f"No Garmin wellness records found in {archive_dir}. Nothing to import.")
+        return
     sleep_days = sum("sleep" in day for day in days.values())
     summary_days = sum("daily_summary" in day for day in days.values())
     readiness_days = sum("training_readiness_latest" in day for day in days.values())
@@ -1487,7 +1505,7 @@ def build_parser() -> argparse.ArgumentParser:
     strava_import = sub.add_parser(
         "import-strava", help="Preview or import a Strava bulk archive"
     )
-    strava_import.add_argument("--archive", type=Path, default=DEFAULT_STRAVA_ARCHIVE)
+    strava_import.add_argument("--archive", type=Path, default=default_strava_archive())
     strava_import.add_argument("--output", type=Path, default=DEFAULT_DOWNLOAD_DIR)
     strava_import.add_argument("--confirm", action="store_true", help="Write imported files")
 

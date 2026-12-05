@@ -41,3 +41,7 @@ def test_workout_recommendation_prefers_today_then_next_then_latest_previous():
     assert choose(programs, dt.date(2026, 11, 3)) == "today"
     assert choose([programs[0], programs[2], programs[3]], dt.date(2026, 11, 3)) == "next"
     assert choose(programs[:1], dt.date(2026, 11, 3)) == "old"
+
+
+def test_local_paths_can_be_relative_to_repository():
+    assert TrainerPortal._resolve_local_path("games/mario-kart.rvz", ROOT) == ROOT / "games" / "mario-kart.rvz"

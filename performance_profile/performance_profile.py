@@ -15,11 +15,12 @@ from typing import Any
 
 
 ROOT = Path(__file__).resolve().parent
+PROJECT_ROOT = ROOT.parent
 ENTRIES = ROOT / "entries"
 CURRENT = ROOT / "current.json"
 HISTORY = ROOT / "history.csv"
 DISCIPLINES = {"bike", "run", "swim", "general"}
-DEFAULT_GARMIN_ARCHIVE = Path("/Users/juanbettinelli/Documents/AI_Coach/2_Garmin_Bulk_Download")
+DEFAULT_GARMIN_ARCHIVE = PROJECT_ROOT / "2_Garmin_Bulk_Download"
 
 
 class ProfileError(RuntimeError):

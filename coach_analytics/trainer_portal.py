@@ -5,6 +5,7 @@ import datetime as dt
 import hashlib
 import importlib.util
 import json
+import os
 import re
 import subprocess
 import sys
@@ -34,6 +35,11 @@ class TrainerPortal:
         self._session: dict[str, Any] = {"state": "idle", "status": {}, "samples": [], "profile": [], "result": None}
         self._controller_connections: dict[str, set[str]] = {"zwift_play": set(), "zwift_click": set()}
 
+    @staticmethod
+    def _resolve_local_path(value: str, repository_root: Path) -> Path:
+        path = Path(os.path.expandvars(value)).expanduser()
+        return path if path.is_absolute() else repository_root / path
+
     def launch_mario_kart(self) -> dict[str, Any]:
         config_path = self.module / "game_launcher_config.json"
         try:
@@ -43,7 +49,7 @@ class TrainerPortal:
         game = config.get("mario_kart") if isinstance(config, dict) else None
         if not isinstance(game, dict):
             raise ValueError("Mario Kart is not configured")
-        rom = Path(str(game.get("rom_path") or "")).expanduser()
+        rom = self._resolve_local_path(str(game.get("rom_path") or ""), self.root)
         application = str(game.get("application") or "Dolphin").strip()
         if not rom.is_file():
             raise ValueError(f"Mario Kart ROM not found: {rom}")

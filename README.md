@@ -166,6 +166,8 @@ See [`workout_catalog/README.md`](workout_catalog/README.md) for catalog schemas
 
 Coach Leo synchronizes automatically once whenever the local dashboard starts. It uses the last successful incremental synchronization as its starting point and reuses unchanged local activity bundles. Preview the same incremental synchronization manually with:
 
+On a fresh clone, Coach Leo creates its ignored runtime folders automatically and opens with an empty local dataset. Strava and Garmin bulk archives are optional. Automatic Intervals.icu synchronization starts only after an API key has been configured; until then, the dashboard remains fully available in local-only mode.
+
 ```sh
 python3 intervals_icu_tool/intervals_icu.py sync
 ```

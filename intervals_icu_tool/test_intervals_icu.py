@@ -8,6 +8,26 @@ import intervals_icu
 
 
 class PlanTests(unittest.TestCase):
+    def test_default_storage_paths_follow_repository_location(self):
+        repository = Path(intervals_icu.__file__).resolve().parents[1]
+        self.assertEqual(repository / "3_Intervals_Download", intervals_icu.DEFAULT_DOWNLOAD_DIR)
+        self.assertEqual(repository / "2_Garmin_Bulk_Download", intervals_icu.DEFAULT_GARMIN_ARCHIVE)
+
+    def test_strava_archive_folder_is_discovered_without_account_id(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            export = root / "some-other-export-id"
+            export.mkdir()
+            (export / "activities.csv").write_text("Activity ID\n", encoding="utf-8")
+            self.assertEqual(export, intervals_icu.default_strava_archive(root))
+
+    def test_empty_optional_archive_is_detected(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            self.assertFalse(intervals_icu.archive_has_files(root))
+            (root / "archive.json").write_text("[]", encoding="utf-8")
+            self.assertTrue(intervals_icu.archive_has_files(root))
+
     def test_example_plan_normalizes(self):
         plan = {
             "events": [

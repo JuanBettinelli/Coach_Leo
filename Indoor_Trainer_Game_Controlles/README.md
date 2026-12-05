@@ -1,5 +1,7 @@
 This Coach Leo module is a collection of scripts for playing emulated games with an indoor trainer and a Zwift Play Controller, in particular Mario Kart Wii.
 
+Local game paths are configured in `game_launcher_config.json`. `rom_path` accepts `${HOME}`, `~`, an absolute path, or a path relative to the Coach Leo repository. Adjust it after moving the repository to a computer where the ROM is stored elsewhere.
+
 Its canonical location is `AI_Coach/Indoor_Trainer_Game_Controlles/`. Runtime paths are derived from that location through `project_paths.py`; no user-specific absolute path is required. Device configuration and recordings stay inside this module, while Coach Leo plans and the workout catalog live in the parent project.
 
 The supported integrated path is the Coach Leo browser's **Indoor trainer** page. It starts a non-interactive `trainer_worker.py`, while the same normal workout runtime remains available through `9_MarioKart_Intervals_Workout.py`. Browser and command-line sessions therefore share the Bluetooth, sensor-priority, ERG, controller, haptic, recording, and safe-cleanup implementation. The older numbered preset and sensor-only scripts are legacy utilities and are not part of the browser workflow.
