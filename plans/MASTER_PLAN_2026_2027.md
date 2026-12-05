@@ -1,7 +1,7 @@
 # Coach Leo master plan 2026–2027
 
 Status: active  
-Last reviewed: 2026-10-13  
+Last reviewed: 2026-12-05  
 Canonical machine-readable source: `plans/season_plan_2026_2027.json`
 
 This document is the strategic reference for future detailed training blocks. It does not replace the adaptive calendar. Before creating or changing workouts, compare this plan with the latest activities, wellness data, performance profile, work demands, symptoms and athlete feedback.
@@ -10,10 +10,11 @@ This document is the strategic reference for future detailed training blocks. It
 
 1. Complete the PhD thesis by June 2027 without training disrupting work or recovery.
 2. TUM Campus Run 2027, 11 km in under 40 minutes. This is the primary sporting goal.
-3. Maintain and gradually improve general triathlon capacity.
-4. Karlsfeld short-distance triathlon, if the date and PhD workload permit.
-5. Munich Triathlon on 2027-07-25 is optional despite an existing entry because it is close to the thesis deadline.
-6. Munich Breweries Ultra, 80 km, is not currently part of the plan. A decision is required by 2027-01-15.
+3. RAD RACE ONE TWENTY on 2027-06-13: complete 126 km and 2,230 m of climbing strongly with the cycling team. B priority; PhD work remains higher.
+4. Maintain and gradually improve general triathlon capacity.
+5. Karlsfeld short-distance triathlon, if the date and PhD workload permit.
+6. Munich Triathlon on 2027-07-25 is optional despite an existing entry because it is close to the thesis deadline.
+7. Munich Breweries Ultra, 80 km, is not currently part of the plan. A decision is required by 2027-01-15.
 
 ## Fixed weekly constraints
 
@@ -67,10 +68,12 @@ This document is the strategic reference for future detailed training blocks. It
 | 2026-12-07 to 2026-12-20 | Consolidation | Absorb training, use Ismaning 13 km as a controlled long run and complete the fourth cross race | 8–9.5 h, 30–40 km running |
 | 2026-12-21 to 2027-01-03 | Transition and skiing | Unstructured aerobic work and recovery | 5–8 h, flexible |
 | 2027-01-04 to 2027-01-31 | Winter foundation 3 | Increase durable running and bike aerobic power; use Ismaning 17 km as a progressive long run | 9–11 h, 35–45 km running |
-| 2027-02-01 to 2027-03-07 | Aerobic build | Longer run, bike quality and maintained strength; use the Ismaning half marathon aerobically | 10–12 h, 40–50 km running if symptom-free |
+| 2027-02-01 to 2027-03-07 | Aerobic build | Longer run, progressive Saturday bike endurance and maintained strength; use the Ismaning half marathon aerobically | 10–12 h, 38–48 km running if symptom-free |
 | 2027-03-08 to 2027-03-28 | Benchmark and recovery | Run benchmark, zone review and deload | 8–10 h |
-| 2027-03-29 to 2027-05-09 | Spring build | Develop threshold and triathlon endurance | Adaptive around PhD workload |
-| 2027-05-10 to 2027-06-30 | PhD-priority maintenance | Maintain fitness with minimum effective training | 6–9 h, no avoidable fatigue |
+| 2027-03-29 to 2027-05-09 | One Twenty spring build | Hilly long rides, climbing power, group skills, fueling and maintained run threshold | 9–12 h, adaptive around PhD workload |
+| 2027-05-10 to 2027-06-06 | One Twenty race-specific / PhD priority | One bike-quality session plus one hilly long ride as minimum effective preparation | 7–10 h, reduce optional swimming first |
+| 2027-06-07 to 2027-06-13 | One Twenty taper | Reduce volume 40–50%, retain short cycling intensity and arrive fresh | 5–7 h including race |
+| 2027-06-14 to 2027-06-30 | Race recovery and PhD submission | Recover from the race and protect the submission | 4–7 h, easy to moderate |
 | 2027-07-01 to 2027-07-31 | Optional triathlon block | Karlsfeld/Munich only if work and health permit | Event-dependent |
 | 2027-08-01 to race date | TUM 11 km specificity | 11-km pace, threshold, economy and taper | Run-priority block |
 
@@ -80,7 +83,7 @@ This document is the strategic reference for future detailed training blocks. It
 |---|---|---|---|
 | 2026-11-07 | Augsburger Winterlaufserie, Südring 9 km | C | Hard training session, no taper beyond reduced Wednesday. |
 | 2026-11-14 | Winterlaufserie, Nord-/Südring 9.9 km | C | Hard training session; no hard running between races. |
-| 2026-12-05 | Winterlaufserie, Viktoria-Cross 9.6 km | C | Hard training session. |
+| 2026-12-05 | Winterlaufserie, Viktoria-Cross 9.6 km | C | Skipped because of respiratory illness. |
 | 2026-12-09 to 2026-12-11 | Short holiday at home | — | Flexible recovery or useful daytime training; no forced overload. |
 | 2026-12-09 | ESM Christmas party and 14:00–16:00 ice skating | — | Ice skating counts as training load; no club run or additional demanding session. |
 | 2026-12-11 | Evening sauna visit | — | Keep the preceding run easy, hydrate adequately and avoid forced extreme heat exposure before Ismaning. |
@@ -96,6 +99,10 @@ This document is the strategic reference for future detailed training blocks. It
 | 2027-02/03 | Possible Nordic-ski holiday | — | Treat skiing as training load and reduce running/riding accordingly. |
 | 2027-02-21 | Ismaninger Winterlaufserie half marathon 21.1 km | C/training | Replaces the long run: predominantly aerobic, optionally moderate final 5–7 km; no taper. |
 | 2027-05-29/30 | Possible Munich Breweries Ultra 80 km | Not planned | Conflicts with run-speed goal and PhD unless priorities change. |
+| 2027-04-10 | One Twenty / PhD feasibility review | Decision | Review before the 13 April partial-refund deadline; do not let sunk cost override thesis progress. |
+| 2027-05-10 | One Twenty deferral decision | Decision | Defer to 2028 if PhD progress or health makes specific preparation inappropriate. |
+| 2027-06-12 | RAD RACE ONE TWENTY Team Time Trial, 6.81 km / 340 m | B/optional | Confirm participation and pacing role with the cycling team. |
+| 2027-06-13 | RAD RACE ONE TWENTY, 126 km / 2,230 m | B | Team event; race-specific cycling goal subordinate to the PhD. |
 | 2027-06-30 | PhD submission target | A life goal | Training remains supportive, never competitive with submission. |
 | July 2027, date unknown | Karlsfeld short-distance triathlon | B/optional | Participate only if date and recovery fit. |
 | 2027-07-25 | Munich Triathlon | B/optional | Existing entry; reassess after thesis submission. |
@@ -109,6 +116,18 @@ This document is the strategic reference for future detailed training blocks. It
 - Consider a controlled 10 km road benchmark in March.
 - Review swim CSS only if swimming becomes performance-limiting; it is currently maintenance rather than the primary limiter.
 - Review this master plan after each mesocycle, any injury/illness interruption, a material PhD schedule change, or a change in race priority.
+
+## RAD RACE ONE TWENTY preparation
+
+- The event is a mountainous road race, not merely a 120 km endurance ride. The target is 126 km with approximately 2,230 m of climbing.
+- From March onward, use three cycling anchors per week when recovery and PhD work permit: one structured quality ride, one easy/recovery ride and one progressively longer hilly outdoor ride.
+- Progress the principal long ride approximately from 1.5–2.5 h in January, 2–3 h in February, 2.5–3.5 h in March, 3–4.5 h in April and 3.5–5 h in May.
+- Complete two or three specific rides of 100–130 km with roughly 1,600–2,300 m climbing in April and May. The final major simulation should be 18–24 days before the race.
+- Use sustained sweet-spot/threshold climbing, occasional short high-intensity hill work for the optional team time trial, and team rides for rotation, positioning and pacing.
+- Practise alpine descending, braking and cornering on appropriate roads. The race organiser explicitly warns of alpine descents and requires excellent braking function.
+- Progress race fueling toward 80–100 g carbohydrate per hour and test it on the long hilly rides.
+- Maintain two to three weekly runs, but reduce Friday running duration when Saturday cycling becomes long. Swimming is the first discipline reduced when total load or PhD workload rises.
+- The Munich Breweries Ultra remains not planned because an 80 km run two weeks before One Twenty would conflict directly with race preparation and recovery.
 
 ## Current caution flags
 
