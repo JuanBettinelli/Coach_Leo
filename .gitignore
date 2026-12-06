@@ -2,6 +2,12 @@
 /1_Strava_Bulk_Download/
 /2_Garmin_Bulk_Download/
 /3_Intervals_Download/
+/plans/*
+!/plans/.gitkeep
+/performance_profile/current.json
+/performance_profile/history.csv
+/performance_profile/entries/*
+!/performance_profile/entries/.gitkeep
 
 # Secrets and local credentials
 .env

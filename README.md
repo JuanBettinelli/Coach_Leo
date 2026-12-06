@@ -1,5 +1,7 @@
 # Coach Leo
 
+> **Privacy:** Personal calendar events, season plans and generated athlete performance history are local-only. Git ignores `plans/*`, `performance_profile/entries/*`, `performance_profile/current.json`, `performance_profile/history.csv`, and all downloaded Strava, Garmin and Intervals.icu data. Only empty directory placeholders, example data and program code belong in the repository.
+
 Coach Leo is a local, privacy-conscious toolkit for triathlon coaching. It connects structured training plans with Intervals.icu, maintains a searchable workout catalog, downloads activity and recovery data on demand, and records thresholds and training zones as an append-only history.
 
 The repository contains the tooling and reusable training content. Personal activity files, health data, location histories, and credentials remain local and are excluded from Git.
