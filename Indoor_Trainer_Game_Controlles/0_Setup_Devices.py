@@ -30,6 +30,10 @@ CYCLING_POWER_SERVICE = "00001818-0000-1000-8000-00805f9b34fb"
 CSC_SERVICE = "00001816-0000-1000-8000-00805f9b34fb"
 HEART_RATE_SERVICE = "0000180d-0000-1000-8000-00805f9b34fb"
 ZWIFT_SERVICE = "00000001-19ca-4651-86e5-fa29dcdd09d1"
+ZWIFT_RIDE_SERVICE = "0000fc82-0000-1000-8000-00805f9b34fb"
+ZWIFT_COMPANY_ID = 0x094A
+ZWIFT_RIDE_RIGHT_ID = 7
+ZWIFT_RIDE_LEFT_ID = 8
 
 
 @dataclass(frozen=True)
@@ -38,12 +42,14 @@ class ScannedDevice:
     address: str
     service_uuids: tuple[str, ...]
     rssi: int | None = None
+    zwift_device_id: int | None = None
 
     def as_config_record(self) -> dict[str, Any]:
         return {
             "name": self.name,
             "address": self.address,
             "service_uuids": list(self.service_uuids),
+            "zwift_device_id": self.zwift_device_id,
         }
 
 
@@ -76,6 +82,9 @@ def suggested_roles(device: ScannedDevice) -> set[str]:
         roles.add("zwift_play")
     if "zwift click" in name or (ZWIFT_SERVICE in services and "click" in name):
         roles.add("zwift_click")
+    is_ride = ZWIFT_RIDE_SERVICE in services or "zwift sf2" in name or "zwift ride" in name
+    if is_ride and device.zwift_device_id != ZWIFT_RIDE_RIGHT_ID:
+        roles.add("zwift_ride")
     return roles
 
 
@@ -92,7 +101,10 @@ async def scan_devices(timeout: float) -> list[ScannedDevice]:
         name = device.name or getattr(advertisement, "local_name", None) or "Unknown device"
         services = tuple(sorted(normalize_uuid(value) for value in (advertisement.service_uuids or [])))
         rssi = getattr(advertisement, "rssi", None)
-        devices.append(ScannedDevice(name, device.address or address, services, rssi))
+        manufacturer_data = getattr(advertisement, "manufacturer_data", {}) or {}
+        zwift_data = manufacturer_data.get(ZWIFT_COMPANY_ID, b"")
+        zwift_device_id = int(zwift_data[0]) if zwift_data else None
+        devices.append(ScannedDevice(name, device.address or address, services, rssi, zwift_device_id))
     return sorted(devices, key=lambda item: (item.name.lower(), item.address))
 
 

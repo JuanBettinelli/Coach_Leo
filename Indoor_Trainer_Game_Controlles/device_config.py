@@ -19,7 +19,7 @@ SINGLE_DEVICE_ROLES = (
     "speed_sensor",
     "heart_rate_sensor",
 )
-MULTI_DEVICE_ROLES = ("zwift_play", "zwift_click")
+MULTI_DEVICE_ROLES = ("zwift_play", "zwift_click", "zwift_ride")
 ALL_DEVICE_ROLES = SINGLE_DEVICE_ROLES + MULTI_DEVICE_ROLES
 
 ROLE_LABELS = {
@@ -30,6 +30,7 @@ ROLE_LABELS = {
     "heart_rate_sensor": "Heart-rate sensor",
     "zwift_play": "Zwift Play controller(s)",
     "zwift_click": "Zwift Click controller(s)",
+    "zwift_ride": "Zwift Ride handlebars",
 }
 
 

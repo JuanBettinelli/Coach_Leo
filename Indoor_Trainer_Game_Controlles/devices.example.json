@@ -8,6 +8,7 @@
     "speed_sensor": null,
     "heart_rate_sensor": null,
     "zwift_play": [],
-    "zwift_click": []
+    "zwift_click": [],
+    "zwift_ride": []
   }
 }

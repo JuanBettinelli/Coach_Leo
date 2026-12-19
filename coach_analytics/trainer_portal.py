@@ -33,7 +33,7 @@ class TrainerPortal:
         self._process: subprocess.Popen[str] | None = None
         self._reader_thread: threading.Thread | None = None
         self._session: dict[str, Any] = {"state": "idle", "status": {}, "samples": [], "profile": [], "result": None}
-        self._controller_connections: dict[str, set[str]] = {"zwift_play": set(), "zwift_click": set()}
+        self._controller_connections: dict[str, set[str]] = {"zwift_play": set(), "zwift_click": set(), "zwift_ride": set()}
 
     @staticmethod
     def _resolve_local_path(value: str, repository_root: Path) -> Path:
@@ -221,7 +221,7 @@ class TrainerPortal:
                 raise RuntimeError("An indoor workout is already running")
             command = [sys.executable, str(self.module / "trainer_worker.py"), "--plan", str(descriptor["path"]), "--date", descriptor["date"] or "today", "--event-id", descriptor["event_id"], "--workout-name", descriptor["workout"].name, "--ftp", str(ftp)]
             self._session = {"state": "starting", "mode": "workout", "program_id": program_id, "name": descriptor["workout"].name, "ftp": ftp, "status": {}, "samples": [], "profile": self._profile(descriptor, ftp), "result": None, "started_at": time.time()}
-            self._controller_connections = {"zwift_play": set(), "zwift_click": set()}
+            self._controller_connections = {"zwift_play": set(), "zwift_click": set(), "zwift_ride": set()}
             self._process = subprocess.Popen(command, cwd=self.module, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, bufsize=1)
             self._reader_thread = threading.Thread(target=self._read_worker, args=(self._process,), daemon=True)
             self._reader_thread.start()
@@ -233,7 +233,7 @@ class TrainerPortal:
                 raise RuntimeError("A Bluetooth check or workout is already running")
             command = [sys.executable, str(self.module / "trainer_monitor_worker.py")]
             self._session = {"state": "starting", "mode": "monitor", "name": "Bluetooth device check", "status": {}, "samples": [], "profile": [], "result": None, "started_at": time.time()}
-            self._controller_connections = {"zwift_play": set(), "zwift_click": set()}
+            self._controller_connections = {"zwift_play": set(), "zwift_click": set(), "zwift_ride": set()}
             self._process = subprocess.Popen(command, cwd=self.module, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, bufsize=1)
             self._reader_thread = threading.Thread(target=self._read_worker, args=(self._process,), daemon=True)
             self._reader_thread.start()
@@ -247,9 +247,9 @@ class TrainerPortal:
             if not line.startswith("COACH_JSON "):
                 log.append(line)
                 log = log[-80:]
-                match = re.search(r"\[(Zwift (?:Play|Click)) ([^\]]+)\].*\b(Ready|Disconnected)\.", line)
+                match = re.search(r"\[(Zwift (?:Play|Click|Ride)) ([^\]]+)\].*\b(Ready|Disconnected)\.", line)
                 if match:
-                    role = "zwift_click" if match.group(1) == "Zwift Click" else "zwift_play"
+                    role = {"Zwift Click": "zwift_click", "Zwift Ride": "zwift_ride"}.get(match.group(1), "zwift_play")
                     with self._session_lock:
                         if match.group(3) == "Ready":
                             self._controller_connections[role].add(match.group(2))
@@ -267,6 +267,7 @@ class TrainerPortal:
                     connections = self._session["status"].setdefault("connections", {})
                     connections["zwift_play"] = bool(self._controller_connections["zwift_play"])
                     connections["zwift_click"] = bool(self._controller_connections["zwift_click"])
+                    connections["zwift_ride"] = bool(self._controller_connections["zwift_ride"])
                     sample = {key: message.get(key) for key in ("elapsed_seconds", "power", "cadence", "heart_rate", "target_power")}
                     self._session["samples"].append(sample)
                     self._session["samples"] = self._session["samples"][-7200:]
@@ -337,7 +338,13 @@ class TrainerPortal:
         spec=importlib.util.spec_from_file_location("coach_trainer_setup_save",setup_path); module=importlib.util.module_from_spec(spec); assert spec and spec.loader; sys.modules[spec.name]=module; spec.loader.exec_module(module)
         config=self.load_devices(); address=str(payload.get("address") or ""); roles=set(payload.get("roles") or [])
         source=self.last_scan.get(address) or payload
-        device=module.ScannedDevice(str(source.get("name") or "Unknown device"),address,tuple(source.get("service_uuids") or ()),source.get("rssi"))
+        device=module.ScannedDevice(
+            str(source.get("name") or "Unknown device"),
+            address,
+            tuple(source.get("service_uuids") or ()),
+            source.get("rssi"),
+            source.get("zwift_device_id"),
+        )
         module.assign_device(config,device,roles); config["updated_at"]=__import__('datetime').datetime.now(__import__('datetime').timezone.utc).isoformat(); module.atomic_write(DEFAULT_CONFIG_PATH,config)
 
     def remove_device(self, address: str) -> None:

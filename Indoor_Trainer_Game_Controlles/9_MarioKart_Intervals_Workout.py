@@ -475,6 +475,9 @@ def main() -> int:
                 controller_addresses.extend(
                     ("click", address) for address in configured_addresses(config, "zwift_click")
                 )
+                controller_addresses.extend(
+                    ("ride", address) for address in configured_addresses(config, "zwift_ride")
+                )
             print(f"Trainer: {trainer_address}")
             if trainer_name:
                 print(f"Trainer name fallback: {trainer_name}")

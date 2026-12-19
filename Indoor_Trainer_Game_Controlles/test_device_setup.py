@@ -34,6 +34,18 @@ class DeviceSetupTests(unittest.TestCase):
         self.assertEqual({"zwift_play"}, setup_devices.suggested_roles(play))
         self.assertEqual({"zwift_click"}, setup_devices.suggested_roles(click))
 
+    def test_zwift_ride_left_controller_classification(self):
+        left = setup_devices.ScannedDevice(
+            "Zwift SF2", "ride-left", (setup_devices.ZWIFT_RIDE_SERVICE,), None,
+            setup_devices.ZWIFT_RIDE_LEFT_ID,
+        )
+        right = setup_devices.ScannedDevice(
+            "Zwift SF2", "ride-right", (setup_devices.ZWIFT_RIDE_SERVICE,), None,
+            setup_devices.ZWIFT_RIDE_RIGHT_ID,
+        )
+        self.assertEqual({"zwift_ride"}, setup_devices.suggested_roles(left))
+        self.assertNotIn("zwift_ride", setup_devices.suggested_roles(right))
+
     def test_config_round_trip_and_accessors(self):
         config = empty_config()
         config["devices"]["indoor_trainer"] = {"name": "KICKR", "address": "T1"}

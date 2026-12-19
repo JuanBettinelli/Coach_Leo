@@ -14,15 +14,22 @@ SCHEMA_VERSION = 1
 
 PLAY_BUTTONS = ("Y", "Z", "A", "B", "Side", "On/Off", "right_paddle", "left_paddle")
 CLICK_BUTTONS = ("Plus", "Minus")
+RIDE_BUTTONS = (
+    "Left", "Up", "Right", "Down", "A", "B", "Y", "Z",
+    "ShiftUpLeft", "ShiftDownLeft", "PowerUpLeft", "OnOffLeft",
+    "ShiftUpRight", "ShiftDownRight", "PowerUpRight", "OnOffRight",
+)
 PROFILE_BUTTONS = {
     "zwift_play_left": PLAY_BUTTONS,
     "zwift_play_right": PLAY_BUTTONS,
     "zwift_click": CLICK_BUTTONS,
+    "zwift_ride": RIDE_BUTTONS,
 }
 PROFILE_LABELS = {
     "zwift_play_left": "Zwift Play — left controller",
     "zwift_play_right": "Zwift Play — right controller",
     "zwift_click": "Zwift Click",
+    "zwift_ride": "Zwift Ride handlebars",
 }
 
 DEFAULT_MAPPINGS: dict[str, dict[str, str]] = {
@@ -47,6 +54,12 @@ DEFAULT_MAPPINGS: dict[str, dict[str, str]] = {
         "left_paddle": "right",
     },
     "zwift_click": {"Plus": "right", "Minus": "left"},
+    "zwift_ride": {
+        "Left": "left", "Up": "up", "Right": "right", "Down": "down",
+        "A": "a", "B": "b", "Y": "x", "Z": "y",
+        "ShiftUpLeft": "e", "ShiftDownLeft": "q", "PowerUpLeft": "space", "OnOffLeft": "escape",
+        "ShiftUpRight": "right", "ShiftDownRight": "left", "PowerUpRight": "enter", "OnOffRight": "escape",
+    },
 }
 
 KEY_NAME_ALIASES = {
@@ -128,3 +141,12 @@ def vibration_enabled(path: Path | None = None) -> bool:
         active = profiles["profiles"][profiles["active_profile"]]
         return bool(active.get("vibration_enabled", True))
     return bool(load_controller_config(path)["settings"]["vibration_enabled"])
+
+
+def ride_mapping(path: Path | None = None) -> dict[str, str]:
+    if path is None:
+        from game_control_profiles import load_profiles
+        profiles = load_profiles()
+        active = profiles["profiles"][profiles["active_profile"]]
+        return dict(active["controller_mappings"].get("zwift_ride", DEFAULT_MAPPINGS["zwift_ride"]))
+    return dict(load_controller_config(path)["mappings"]["zwift_ride"])

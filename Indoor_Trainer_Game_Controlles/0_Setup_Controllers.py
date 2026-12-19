@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Configure keyboard mappings for saved Zwift Play and Zwift Click controllers."""
+"""Configure keyboard mappings for saved Zwift Play, Click, and Ride controllers."""
 
 from __future__ import annotations
 
@@ -21,9 +21,9 @@ from device_config import configured_devices, load_device_config
 def show_connected_controllers() -> None:
     devices = load_device_config()
     print("Saved controllers:")
-    for role in ("zwift_play", "zwift_click"):
+    for role in ("zwift_play", "zwift_click", "zwift_ride"):
         records = configured_devices(devices, role)
-        label = "Zwift Play" if role == "zwift_play" else "Zwift Click"
+        label = {"zwift_play": "Zwift Play", "zwift_click": "Zwift Click", "zwift_ride": "Zwift Ride"}[role]
         if records:
             for record in records:
                 print(f"  {label}: {record.get('name', 'Unknown')} ({record.get('address', '-')})")
@@ -49,7 +49,7 @@ def choose_profiles() -> list[str]:
     for index, profile in enumerate(profiles, 1):
         print(f"{index}. {PROFILE_LABELS[profile]}")
     print(f"{len(profiles) + 1}. All controllers")
-    answer = input("Selection [4]: ").strip() or str(len(profiles) + 1)
+    answer = input(f"Selection [{len(profiles) + 1}]: ").strip() or str(len(profiles) + 1)
     try:
         selected = int(answer)
     except ValueError as exc:

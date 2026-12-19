@@ -25,6 +25,7 @@ class ControllerConfigTests(unittest.TestCase):
         self.assertEqual("up", config["mappings"]["zwift_play_left"]["Y"])
         self.assertEqual("right", config["mappings"]["zwift_click"]["Plus"])
         self.assertEqual(("Plus", "Minus"), CLICK_BUTTONS)
+        self.assertEqual("up", config["mappings"]["zwift_ride"]["Up"])
 
     def test_round_trip_preserves_disabled_button(self):
         config = default_config()

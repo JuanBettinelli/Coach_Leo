@@ -58,6 +58,7 @@ async def monitor(stop_event: threading.Event) -> None:
         haptic_hub = ZwiftHapticHub()
         controllers = [("play", value) for value in configured_addresses(config, "zwift_play")]
         controllers.extend(("click", value) for value in configured_addresses(config, "zwift_click"))
+        controllers.extend(("ride", value) for value in configured_addresses(config, "zwift_ride"))
         tasks = [asyncio.create_task(run_zwift_play_mapper_forever(target_address=address, max_controllers=1, controller_type=kind, rescan_interval_seconds=5.0, haptic_hub=haptic_hub)) for kind, address in controllers]
         emit("event", event="monitoring")
         try:

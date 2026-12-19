@@ -21,7 +21,7 @@ from typing import Dict, Tuple, List, Optional, Set, Any, Callable
 from bleak import BleakClient, BleakScanner
 from pynput.keyboard import Controller, Key
 
-from controller_config import mappings as load_controller_mappings, normalize_key_name, vibration_enabled
+from controller_config import mappings as load_controller_mappings, normalize_key_name, ride_mapping, vibration_enabled
 from runtime_devices import addresses_for
 
 # Zwift UUIDs extracted from swiftcontrol (BikeControl)
@@ -33,6 +33,7 @@ ZWIFT_SYNC_TX_CHARACTERISTIC_UUID = "00000004-19CA-4651-86E5-FA29DCDD09D1"  # in
 # Message types (per swiftcontrol constants)
 PLAY_NOTIFICATION_MESSAGE_TYPE = 0x07
 CLICK_NOTIFICATION_MESSAGE_TYPE = 0x37
+RIDE_NOTIFICATION_MESSAGE_TYPE = 0x23
 BATTERY_LEVEL_TYPE = 0x19
 
 # Handshake bytes (per swiftcontrol constants)
@@ -55,6 +56,32 @@ OFF = 1
 
 # Loaded from the active unified game-control profile.
 KEY_MAPPING_LEFT, KEY_MAPPING_RIGHT, KEY_MAPPING_CLICK = load_controller_mappings()
+KEY_MAPPING_RIDE = ride_mapping()
+
+RIDE_BUTTON_MASKS = {
+    0x00001: "Left",
+    0x00002: "Up",
+    0x00004: "Right",
+    0x00008: "Down",
+    0x00010: "A",
+    0x00020: "B",
+    0x00040: "Y",
+    0x00100: "Z",
+    0x00200: "ShiftUpLeft",
+    0x00400: "ShiftDownLeft",
+    0x00800: "PowerUpLeft",
+    0x01000: "OnOffLeft",
+    0x02000: "ShiftUpRight",
+    0x04000: "ShiftDownRight",
+    0x10000: "PowerUpRight",
+    0x20000: "OnOffRight",
+}
+RIDE_POWER_ADJUSTMENTS = {
+    "ShiftUpLeft": 1,
+    "ShiftUpRight": 1,
+    "ShiftDownLeft": -1,
+    "ShiftDownRight": -1,
+}
 
 
 class ZwiftHapticHub:
@@ -164,6 +191,40 @@ def parse_play_keypad_status(message: bytes) -> Dict[int, int]:
     return fields
 
 
+def parse_ride_button_map(message: bytes) -> int:
+    """Read field 1 from a RideKeyPadStatus protobuf and skip analog fields."""
+    i = 0
+    button_map: Optional[int] = None
+    while i < len(message):
+        key, i = _read_varint(message, i)
+        field_number = key >> 3
+        wire_type = key & 0x7
+        if wire_type == 0:
+            value, i = _read_varint(message, i)
+            if field_number == 1:
+                button_map = value
+        elif wire_type == 1:
+            i += 8
+        elif wire_type == 2:
+            length, i = _read_varint(message, i)
+            i += length
+        elif wire_type == 5:
+            i += 4
+        else:
+            raise ValueError(f"Unsupported Ride protobuf wire type {wire_type}")
+        if i > len(message):
+            raise ValueError("Truncated Ride keypad message")
+    if button_map is None:
+        raise ValueError("Ride keypad message has no button map")
+    return button_map
+
+
+def decode_ride_buttons(message: bytes) -> Set[str]:
+    """Decode the inverse-logic Zwift Ride button bitmap."""
+    button_map = parse_ride_button_map(message)
+    return {name for mask, name in RIDE_BUTTON_MASKS.items() if (button_map & mask) == 0}
+
+
 def decode_buttons(fields: Dict[int, int], *, side_override: Optional[str] = None) -> Dict[str, Any]:
     """Return a human-friendly dict with side + pressed buttons.
 
@@ -214,6 +275,8 @@ def get_key_mapping(
 ) -> Dict[str, str]:
     if side == "click":
         return key_mapping_click
+    if side == "ride":
+        return KEY_MAPPING_RIDE
     return key_mapping_left if side == "left" else key_mapping_right
 
 
@@ -300,7 +363,7 @@ async def connect_to_controller(
 
             def _release_all_for_device():
                 for button in list(device_pressed_keys.get(device_label, set())):
-                    for side in ["left", "right", "click"]:
+                    for side in ["left", "right", "click", "ride"]:
                         try:
                             release_key(device_label, button, side, key_mapping_left, key_mapping_right, key_mapping_click)
                         except Exception:
@@ -383,6 +446,24 @@ async def connect_to_controller(
                     except Exception as e:
                         print(f"{device_label} Error handling Play notification: {e}; raw={payload.hex(' ')}")
 
+                elif msg_type == RIDE_NOTIFICATION_MESSAGE_TYPE and controller_type == "ride":
+                    try:
+                        previous_buttons = device_pressed_keys.get(device_label, set()).copy()
+                        current_buttons = decode_ride_buttons(payload)
+                        for button in previous_buttons - current_buttons:
+                            if on_click_power_delta is None or button not in RIDE_POWER_ADJUSTMENTS:
+                                release_key(device_label, button, "ride", key_mapping_left, key_mapping_right, key_mapping_click)
+                        for button in current_buttons - previous_buttons:
+                            adjustment = RIDE_POWER_ADJUSTMENTS.get(button)
+                            if adjustment is not None and on_click_power_delta is not None:
+                                if on_click_power_delta(adjustment):
+                                    await haptic_hub.pulse()
+                            else:
+                                press_key(device_label, button, "ride", key_mapping_left, key_mapping_right, key_mapping_click)
+                        device_pressed_keys[device_label] = current_buttons
+                    except Exception as e:
+                        print(f"{device_label} Error handling Ride notification: {e}; raw={payload.hex(' ')}")
+
                 elif msg_type == BATTERY_LEVEL_TYPE:
                     if len(payload) >= 2 and not battery_reported:
                         print(f"{device_label} Battery: {payload[1]}%")
@@ -403,8 +484,9 @@ async def connect_to_controller(
 
             try:
                 await client.write_gatt_char(ZWIFT_SYNC_RX_CHARACTERISTIC_UUID, RIDE_ON, response=False)
-                if controller_type == "play":
+                if controller_type in {"play", "ride"}:
                     haptic_hub.register(device_label, client)
+                print(f"[Zwift {controller_type.title()} {device.address}] Ready.")
                 print(f"{device_label} Ready.")
             except Exception as e:
                 print(f"{device_label} Failed to write handshake: {e}")
@@ -423,6 +505,7 @@ async def connect_to_controller(
                     await client.stop_notify(ZWIFT_SYNC_TX_CHARACTERISTIC_UUID)
                 except Exception:
                     pass
+                print(f"[Zwift {controller_type.title()} {device.address}] Disconnected.")
                 print(f"{device_label} Disconnected.")
 
     except asyncio.CancelledError:
@@ -509,10 +592,12 @@ async def run_zwift_play_mapper_forever(
                 )
             else:
                 configured_clicks = addresses_for("zwift_click") or []
+                configured_rides = addresses_for("zwift_ride") or []
                 targets = [("play", address) for address in configured_targets]
                 targets.extend(("click", address) for address in configured_clicks)
+                targets.extend(("ride", address) for address in configured_rides)
                 if not targets:
-                    print("No Zwift Play or Zwift Click controllers configured in devices.json.")
+                    print("No Zwift Play, Click, or Ride controllers configured in devices.json.")
                     await asyncio.sleep(rescan_interval_seconds)
                     continue
                 await asyncio.gather(

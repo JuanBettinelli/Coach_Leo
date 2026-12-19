@@ -147,6 +147,7 @@
       "runtime": "shared with 9_MarioKart_Intervals_Workout.py",
       "start_stop": "browser start plus safe Finish and save; one active session maximum",
       "outputs": "recordings/YYYY-MM-DD/*.fit plus matching *.raw.jsonl",
+      "controllers": "Zwift Play, Zwift Click and Zwift Ride handlebars; active Play mappings can be copied to Ride and then saved as one complete game-control profile",
       "excluded_from_browser": "legacy presets, controller-only, cadence-only and other special modes"
     },
     "calendar": {

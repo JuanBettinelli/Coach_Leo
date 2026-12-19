@@ -18,11 +18,22 @@ CONTROLLER_BUTTONS = {
     "zwift_play_left": ("Y", "Z", "A", "B", "Side", "On/Off", "right_paddle", "left_paddle"),
     "zwift_play_right": ("Y", "Z", "A", "B", "Side", "On/Off", "right_paddle", "left_paddle"),
     "zwift_click": ("Plus", "Minus"),
+    "zwift_ride": (
+        "Left", "Up", "Right", "Down", "A", "B", "Y", "Z",
+        "ShiftUpLeft", "ShiftDownLeft", "PowerUpLeft", "OnOffLeft",
+        "ShiftUpRight", "ShiftDownRight", "PowerUpRight", "OnOffRight",
+    ),
 }
 DEFAULT_CONTROLLER_MAPPINGS = {
     "zwift_play_left": {"Y": "up", "Z": "left", "A": "right", "B": "down", "Side": "q", "On/Off": "escape", "right_paddle": "left", "left_paddle": "left"},
     "zwift_play_right": {"Y": "x", "Z": "y", "A": "a", "B": "b", "Side": "e", "On/Off": "enter", "right_paddle": "right", "left_paddle": "right"},
     "zwift_click": {"Plus": "right", "Minus": "left"},
+    "zwift_ride": {
+        "Left": "left", "Up": "up", "Right": "right", "Down": "down",
+        "A": "a", "B": "b", "Y": "x", "Z": "y",
+        "ShiftUpLeft": "e", "ShiftDownLeft": "q", "PowerUpLeft": "space", "OnOffLeft": "escape",
+        "ShiftUpRight": "right", "ShiftDownRight": "left", "PowerUpRight": "enter", "OnOffRight": "escape",
+    },
 }
 DEFAULT_CONFIG = {
     "version": 1,
@@ -49,6 +60,12 @@ def load_profiles(path: Path = DEFAULT_PATH) -> dict[str, Any]:
     data = json.loads(path.read_text(encoding="utf-8"))
     if not isinstance(data.get("profiles"), dict):
         raise ControlRuleError("Control profile file has no profiles object")
+    for profile in data["profiles"].values():
+        if not isinstance(profile, dict):
+            continue
+        mappings = profile.setdefault("controller_mappings", {})
+        for controller, defaults in DEFAULT_CONTROLLER_MAPPINGS.items():
+            mappings.setdefault(controller, dict(defaults))
     return data
 
 

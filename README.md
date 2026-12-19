@@ -260,6 +260,8 @@ The dashboard's **Indoor trainer** page runs normal structured cycling workouts 
 
 Only one workout can run at a time. Closing the dashboard server also requests a safe finish. Legacy game presets and sensor-only modes are intentionally not exposed in the browser; the integrated path is limited to ordinary structured workouts.
 
+The device and game-control setup supports Zwift Play, Zwift Click, and Zwift Ride handlebars. For Ride, scan with both sides awake and save only the suggested left/relay controller. **Copy Zwift Play mapping to Zwift Ride** transfers the active Play button layout to the Ride fields; review it and then select **Save and activate complete profile**.
+
 ## Importing historical archives
 
 Place extracted archives in the corresponding private directories:

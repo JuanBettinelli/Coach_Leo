@@ -4,7 +4,7 @@ Local game paths are configured in `game_launcher_config.json`. `rom_path` accep
 
 Its canonical location is `AI_Coach/Indoor_Trainer_Game_Controlles/`. Runtime paths are derived from that location through `project_paths.py`; no user-specific absolute path is required. Device configuration and recordings stay inside this module, while Coach Leo plans and the workout catalog live in the parent project.
 
-The supported integrated path is the Coach Leo browser's **Indoor trainer** page. It starts a non-interactive `trainer_worker.py`, while the same normal workout runtime remains available through `9_MarioKart_Intervals_Workout.py`. Browser and command-line sessions therefore share the Bluetooth, sensor-priority, ERG, controller, haptic, recording, and safe-cleanup implementation. The older numbered preset and sensor-only scripts are legacy utilities and are not part of the browser workflow.
+The supported integrated path is the Coach Leo browser's **Indoor trainer** page. It starts a non-interactive `trainer_worker.py`, while the same normal workout runtime remains available through `9_MarioKart_Intervals_Workout.py`. Browser and command-line sessions therefore share the Bluetooth, sensor-priority, ERG, controller, haptic, recording, and safe-cleanup implementation. Zwift Play, Zwift Click, and Zwift Ride handlebars are supported. The older numbered preset and sensor-only scripts are legacy utilities and are not part of the browser workflow.
 	•	It is set up for a Mac computer, a Wahoo Kickr Core (https://eu.wahoofitness.com/devices/indoor-cycling/bike-trainers/kickr-core-2-buy), and a Zwift Play Controller (https://eu.zwift.com/de/products/zwift-play?variant=44565285994747), but it should also work on PC and Linux (some adaptations for terminal color output may be required) and with other smart trainers or dumb trainers with speed/cadence sensors.
 
 ⸻
@@ -34,7 +34,7 @@ and press Enter.
 
 Bluetooth device setup
 	•	Run `0_Setup_Devices.py` to scan for and assign devices once.
-	•	The setup supports an indoor trainer, power meter, cadence sensor, heart-rate sensor, Zwift Play controllers, and Zwift Click controllers.
+	•	The setup supports an indoor trainer, power meter, cadence sensor, heart-rate sensor, Zwift Play controllers, Zwift Click, and Zwift Ride handlebars.
 	•	First select every device you want to add or update from one common list. Then assign one or multiple types to each selected device.
 	•	Detected service UUIDs and device names provide type suggestions, but you always make the final assignment.
 	•	Selections are stored in the local `devices.json`. This file is intentionally excluded from Git because Bluetooth addresses are computer-specific.
@@ -53,7 +53,7 @@ python 0_Setup_Devices.py --show
 
 All runnable scripts now read their relevant devices from `devices.json`. This includes the indoor trainer, cadence sensor, saved Zwift Play controllers, and Zwift Click. Power meter, speed sensor, and heart-rate sensor can also be assigned for integrations that consume those data streams. Command-line options such as `--trainer` can still override a saved device where supported.
 
-Configure game controls on the Coach Leo browser's **Indoor trainer** page. Each entry in `game_control_profiles.json` contains the left and right Zwift Play mappings, Zwift Click mappings, vibration setting, and power/cadence/heart-rate rules together. Selecting and activating a profile therefore switches the complete control scheme for a game rather than only its sensor rules.
+Configure game controls on the Coach Leo browser's **Indoor trainer** page. Each entry in `game_control_profiles.json` contains the left and right Zwift Play mappings, Zwift Click mappings, Zwift Ride mappings, vibration setting, and power/cadence/heart-rate rules together. Selecting and activating a profile therefore switches the complete control scheme for a game rather than only its sensor rules. **Copy Zwift Play mapping to Zwift Ride** translates the current Play mapping to the corresponding Ride buttons; select **Save and activate complete profile** afterwards to persist it.
 
 During ERG workouts, Zwift Click has a dedicated power function: `Plus` raises the smart-trainer target by 5 W and `Minus` lowers it by 5 W. This adjustment is applied as an offset to the current interval target, so it remains active when the workout moves to the next step. Outside an ERG workout, the active game profile supplies the normal keyboard mapping.
 

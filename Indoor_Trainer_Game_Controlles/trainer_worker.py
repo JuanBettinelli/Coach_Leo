@@ -87,6 +87,7 @@ def main() -> int:
         }
         controllers = [("play", value) for value in configured_addresses(config, "zwift_play")]
         controllers.extend(("click", value) for value in configured_addresses(config, "zwift_click"))
+        controllers.extend(("ride", value) for value in configured_addresses(config, "zwift_ride"))
         recorder = WorkoutRecorder(workout.name, workout.event_id, args.recordings_dir)
         runtime = load_runtime_module()
         emit("event", event="connecting", workout=workout.name, duration_seconds=timeline.duration_seconds)

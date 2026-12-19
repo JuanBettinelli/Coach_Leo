@@ -27,6 +27,24 @@
     "zwift_click": {
       "Plus": "right",
       "Minus": "left"
+    },
+    "zwift_ride": {
+      "Left": "left",
+      "Up": "up",
+      "Right": "right",
+      "Down": "down",
+      "A": "a",
+      "B": "b",
+      "Y": "x",
+      "Z": "y",
+      "ShiftUpLeft": "e",
+      "ShiftDownLeft": "q",
+      "PowerUpLeft": "space",
+      "OnOffLeft": "escape",
+      "ShiftUpRight": "right",
+      "ShiftDownRight": "left",
+      "PowerUpRight": "enter",
+      "OnOffRight": "escape"
     }
   }
 }
