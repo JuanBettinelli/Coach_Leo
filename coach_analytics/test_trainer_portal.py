@@ -1,5 +1,6 @@
 from pathlib import Path
 import datetime as dt
+import io
 
 from coach_analytics.trainer_portal import TrainerPortal
 
@@ -45,3 +46,23 @@ def test_workout_recommendation_prefers_today_then_next_then_latest_previous():
 
 def test_local_paths_can_be_relative_to_repository():
     assert TrainerPortal._resolve_local_path("games/mario-kart.rvz", ROOT) == ROOT / "games" / "mario-kart.rvz"
+
+
+def test_controller_event_is_forwarded_to_browser_status():
+    class FakeProcess:
+        stdout = io.StringIO(
+            'CONTROLLER_JSON {"side":"ride","button":"A"}\n'
+            'COACH_JSON {"kind":"status","power":123}\n'
+        )
+
+        @staticmethod
+        def wait():
+            return 0
+
+    portal = TrainerPortal(ROOT)
+    portal._read_worker(FakeProcess())
+    assert portal._session["status"]["controller_event"] == {
+        "id": 1,
+        "controller": "zwift_ride",
+        "button": "A",
+    }

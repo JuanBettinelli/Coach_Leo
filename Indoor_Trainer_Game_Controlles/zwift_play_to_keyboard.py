@@ -16,6 +16,7 @@ The mapper will:
 """
 
 import asyncio
+import json
 from typing import Dict, Tuple, List, Optional, Set, Any, Callable
 
 from bleak import BleakClient, BleakScanner
@@ -150,6 +151,10 @@ device_pressed_keys: Dict[str, Set[str]] = {}
 # Some notifications (notably analog/paddle updates) may omit FIELD_RIGHT_PAD,
 # so re-inferring side on every packet can cause flapping.
 device_side: Dict[str, str] = {}
+
+
+def emit_controller_input(side: str, button: str) -> None:
+    print("CONTROLLER_JSON " + json.dumps({"side": side, "button": button}, ensure_ascii=False), flush=True)
 
 # Paddle analog LR thresholds (zigzag-decoded signed int).
 # Use hysteresis to keep holds stable when the analog value jitters.
@@ -462,6 +467,7 @@ async def connect_to_controller(
                             if on_click_power_delta is None:
                                 release_key(device_label, button, "click", key_mapping_left, key_mapping_right, key_mapping_click)
                         for button in current_buttons - previous_buttons:
+                            emit_controller_input("click", button)
                             if on_click_power_delta is not None:
                                 adjustment_applied = on_click_power_delta(1 if button == "Plus" else -1)
                                 if adjustment_applied:
@@ -517,6 +523,7 @@ async def connect_to_controller(
                             release_key(device_label, button, side, key_mapping_left, key_mapping_right, key_mapping_click)
 
                         for button in current_buttons - previous_buttons:
+                            emit_controller_input(side, button)
                             press_key(device_label, button, side, key_mapping_left, key_mapping_right, key_mapping_click)
 
                         device_pressed_keys[device_label] = current_buttons
@@ -532,6 +539,7 @@ async def connect_to_controller(
                             if on_click_power_delta is None or button not in RIDE_POWER_ADJUSTMENTS:
                                 release_key(device_label, button, "ride", key_mapping_left, key_mapping_right, key_mapping_click)
                         for button in current_buttons - previous_buttons:
+                            emit_controller_input("ride", button)
                             adjustment = RIDE_POWER_ADJUSTMENTS.get(button)
                             if adjustment is not None and on_click_power_delta is not None:
                                 if on_click_power_delta(adjustment):

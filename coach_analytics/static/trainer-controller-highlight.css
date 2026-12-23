@@ -1,0 +1,15 @@
+#trainer-mapping .mapping-row {
+  border-radius: 7px;
+  padding: 3px 5px;
+  transition: background-color 150ms ease, box-shadow 150ms ease;
+}
+
+#trainer-mapping .mapping-row.controller-active {
+  background: #91dfa8;
+  box-shadow: 0 0 0 3px rgb(49 164 93 / 33%);
+}
+
+#trainer-mapping .mapping-row.controller-active input {
+  background: #dff8e6;
+  border-color: #218c57;
+}

@@ -34,6 +34,8 @@ class TrainerPortal:
         self._reader_thread: threading.Thread | None = None
         self._session: dict[str, Any] = {"state": "idle", "status": {}, "samples": [], "profile": [], "result": None}
         self._controller_connections: dict[str, set[str]] = {"zwift_play": set(), "zwift_click": set(), "zwift_ride": set()}
+        self._controller_event: dict[str, Any] | None = None
+        self._controller_event_id = 0
 
     @staticmethod
     def _resolve_local_path(value: str, repository_root: Path) -> Path:
@@ -222,6 +224,7 @@ class TrainerPortal:
             command = [sys.executable, str(self.module / "trainer_worker.py"), "--plan", str(descriptor["path"]), "--date", descriptor["date"] or "today", "--event-id", descriptor["event_id"], "--workout-name", descriptor["workout"].name, "--ftp", str(ftp)]
             self._session = {"state": "starting", "mode": "workout", "program_id": program_id, "name": descriptor["workout"].name, "ftp": ftp, "status": {}, "samples": [], "profile": self._profile(descriptor, ftp), "result": None, "started_at": time.time()}
             self._controller_connections = {"zwift_play": set(), "zwift_click": set(), "zwift_ride": set()}
+            self._controller_event = None
             self._process = subprocess.Popen(command, cwd=self.module, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, bufsize=1)
             self._reader_thread = threading.Thread(target=self._read_worker, args=(self._process,), daemon=True)
             self._reader_thread.start()
@@ -234,6 +237,7 @@ class TrainerPortal:
             command = [sys.executable, str(self.module / "trainer_monitor_worker.py")]
             self._session = {"state": "starting", "mode": "monitor", "name": "Bluetooth device check", "status": {}, "samples": [], "profile": [], "result": None, "started_at": time.time()}
             self._controller_connections = {"zwift_play": set(), "zwift_click": set(), "zwift_ride": set()}
+            self._controller_event = None
             self._process = subprocess.Popen(command, cwd=self.module, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, bufsize=1)
             self._reader_thread = threading.Thread(target=self._read_worker, args=(self._process,), daemon=True)
             self._reader_thread.start()
@@ -244,6 +248,19 @@ class TrainerPortal:
         log: list[str] = []
         for line in process.stdout:
             line = line.rstrip()
+            if line.startswith("CONTROLLER_JSON "):
+                try:
+                    controller_input = json.loads(line[len("CONTROLLER_JSON "):])
+                except json.JSONDecodeError:
+                    continue
+                side = str(controller_input.get("side") or "")
+                button = str(controller_input.get("button") or "")
+                controller = {"left": "zwift_play_left", "right": "zwift_play_right", "click": "zwift_click", "ride": "zwift_ride"}.get(side)
+                if controller and button:
+                    with self._session_lock:
+                        self._controller_event_id += 1
+                        self._controller_event = {"id": self._controller_event_id, "controller": controller, "button": button}
+                continue
             if not line.startswith("COACH_JSON "):
                 log.append(line)
                 log = log[-80:]
@@ -268,6 +285,8 @@ class TrainerPortal:
                     connections["zwift_play"] = bool(self._controller_connections["zwift_play"])
                     connections["zwift_click"] = bool(self._controller_connections["zwift_click"])
                     connections["zwift_ride"] = bool(self._controller_connections["zwift_ride"])
+                    if self._controller_event is not None:
+                        self._session["status"]["controller_event"] = dict(self._controller_event)
                     sample = {key: message.get(key) for key in ("elapsed_seconds", "power", "cadence", "heart_rate", "target_power")}
                     self._session["samples"].append(sample)
                     self._session["samples"] = self._session["samples"][-7200:]
