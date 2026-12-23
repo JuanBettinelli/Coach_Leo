@@ -12,8 +12,8 @@ from project_paths import CONTROLLER_CONFIG_PATH
 DEFAULT_CONFIG_PATH = CONTROLLER_CONFIG_PATH
 SCHEMA_VERSION = 1
 
-PLAY_LEFT_BUTTONS = ("Up", "Left", "Right", "Down", "Side", "On/Off", "right_paddle", "left_paddle", "brake_paddle")
-PLAY_RIGHT_BUTTONS = ("Y", "Z", "A", "B", "Side", "On/Off", "right_paddle", "left_paddle", "brake_paddle")
+PLAY_LEFT_BUTTONS = ("Up", "Left", "Right", "Down", "Side", "On/Off", "Steer_Left", "Brake_Left")
+PLAY_RIGHT_BUTTONS = ("Y", "Z", "A", "B", "Side", "On/Off", "Steer_Right", "Brake_Right")
 CLICK_BUTTONS = ("Plus", "Minus")
 RIDE_BUTTONS = (
     "Left", "Up", "Right", "Down", "A", "B", "Y", "Z",
@@ -42,9 +42,8 @@ DEFAULT_MAPPINGS: dict[str, dict[str, str]] = {
         "Down": "down",
         "Side": "q",
         "On/Off": "escape",
-        "right_paddle": "left",
-        "left_paddle": "left",
-        "brake_paddle": "b",
+        "Steer_Left": "left",
+        "Brake_Left": "b",
     },
     "zwift_play_right": {
         "Y": "x",
@@ -53,9 +52,8 @@ DEFAULT_MAPPINGS: dict[str, dict[str, str]] = {
         "B": "b",
         "Side": "e",
         "On/Off": "enter",
-        "right_paddle": "right",
-        "left_paddle": "right",
-        "brake_paddle": "b",
+        "Steer_Right": "right",
+        "Brake_Right": "b",
     },
     "zwift_click": {"Plus": "right", "Minus": "left"},
     "zwift_ride": {
@@ -122,6 +120,12 @@ def load_controller_config(path: Path = DEFAULT_CONFIG_PATH) -> dict[str, Any]:
             for old, new in {"Y": "Up", "Z": "Left", "A": "Right", "B": "Down"}.items():
                 if old in value and new not in value:
                     value[new] = value[old]
+            value.setdefault("Steer_Left", value.get("left_paddle") or value.get("right_paddle") or "left")
+            value.setdefault("Brake_Left", value.get("brake_paddle") or "b")
+        elif profile == "zwift_play_right":
+            value = dict(value)
+            value.setdefault("Steer_Right", value.get("right_paddle") or value.get("left_paddle") or "right")
+            value.setdefault("Brake_Right", value.get("brake_paddle") or "b")
         normalized["mappings"][profile] = {
             button: key
             for button, key in value.items()

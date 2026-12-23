@@ -492,27 +492,21 @@ async def connect_to_controller(
                         previous_buttons = device_pressed_keys.get(device_label, set()).copy()
                         current_buttons = set(info["buttons"])
 
-                        # Paddle handling via analog LR with hysteresis.
+                        # Each controller has one analog paddle: lateral movement
+                        # steers, while pressing it inward brakes.
                         analog_lr = info.get("analog_lr")
                         if isinstance(analog_lr, int):
-                            # Right paddle
-                            if analog_lr >= PADDLE_ON_THRESHOLD:
-                                current_buttons.add("right_paddle")
-                            elif "right_paddle" in previous_buttons and analog_lr >= PADDLE_OFF_THRESHOLD:
-                                current_buttons.add("right_paddle")
-
-                            # Left paddle
-                            if analog_lr <= -PADDLE_ON_THRESHOLD:
-                                current_buttons.add("left_paddle")
-                            elif "left_paddle" in previous_buttons and analog_lr <= -PADDLE_OFF_THRESHOLD:
-                                current_buttons.add("left_paddle")
+                            steer = "Steer_Left" if side == "left" else "Steer_Right"
+                            threshold = PADDLE_OFF_THRESHOLD if steer in previous_buttons else PADDLE_ON_THRESHOLD
+                            if abs(analog_lr) >= threshold:
+                                current_buttons.add(steer)
 
                         analog_brake = info.get("analog_brake")
                         if isinstance(analog_brake, (int, float)):
-                            if analog_brake >= BRAKE_ON_THRESHOLD:
-                                current_buttons.add("brake_paddle")
-                            elif "brake_paddle" in previous_buttons and analog_brake >= BRAKE_OFF_THRESHOLD:
-                                current_buttons.add("brake_paddle")
+                            brake = "Brake_Left" if side == "left" else "Brake_Right"
+                            threshold = BRAKE_OFF_THRESHOLD if brake in previous_buttons else BRAKE_ON_THRESHOLD
+                            if analog_brake >= threshold:
+                                current_buttons.add(brake)
 
                         previous_buttons = device_pressed_keys.get(device_label, set()).copy()
 

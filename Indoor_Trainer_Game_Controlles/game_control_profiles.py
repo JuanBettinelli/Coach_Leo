@@ -15,8 +15,8 @@ DEFAULT_PATH = TRAINER_ROOT / "game_control_profiles.json"
 SIGNALS = ("power", "cadence", "heart_rate")
 NAMED_KEYS = {"up", "down", "left", "right", "space", "enter", "escape", "tab", "backspace", "shift", "ctrl", "alt"}
 CONTROLLER_BUTTONS = {
-    "zwift_play_left": ("Up", "Left", "Right", "Down", "Side", "On/Off", "right_paddle", "left_paddle", "brake_paddle"),
-    "zwift_play_right": ("Y", "Z", "A", "B", "Side", "On/Off", "right_paddle", "left_paddle", "brake_paddle"),
+    "zwift_play_left": ("Up", "Left", "Right", "Down", "Side", "On/Off", "Steer_Left", "Brake_Left"),
+    "zwift_play_right": ("Y", "Z", "A", "B", "Side", "On/Off", "Steer_Right", "Brake_Right"),
     "zwift_click": ("Plus", "Minus"),
     "zwift_ride": (
         "Left", "Up", "Right", "Down", "A", "B", "Y", "Z",
@@ -26,8 +26,8 @@ CONTROLLER_BUTTONS = {
     ),
 }
 DEFAULT_CONTROLLER_MAPPINGS = {
-    "zwift_play_left": {"Up": "up", "Left": "left", "Right": "right", "Down": "down", "Side": "q", "On/Off": "escape", "right_paddle": "left", "left_paddle": "left", "brake_paddle": "b"},
-    "zwift_play_right": {"Y": "x", "Z": "y", "A": "a", "B": "b", "Side": "e", "On/Off": "enter", "right_paddle": "right", "left_paddle": "right", "brake_paddle": "b"},
+    "zwift_play_left": {"Up": "up", "Left": "left", "Right": "right", "Down": "down", "Side": "q", "On/Off": "escape", "Steer_Left": "left", "Brake_Left": "b"},
+    "zwift_play_right": {"Y": "x", "Z": "y", "A": "a", "B": "b", "Side": "e", "On/Off": "enter", "Steer_Right": "right", "Brake_Right": "b"},
     "zwift_click": {"Plus": "right", "Minus": "left"},
     "zwift_ride": {
         "Left": "left", "Up": "up", "Right": "right", "Down": "down",
@@ -73,6 +73,16 @@ def load_profiles(path: Path = DEFAULT_PATH) -> dict[str, Any]:
                 if old in left and new not in left:
                     left[new] = left[old]
                 left.pop(old, None)
+            left.setdefault("Steer_Left", left.get("left_paddle") or left.get("right_paddle") or "left")
+            left.setdefault("Brake_Left", left.get("brake_paddle") or "b")
+            for old in ("left_paddle", "right_paddle", "brake_paddle"):
+                left.pop(old, None)
+        right = mappings.get("zwift_play_right")
+        if isinstance(right, dict):
+            right.setdefault("Steer_Right", right.get("right_paddle") or right.get("left_paddle") or "right")
+            right.setdefault("Brake_Right", right.get("brake_paddle") or "b")
+            for old in ("left_paddle", "right_paddle", "brake_paddle"):
+                right.pop(old, None)
         for controller, defaults in DEFAULT_CONTROLLER_MAPPINGS.items():
             values = mappings.setdefault(controller, {})
             if not isinstance(values, dict):

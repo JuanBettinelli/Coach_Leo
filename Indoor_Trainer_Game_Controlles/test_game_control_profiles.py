@@ -8,7 +8,8 @@ class GameControlProfileTests(unittest.TestCase):
         profile = DEFAULT_CONFIG["profiles"]["Mario Kart"]
         evaluator = ControlProfileEvaluator(profile)
         self.assertEqual("up", profile["controller_mappings"]["zwift_play_left"]["Up"])
-        self.assertEqual("b", profile["controller_mappings"]["zwift_play_left"]["brake_paddle"])
+        self.assertEqual("left", profile["controller_mappings"]["zwift_play_left"]["Steer_Left"])
+        self.assertEqual("b", profile["controller_mappings"]["zwift_play_left"]["Brake_Left"])
         self.assertEqual("right", profile["controller_mappings"]["zwift_click"]["Plus"])
         self.assertEqual("left", profile["controller_mappings"]["zwift_ride"]["AnalogLeftNegative"])
         self.assertEqual({"b"}, evaluator.keys({"cadence": 29}))
