@@ -50,7 +50,6 @@ FIELD_B_DOWN = 5
 FIELD_SHIFT = 6
 FIELD_ON = 7
 FIELD_ANALOG_LR = 8  # signed varint (zigzag)
-FIELD_ANALOG_BRAKE = 9  # orange paddle pressed inward, raw force 0..200
 
 # Enum mapping: ON=0, OFF=1 per swiftcontrol PlayButtonStatus
 ON = 0
@@ -160,8 +159,20 @@ def emit_controller_input(side: str, button: str) -> None:
 # Use hysteresis to keep holds stable when the analog value jitters.
 PADDLE_ON_THRESHOLD = 70
 PADDLE_OFF_THRESHOLD = 50
-BRAKE_ON_THRESHOLD = 10
-BRAKE_OFF_THRESHOLD = 5
+
+
+def paddle_action(side: str, value: int, previous: Optional[Set[str]] = None) -> Optional[str]:
+    previous = previous or set()
+    steer = "Steer_Left" if side == "left" else "Steer_Right"
+    brake = "Brake_Left" if side == "left" else "Brake_Right"
+    outward_value = -value if side == "left" else value
+    steer_threshold = PADDLE_OFF_THRESHOLD if steer in previous else PADDLE_ON_THRESHOLD
+    brake_threshold = PADDLE_OFF_THRESHOLD if brake in previous else PADDLE_ON_THRESHOLD
+    if outward_value >= steer_threshold:
+        return steer
+    if outward_value <= -brake_threshold:
+        return brake
+    return None
 
 
 def _read_varint(buf: bytes, i: int) -> Tuple[int, int]:
@@ -327,9 +338,7 @@ def decode_buttons(fields: Dict[int, int], *, side_override: Optional[str] = Non
     if analog_lr is not None:
         analog_lr = _zigzag_decode(analog_lr)
 
-    analog_brake_raw = fields.get(FIELD_ANALOG_BRAKE)
-    analog_brake = min(100.0, max(0.0, float(analog_brake_raw) / 2.0)) if analog_brake_raw is not None else None
-    return {"side": side, "buttons": pressed, "analog_lr": analog_lr, "analog_brake": analog_brake}
+    return {"side": side, "buttons": pressed, "analog_lr": analog_lr}
 
 
 def get_key_object(key_name: str):
@@ -492,21 +501,13 @@ async def connect_to_controller(
                         previous_buttons = device_pressed_keys.get(device_label, set()).copy()
                         current_buttons = set(info["buttons"])
 
-                        # Each controller has one analog paddle: lateral movement
-                        # steers, while pressing it inward brakes.
+                        # Both paddle movements use the signed LR axis. Outward
+                        # steers; inward brakes. The sign is mirrored by side.
                         analog_lr = info.get("analog_lr")
                         if isinstance(analog_lr, int):
-                            steer = "Steer_Left" if side == "left" else "Steer_Right"
-                            threshold = PADDLE_OFF_THRESHOLD if steer in previous_buttons else PADDLE_ON_THRESHOLD
-                            if abs(analog_lr) >= threshold:
-                                current_buttons.add(steer)
-
-                        analog_brake = info.get("analog_brake")
-                        if isinstance(analog_brake, (int, float)):
-                            brake = "Brake_Left" if side == "left" else "Brake_Right"
-                            threshold = BRAKE_OFF_THRESHOLD if brake in previous_buttons else BRAKE_ON_THRESHOLD
-                            if analog_brake >= threshold:
-                                current_buttons.add(brake)
+                            action = paddle_action(side, analog_lr, previous_buttons)
+                            if action:
+                                current_buttons.add(action)
 
                         previous_buttons = device_pressed_keys.get(device_label, set()).copy()
 
