@@ -47,10 +47,10 @@ FIELD_Y_UP = 2       # 0=ON pressed
 FIELD_Z_LEFT = 3
 FIELD_A_RIGHT = 4
 FIELD_B_DOWN = 5
-FIELD_ON = 6
-FIELD_SHIFT = 7
+FIELD_SHIFT = 6
+FIELD_ON = 7
 FIELD_ANALOG_LR = 8  # signed varint (zigzag)
-FIELD_ANALOG_BRAKE = 9  # unsigned force, 0..200 (normalized to 0..100)
+FIELD_ANALOG_BRAKE = 9  # orange paddle pressed inward, raw force 0..200
 
 # Enum mapping: ON=0, OFF=1 per swiftcontrol PlayButtonStatus
 ON = 0
@@ -160,8 +160,8 @@ def emit_controller_input(side: str, button: str) -> None:
 # Use hysteresis to keep holds stable when the analog value jitters.
 PADDLE_ON_THRESHOLD = 70
 PADDLE_OFF_THRESHOLD = 50
-BRAKE_ON_THRESHOLD = 70
-BRAKE_OFF_THRESHOLD = 50
+BRAKE_ON_THRESHOLD = 10
+BRAKE_OFF_THRESHOLD = 5
 
 
 def _read_varint(buf: bytes, i: int) -> Tuple[int, int]:
@@ -313,14 +313,11 @@ def decode_buttons(fields: Dict[int, int], *, side_override: Optional[str] = Non
 
     pressed: List[str] = []
 
-    if fields.get(FIELD_Y_UP) == ON:
-        pressed.append("Y")
-    if fields.get(FIELD_Z_LEFT) == ON:
-        pressed.append("Z")
-    if fields.get(FIELD_A_RIGHT) == ON:
-        pressed.append("A")
-    if fields.get(FIELD_B_DOWN) == ON:
-        pressed.append("B")
+    face_buttons = ((FIELD_Y_UP, "Up" if side == "left" else "Y"),
+                    (FIELD_Z_LEFT, "Left" if side == "left" else "Z"),
+                    (FIELD_A_RIGHT, "Right" if side == "left" else "A"),
+                    (FIELD_B_DOWN, "Down" if side == "left" else "B"))
+    pressed.extend(name for field, name in face_buttons if fields.get(field) == ON)
     if fields.get(FIELD_SHIFT) == ON:
         pressed.append("Side")
     if fields.get(FIELD_ON) == ON:

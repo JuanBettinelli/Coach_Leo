@@ -7,7 +7,7 @@ class GameControlProfileTests(unittest.TestCase):
     def test_mario_kart_cadence_mapping_matches_legacy_behavior(self):
         profile = DEFAULT_CONFIG["profiles"]["Mario Kart"]
         evaluator = ControlProfileEvaluator(profile)
-        self.assertEqual("up", profile["controller_mappings"]["zwift_play_left"]["Y"])
+        self.assertEqual("up", profile["controller_mappings"]["zwift_play_left"]["Up"])
         self.assertEqual("b", profile["controller_mappings"]["zwift_play_left"]["brake_paddle"])
         self.assertEqual("right", profile["controller_mappings"]["zwift_click"]["Plus"])
         self.assertEqual("left", profile["controller_mappings"]["zwift_ride"]["AnalogLeftNegative"])

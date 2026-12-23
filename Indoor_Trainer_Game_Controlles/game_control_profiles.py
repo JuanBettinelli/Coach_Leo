@@ -15,7 +15,7 @@ DEFAULT_PATH = TRAINER_ROOT / "game_control_profiles.json"
 SIGNALS = ("power", "cadence", "heart_rate")
 NAMED_KEYS = {"up", "down", "left", "right", "space", "enter", "escape", "tab", "backspace", "shift", "ctrl", "alt"}
 CONTROLLER_BUTTONS = {
-    "zwift_play_left": ("Y", "Z", "A", "B", "Side", "On/Off", "right_paddle", "left_paddle", "brake_paddle"),
+    "zwift_play_left": ("Up", "Left", "Right", "Down", "Side", "On/Off", "right_paddle", "left_paddle", "brake_paddle"),
     "zwift_play_right": ("Y", "Z", "A", "B", "Side", "On/Off", "right_paddle", "left_paddle", "brake_paddle"),
     "zwift_click": ("Plus", "Minus"),
     "zwift_ride": (
@@ -26,7 +26,7 @@ CONTROLLER_BUTTONS = {
     ),
 }
 DEFAULT_CONTROLLER_MAPPINGS = {
-    "zwift_play_left": {"Y": "up", "Z": "left", "A": "right", "B": "down", "Side": "q", "On/Off": "escape", "right_paddle": "left", "left_paddle": "left", "brake_paddle": "b"},
+    "zwift_play_left": {"Up": "up", "Left": "left", "Right": "right", "Down": "down", "Side": "q", "On/Off": "escape", "right_paddle": "left", "left_paddle": "left", "brake_paddle": "b"},
     "zwift_play_right": {"Y": "x", "Z": "y", "A": "a", "B": "b", "Side": "e", "On/Off": "enter", "right_paddle": "right", "left_paddle": "right", "brake_paddle": "b"},
     "zwift_click": {"Plus": "right", "Minus": "left"},
     "zwift_ride": {
@@ -67,6 +67,12 @@ def load_profiles(path: Path = DEFAULT_PATH) -> dict[str, Any]:
         if not isinstance(profile, dict):
             continue
         mappings = profile.setdefault("controller_mappings", {})
+        left = mappings.get("zwift_play_left")
+        if isinstance(left, dict):
+            for old, new in {"Y": "Up", "Z": "Left", "A": "Right", "B": "Down"}.items():
+                if old in left and new not in left:
+                    left[new] = left[old]
+                left.pop(old, None)
         for controller, defaults in DEFAULT_CONTROLLER_MAPPINGS.items():
             values = mappings.setdefault(controller, {})
             if not isinstance(values, dict):

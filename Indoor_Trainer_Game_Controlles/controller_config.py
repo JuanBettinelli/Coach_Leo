@@ -12,7 +12,8 @@ from project_paths import CONTROLLER_CONFIG_PATH
 DEFAULT_CONFIG_PATH = CONTROLLER_CONFIG_PATH
 SCHEMA_VERSION = 1
 
-PLAY_BUTTONS = ("Y", "Z", "A", "B", "Side", "On/Off", "right_paddle", "left_paddle", "brake_paddle")
+PLAY_LEFT_BUTTONS = ("Up", "Left", "Right", "Down", "Side", "On/Off", "right_paddle", "left_paddle", "brake_paddle")
+PLAY_RIGHT_BUTTONS = ("Y", "Z", "A", "B", "Side", "On/Off", "right_paddle", "left_paddle", "brake_paddle")
 CLICK_BUTTONS = ("Plus", "Minus")
 RIDE_BUTTONS = (
     "Left", "Up", "Right", "Down", "A", "B", "Y", "Z",
@@ -21,8 +22,8 @@ RIDE_BUTTONS = (
     "AnalogLeftNegative", "AnalogLeftPositive", "AnalogRightNegative", "AnalogRightPositive",
 )
 PROFILE_BUTTONS = {
-    "zwift_play_left": PLAY_BUTTONS,
-    "zwift_play_right": PLAY_BUTTONS,
+    "zwift_play_left": PLAY_LEFT_BUTTONS,
+    "zwift_play_right": PLAY_RIGHT_BUTTONS,
     "zwift_click": CLICK_BUTTONS,
     "zwift_ride": RIDE_BUTTONS,
 }
@@ -35,10 +36,10 @@ PROFILE_LABELS = {
 
 DEFAULT_MAPPINGS: dict[str, dict[str, str]] = {
     "zwift_play_left": {
-        "Y": "up",
-        "Z": "left",
-        "A": "right",
-        "B": "down",
+        "Up": "up",
+        "Left": "left",
+        "Right": "right",
+        "Down": "down",
         "Side": "q",
         "On/Off": "escape",
         "right_paddle": "left",
@@ -116,6 +117,11 @@ def load_controller_config(path: Path = DEFAULT_CONFIG_PATH) -> dict[str, Any]:
         if not isinstance(value, dict):
             normalized["mappings"][profile] = dict(DEFAULT_MAPPINGS[profile])
             continue
+        if profile == "zwift_play_left":
+            value = dict(value)
+            for old, new in {"Y": "Up", "Z": "Left", "A": "Right", "B": "Down"}.items():
+                if old in value and new not in value:
+                    value[new] = value[old]
         normalized["mappings"][profile] = {
             button: key
             for button, key in value.items()
