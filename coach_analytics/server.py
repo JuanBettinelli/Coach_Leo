@@ -103,6 +103,13 @@ class CoachServer(ThreadingHTTPServer):
 class Handler(SimpleHTTPRequestHandler):
     server: CoachServer
 
+    def end_headers(self):
+        # The local UI changes together with the Python backend. Avoid serving
+        # an older app.js or stylesheet after Coach Leo has been updated.
+        self.send_header("Cache-Control", "no-store, max-age=0")
+        self.send_header("Pragma", "no-cache")
+        super().end_headers()
+
     def log_message(self, fmt, *args):
         if not self.path.startswith("/api/status"):
             super().log_message(fmt, *args)
@@ -112,7 +119,6 @@ class Handler(SimpleHTTPRequestHandler):
         self.send_response(status)
         self.send_header("Content-Type", "application/json; charset=utf-8")
         self.send_header("Content-Length", str(len(body)))
-        self.send_header("Cache-Control", "no-store")
         self.end_headers()
         self.wfile.write(body)
 
@@ -121,7 +127,6 @@ class Handler(SimpleHTTPRequestHandler):
         self.send_response(status)
         self.send_header("Content-Type", "text/html; charset=utf-8")
         self.send_header("Content-Length", str(len(content)))
-        self.send_header("Cache-Control", "no-store")
         self.end_headers()
         self.wfile.write(content)
 

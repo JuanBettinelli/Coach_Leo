@@ -5,11 +5,11 @@
 }
 
 #trainer-mapping .mapping-row.controller-active {
-  background: #91dfa8;
-  box-shadow: 0 0 0 3px rgb(49 164 93 / 33%);
+  background: #48d778;
+  box-shadow: 0 0 0 4px rgb(25 145 70 / 48%);
 }
 
 #trainer-mapping .mapping-row.controller-active input {
-  background: #dff8e6;
-  border-color: #218c57;
+  background: #bff3ce;
+  border-color: #087a32;
 }
