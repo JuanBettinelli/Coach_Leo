@@ -46,9 +46,10 @@ FIELD_Y_UP = 2       # 0=ON pressed
 FIELD_Z_LEFT = 3
 FIELD_A_RIGHT = 4
 FIELD_B_DOWN = 5
-FIELD_SHIFT = 6
-FIELD_ON = 7
+FIELD_ON = 6
+FIELD_SHIFT = 7
 FIELD_ANALOG_LR = 8  # signed varint (zigzag)
+FIELD_ANALOG_BRAKE = 9  # unsigned force, 0..200 (normalized to 0..100)
 
 # Enum mapping: ON=0, OFF=1 per swiftcontrol PlayButtonStatus
 ON = 0
@@ -152,8 +153,10 @@ device_side: Dict[str, str] = {}
 
 # Paddle analog LR thresholds (zigzag-decoded signed int).
 # Use hysteresis to keep holds stable when the analog value jitters.
-PADDLE_ON_THRESHOLD = 80
-PADDLE_OFF_THRESHOLD = 60
+PADDLE_ON_THRESHOLD = 70
+PADDLE_OFF_THRESHOLD = 50
+BRAKE_ON_THRESHOLD = 70
+BRAKE_OFF_THRESHOLD = 50
 
 
 def _read_varint(buf: bytes, i: int) -> Tuple[int, int]:
@@ -322,7 +325,9 @@ def decode_buttons(fields: Dict[int, int], *, side_override: Optional[str] = Non
     if analog_lr is not None:
         analog_lr = _zigzag_decode(analog_lr)
 
-    return {"side": side, "buttons": pressed, "analog_lr": analog_lr}
+    analog_brake_raw = fields.get(FIELD_ANALOG_BRAKE)
+    analog_brake = min(100.0, max(0.0, float(analog_brake_raw) / 2.0)) if analog_brake_raw is not None else None
+    return {"side": side, "buttons": pressed, "analog_lr": analog_lr, "analog_brake": analog_brake}
 
 
 def get_key_object(key_name: str):
@@ -498,6 +503,13 @@ async def connect_to_controller(
                                 current_buttons.add("left_paddle")
                             elif "left_paddle" in previous_buttons and analog_lr <= -PADDLE_OFF_THRESHOLD:
                                 current_buttons.add("left_paddle")
+
+                        analog_brake = info.get("analog_brake")
+                        if isinstance(analog_brake, (int, float)):
+                            if analog_brake >= BRAKE_ON_THRESHOLD:
+                                current_buttons.add("brake_paddle")
+                            elif "brake_paddle" in previous_buttons and analog_brake >= BRAKE_OFF_THRESHOLD:
+                                current_buttons.add("brake_paddle")
 
                         previous_buttons = device_pressed_keys.get(device_label, set()).copy()
 

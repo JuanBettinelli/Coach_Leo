@@ -12,7 +12,7 @@ from project_paths import CONTROLLER_CONFIG_PATH
 DEFAULT_CONFIG_PATH = CONTROLLER_CONFIG_PATH
 SCHEMA_VERSION = 1
 
-PLAY_BUTTONS = ("Y", "Z", "A", "B", "Side", "On/Off", "right_paddle", "left_paddle")
+PLAY_BUTTONS = ("Y", "Z", "A", "B", "Side", "On/Off", "right_paddle", "left_paddle", "brake_paddle")
 CLICK_BUTTONS = ("Plus", "Minus")
 RIDE_BUTTONS = (
     "Left", "Up", "Right", "Down", "A", "B", "Y", "Z",
@@ -43,6 +43,7 @@ DEFAULT_MAPPINGS: dict[str, dict[str, str]] = {
         "On/Off": "escape",
         "right_paddle": "left",
         "left_paddle": "left",
+        "brake_paddle": "b",
     },
     "zwift_play_right": {
         "Y": "x",
@@ -53,6 +54,7 @@ DEFAULT_MAPPINGS: dict[str, dict[str, str]] = {
         "On/Off": "enter",
         "right_paddle": "right",
         "left_paddle": "right",
+        "brake_paddle": "b",
     },
     "zwift_click": {"Plus": "right", "Minus": "left"},
     "zwift_ride": {

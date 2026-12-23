@@ -262,6 +262,8 @@ Only one workout can run at a time. Closing the dashboard server also requests a
 
 The device and game-control setup supports Zwift Play, Zwift Click, and Zwift Ride handlebars. For Ride, scan with both sides awake and save only the suggested left/relay controller. Ride profiles include all 16 digital controls plus both directions of the two orange analog paddles. **Copy Zwift Play mapping to Zwift Ride** transfers the active Play button layout to all Ride fields; review it and then select **Save and activate complete profile**.
 
+Zwift Play profiles include all digital controls, both signed steering directions of each orange paddle, and the separate inward brake press. Steering and brake inputs use hysteresis so noisy analog values do not chatter between pressed and released states.
+
 ## Importing historical archives
 
 Place extracted archives in the corresponding private directories:

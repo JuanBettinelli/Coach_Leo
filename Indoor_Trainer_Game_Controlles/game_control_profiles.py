@@ -15,8 +15,8 @@ DEFAULT_PATH = TRAINER_ROOT / "game_control_profiles.json"
 SIGNALS = ("power", "cadence", "heart_rate")
 NAMED_KEYS = {"up", "down", "left", "right", "space", "enter", "escape", "tab", "backspace", "shift", "ctrl", "alt"}
 CONTROLLER_BUTTONS = {
-    "zwift_play_left": ("Y", "Z", "A", "B", "Side", "On/Off", "right_paddle", "left_paddle"),
-    "zwift_play_right": ("Y", "Z", "A", "B", "Side", "On/Off", "right_paddle", "left_paddle"),
+    "zwift_play_left": ("Y", "Z", "A", "B", "Side", "On/Off", "right_paddle", "left_paddle", "brake_paddle"),
+    "zwift_play_right": ("Y", "Z", "A", "B", "Side", "On/Off", "right_paddle", "left_paddle", "brake_paddle"),
     "zwift_click": ("Plus", "Minus"),
     "zwift_ride": (
         "Left", "Up", "Right", "Down", "A", "B", "Y", "Z",
@@ -26,8 +26,8 @@ CONTROLLER_BUTTONS = {
     ),
 }
 DEFAULT_CONTROLLER_MAPPINGS = {
-    "zwift_play_left": {"Y": "up", "Z": "left", "A": "right", "B": "down", "Side": "q", "On/Off": "escape", "right_paddle": "left", "left_paddle": "left"},
-    "zwift_play_right": {"Y": "x", "Z": "y", "A": "a", "B": "b", "Side": "e", "On/Off": "enter", "right_paddle": "right", "left_paddle": "right"},
+    "zwift_play_left": {"Y": "up", "Z": "left", "A": "right", "B": "down", "Side": "q", "On/Off": "escape", "right_paddle": "left", "left_paddle": "left", "brake_paddle": "b"},
+    "zwift_play_right": {"Y": "x", "Z": "y", "A": "a", "B": "b", "Side": "e", "On/Off": "enter", "right_paddle": "right", "left_paddle": "right", "brake_paddle": "b"},
     "zwift_click": {"Plus": "right", "Minus": "left"},
     "zwift_ride": {
         "Left": "left", "Up": "up", "Right": "right", "Down": "down",

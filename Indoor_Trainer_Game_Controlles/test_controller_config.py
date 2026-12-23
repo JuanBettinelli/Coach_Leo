@@ -23,6 +23,7 @@ class ControllerConfigTests(unittest.TestCase):
     def test_defaults_include_play_and_click(self):
         config = default_config()
         self.assertEqual("up", config["mappings"]["zwift_play_left"]["Y"])
+        self.assertEqual("b", config["mappings"]["zwift_play_left"]["brake_paddle"])
         self.assertEqual("right", config["mappings"]["zwift_click"]["Plus"])
         self.assertEqual(("Plus", "Minus"), CLICK_BUTTONS)
         self.assertEqual("up", config["mappings"]["zwift_ride"]["Up"])

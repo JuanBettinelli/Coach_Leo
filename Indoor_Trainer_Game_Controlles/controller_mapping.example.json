@@ -12,7 +12,8 @@
       "Side": "q",
       "On/Off": "escape",
       "right_paddle": "left",
-      "left_paddle": "left"
+      "left_paddle": "left",
+      "brake_paddle": "b"
     },
     "zwift_play_right": {
       "Y": "x",
@@ -22,7 +23,8 @@
       "Side": "e",
       "On/Off": "enter",
       "right_paddle": "right",
-      "left_paddle": "right"
+      "left_paddle": "right",
+      "brake_paddle": "b"
     },
     "zwift_click": {
       "Plus": "right",
