@@ -82,6 +82,12 @@ RIDE_POWER_ADJUSTMENTS = {
     "ShiftDownLeft": -1,
     "ShiftDownRight": -1,
 }
+RIDE_ANALOG_NAMES = {
+    (0, -1): "AnalogLeftNegative", (0, 1): "AnalogLeftPositive",
+    (1, -1): "AnalogRightNegative", (1, 1): "AnalogRightPositive",
+}
+RIDE_ANALOG_ON_THRESHOLD = 50
+RIDE_ANALOG_OFF_THRESHOLD = 30
 
 
 class ZwiftHapticHub:
@@ -191,38 +197,98 @@ def parse_play_keypad_status(message: bytes) -> Dict[int, int]:
     return fields
 
 
-def parse_ride_button_map(message: bytes) -> int:
-    """Read field 1 from a RideKeyPadStatus protobuf and skip analog fields."""
+def _skip_protobuf_value(message: bytes, index: int, wire_type: int) -> int:
+    if wire_type == 0:
+        _, index = _read_varint(message, index)
+    elif wire_type == 1:
+        index += 8
+    elif wire_type == 2:
+        length, index = _read_varint(message, index); index += length
+    elif wire_type == 5:
+        index += 4
+    else:
+        raise ValueError(f"Unsupported Ride protobuf wire type {wire_type}")
+    if index > len(message):
+        raise ValueError("Truncated Ride keypad message")
+    return index
+
+
+def _parse_ride_analog_press(message: bytes) -> tuple[int, int]:
+    index = 0; location: Optional[int] = None; value: Optional[int] = None
+    while index < len(message):
+        key, index = _read_varint(message, index)
+        field_number, wire_type = key >> 3, key & 0x7
+        if wire_type == 0 and field_number in {1, 2}:
+            raw, index = _read_varint(message, index)
+            if field_number == 1: location = raw
+            else: value = _zigzag_decode(raw)
+        else:
+            index = _skip_protobuf_value(message, index, wire_type)
+    if location is None or value is None:
+        raise ValueError("Incomplete Ride analog value")
+    return location, value
+
+
+def _parse_ride_analog_group(message: bytes) -> dict[int, int]:
+    index = 0; values: dict[int, int] = {}
+    while index < len(message):
+        key, index = _read_varint(message, index)
+        field_number, wire_type = key >> 3, key & 0x7
+        if field_number == 1 and wire_type == 2:
+            length, index = _read_varint(message, index); end = index + length
+            if end > len(message): raise ValueError("Truncated Ride analog group")
+            location, value = _parse_ride_analog_press(message[index:end])
+            values[location] = value; index = end
+        else:
+            index = _skip_protobuf_value(message, index, wire_type)
+    return values
+
+
+def parse_ride_status(message: bytes) -> tuple[int, dict[int, int]]:
+    """Decode the Ride button bitmap and four signed analog channels."""
     i = 0
     button_map: Optional[int] = None
+    analog_values: dict[int, int] = {}
     while i < len(message):
         key, i = _read_varint(message, i)
         field_number = key >> 3
         wire_type = key & 0x7
-        if wire_type == 0:
+        if wire_type == 0 and field_number == 1:
             value, i = _read_varint(message, i)
-            if field_number == 1:
-                button_map = value
-        elif wire_type == 1:
-            i += 8
-        elif wire_type == 2:
+            button_map = value
+        elif wire_type == 2 and field_number == 2:
             length, i = _read_varint(message, i)
-            i += length
-        elif wire_type == 5:
-            i += 4
+            end = i + length
+            if end > len(message): raise ValueError("Truncated Ride analog payload")
+            analog_values.update(_parse_ride_analog_group(message[i:end])); i = end
         else:
-            raise ValueError(f"Unsupported Ride protobuf wire type {wire_type}")
-        if i > len(message):
-            raise ValueError("Truncated Ride keypad message")
+            i = _skip_protobuf_value(message, i, wire_type)
     if button_map is None:
         raise ValueError("Ride keypad message has no button map")
-    return button_map
+    return button_map, analog_values
+
+
+def parse_ride_button_map(message: bytes) -> int:
+    return parse_ride_status(message)[0]
 
 
 def decode_ride_buttons(message: bytes) -> Set[str]:
     """Decode the inverse-logic Zwift Ride button bitmap."""
     button_map = parse_ride_button_map(message)
     return {name for mask, name in RIDE_BUTTON_MASKS.items() if (button_map & mask) == 0}
+
+
+def decode_ride_controls(message: bytes, previous: Optional[Set[str]] = None) -> tuple[Set[str], dict[int, int]]:
+    button_map, analog_values = parse_ride_status(message)
+    controls = {name for mask, name in RIDE_BUTTON_MASKS.items() if (button_map & mask) == 0}
+    previous = previous or set()
+    for location in (0, 1):
+        value = analog_values.get(location, 0)
+        if value == 0: continue
+        name = RIDE_ANALOG_NAMES[(location, 1 if value > 0 else -1)]
+        threshold = RIDE_ANALOG_OFF_THRESHOLD if name in previous else RIDE_ANALOG_ON_THRESHOLD
+        if abs(value) >= threshold: controls.add(name)
+    return controls, analog_values
 
 
 def decode_buttons(fields: Dict[int, int], *, side_override: Optional[str] = None) -> Dict[str, Any]:
@@ -449,7 +515,7 @@ async def connect_to_controller(
                 elif msg_type == RIDE_NOTIFICATION_MESSAGE_TYPE and controller_type == "ride":
                     try:
                         previous_buttons = device_pressed_keys.get(device_label, set()).copy()
-                        current_buttons = decode_ride_buttons(payload)
+                        current_buttons, _ = decode_ride_controls(payload, previous_buttons)
                         for button in previous_buttons - current_buttons:
                             if on_click_power_delta is None or button not in RIDE_POWER_ADJUSTMENTS:
                                 release_key(device_label, button, "ride", key_mapping_left, key_mapping_right, key_mapping_click)

@@ -44,7 +44,11 @@
       "ShiftUpRight": "right",
       "ShiftDownRight": "left",
       "PowerUpRight": "enter",
-      "OnOffRight": "escape"
+      "OnOffRight": "escape",
+      "AnalogLeftNegative": "left",
+      "AnalogLeftPositive": "right",
+      "AnalogRightNegative": "b",
+      "AnalogRightPositive": "a"
     }
   }
 }

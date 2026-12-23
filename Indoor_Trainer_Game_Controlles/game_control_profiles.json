@@ -11,7 +11,9 @@
           "Left": "left", "Up": "up", "Right": "right", "Down": "down",
           "A": "a", "B": "b", "Y": "x", "Z": "y",
           "ShiftUpLeft": "e", "ShiftDownLeft": "q", "PowerUpLeft": "space", "OnOffLeft": "escape",
-          "ShiftUpRight": "right", "ShiftDownRight": "left", "PowerUpRight": "enter", "OnOffRight": "escape"
+          "ShiftUpRight": "right", "ShiftDownRight": "left", "PowerUpRight": "enter", "OnOffRight": "escape",
+          "AnalogLeftNegative": "left", "AnalogLeftPositive": "right",
+          "AnalogRightNegative": "b", "AnalogRightPositive": "a"
         }
       },
       "vibration_enabled": true,

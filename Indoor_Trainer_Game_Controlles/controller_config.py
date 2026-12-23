@@ -18,6 +18,7 @@ RIDE_BUTTONS = (
     "Left", "Up", "Right", "Down", "A", "B", "Y", "Z",
     "ShiftUpLeft", "ShiftDownLeft", "PowerUpLeft", "OnOffLeft",
     "ShiftUpRight", "ShiftDownRight", "PowerUpRight", "OnOffRight",
+    "AnalogLeftNegative", "AnalogLeftPositive", "AnalogRightNegative", "AnalogRightPositive",
 )
 PROFILE_BUTTONS = {
     "zwift_play_left": PLAY_BUTTONS,
@@ -59,6 +60,8 @@ DEFAULT_MAPPINGS: dict[str, dict[str, str]] = {
         "A": "a", "B": "b", "Y": "x", "Z": "y",
         "ShiftUpLeft": "e", "ShiftDownLeft": "q", "PowerUpLeft": "space", "OnOffLeft": "escape",
         "ShiftUpRight": "right", "ShiftDownRight": "left", "PowerUpRight": "enter", "OnOffRight": "escape",
+        "AnalogLeftNegative": "left", "AnalogLeftPositive": "right",
+        "AnalogRightNegative": "b", "AnalogRightPositive": "a",
     },
 }
 

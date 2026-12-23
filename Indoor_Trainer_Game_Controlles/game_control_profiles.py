@@ -22,6 +22,7 @@ CONTROLLER_BUTTONS = {
         "Left", "Up", "Right", "Down", "A", "B", "Y", "Z",
         "ShiftUpLeft", "ShiftDownLeft", "PowerUpLeft", "OnOffLeft",
         "ShiftUpRight", "ShiftDownRight", "PowerUpRight", "OnOffRight",
+        "AnalogLeftNegative", "AnalogLeftPositive", "AnalogRightNegative", "AnalogRightPositive",
     ),
 }
 DEFAULT_CONTROLLER_MAPPINGS = {
@@ -33,6 +34,8 @@ DEFAULT_CONTROLLER_MAPPINGS = {
         "A": "a", "B": "b", "Y": "x", "Z": "y",
         "ShiftUpLeft": "e", "ShiftDownLeft": "q", "PowerUpLeft": "space", "OnOffLeft": "escape",
         "ShiftUpRight": "right", "ShiftDownRight": "left", "PowerUpRight": "enter", "OnOffRight": "escape",
+        "AnalogLeftNegative": "left", "AnalogLeftPositive": "right",
+        "AnalogRightNegative": "b", "AnalogRightPositive": "a",
     },
 }
 DEFAULT_CONFIG = {
@@ -65,7 +68,10 @@ def load_profiles(path: Path = DEFAULT_PATH) -> dict[str, Any]:
             continue
         mappings = profile.setdefault("controller_mappings", {})
         for controller, defaults in DEFAULT_CONTROLLER_MAPPINGS.items():
-            mappings.setdefault(controller, dict(defaults))
+            values = mappings.setdefault(controller, {})
+            if not isinstance(values, dict):
+                mappings[controller] = dict(defaults); continue
+            for button, key in defaults.items(): values.setdefault(button, key)
     return data
 
 
