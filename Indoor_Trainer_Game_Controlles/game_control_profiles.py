@@ -32,10 +32,10 @@ DEFAULT_CONTROLLER_MAPPINGS = {
     "zwift_ride": {
         "Left": "left", "Up": "up", "Right": "right", "Down": "down",
         "A": "a", "B": "b", "Y": "x", "Z": "y",
-        "ShiftUpLeft": "e", "ShiftDownLeft": "q", "PowerUpLeft": "space", "OnOffLeft": "escape",
-        "ShiftUpRight": "right", "ShiftDownRight": "left", "PowerUpRight": "enter", "OnOffRight": "escape",
-        "AnalogLeftNegative": "left", "AnalogLeftPositive": "right",
-        "AnalogRightNegative": "b", "AnalogRightPositive": "a",
+        "ShiftUpLeft": "q", "ShiftDownLeft": "q", "PowerUpLeft": "q", "OnOffLeft": "escape",
+        "ShiftUpRight": "e", "ShiftDownRight": "e", "PowerUpRight": "e", "OnOffRight": "enter",
+        "AnalogLeftNegative": "left", "AnalogLeftPositive": "left",
+        "AnalogRightNegative": "right", "AnalogRightPositive": "right",
     },
 }
 DEFAULT_CONFIG = {

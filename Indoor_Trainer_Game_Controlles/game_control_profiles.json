@@ -4,16 +4,51 @@
   "profiles": {
     "Mario Kart": {
       "controller_mappings": {
-        "zwift_play_left": {"Up": "up", "Left": "left", "Right": "right", "Down": "down", "Side": "q", "On/Off": "escape", "Steer_Left": "left", "Brake_Left": "b"},
-        "zwift_play_right": {"Y": "x", "Z": "y", "A": "a", "B": "b", "Side": "e", "On/Off": "enter", "Steer_Right": "right", "Brake_Right": "b"},
-        "zwift_click": {"Plus": "right", "Minus": "left"},
+        "zwift_play_left": {
+          "Up": "up",
+          "Left": "left",
+          "Right": "right",
+          "Down": "down",
+          "Side": "q",
+          "On/Off": "escape",
+          "Steer_Left": "left",
+          "Brake_Left": "b"
+        },
+        "zwift_play_right": {
+          "Y": "x",
+          "Z": "y",
+          "A": "a",
+          "B": "b",
+          "Side": "e",
+          "On/Off": "enter",
+          "Steer_Right": "right",
+          "Brake_Right": "b"
+        },
+        "zwift_click": {
+          "Plus": "right",
+          "Minus": "left"
+        },
         "zwift_ride": {
-          "Left": "left", "Up": "up", "Right": "right", "Down": "down",
-          "A": "a", "B": "b", "Y": "x", "Z": "y",
-          "ShiftUpLeft": "e", "ShiftDownLeft": "q", "PowerUpLeft": "space", "OnOffLeft": "escape",
-          "ShiftUpRight": "right", "ShiftDownRight": "left", "PowerUpRight": "enter", "OnOffRight": "escape",
-          "AnalogLeftNegative": "left", "AnalogLeftPositive": "right",
-          "AnalogRightNegative": "b", "AnalogRightPositive": "a"
+          "Left": "left",
+          "Up": "up",
+          "Right": "right",
+          "Down": "down",
+          "A": "a",
+          "B": "b",
+          "Y": "x",
+          "Z": "y",
+          "ShiftUpLeft": "q",
+          "ShiftDownLeft": "q",
+          "PowerUpLeft": "q",
+          "OnOffLeft": "escape",
+          "ShiftUpRight": "e",
+          "ShiftDownRight": "e",
+          "PowerUpRight": "e",
+          "OnOffRight": "enter",
+          "AnalogLeftNegative": "left",
+          "AnalogLeftPositive": "left",
+          "AnalogRightNegative": "right",
+          "AnalogRightPositive": "right"
         }
       },
       "vibration_enabled": true,

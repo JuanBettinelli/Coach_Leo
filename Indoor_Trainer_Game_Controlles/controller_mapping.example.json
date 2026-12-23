@@ -39,18 +39,18 @@
       "B": "b",
       "Y": "x",
       "Z": "y",
-      "ShiftUpLeft": "e",
+      "ShiftUpLeft": "q",
       "ShiftDownLeft": "q",
-      "PowerUpLeft": "space",
+      "PowerUpLeft": "q",
       "OnOffLeft": "escape",
-      "ShiftUpRight": "right",
-      "ShiftDownRight": "left",
-      "PowerUpRight": "enter",
-      "OnOffRight": "escape",
+      "ShiftUpRight": "e",
+      "ShiftDownRight": "e",
+      "PowerUpRight": "e",
+      "OnOffRight": "enter",
       "AnalogLeftNegative": "left",
-      "AnalogLeftPositive": "right",
-      "AnalogRightNegative": "b",
-      "AnalogRightPositive": "a"
+      "AnalogLeftPositive": "left",
+      "AnalogRightNegative": "right",
+      "AnalogRightPositive": "right"
     }
   }
 }
